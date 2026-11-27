@@ -12,186 +12,217 @@
       "name": "3D Renderer",
       "slug": "build-your-own-3d-renderer",
       "anchor": "#build-your-own-3d-renderer",
+      "description": "Master ray tracing, rasterization, projection matrices, and shading pipelines by turning raw 3D geometry into pixels from scratch.",
       "count": 12
     },
     {
       "name": "AI Model",
       "slug": "build-your-own-ai-model",
       "anchor": "#build-your-own-ai-model",
+      "description": "Demystify modern AI by coding LLMs, diffusion models, RAG pipelines, reasoning loops, and autonomous agents from first principles.",
       "count": 7
     },
     {
       "name": "Augmented Reality",
       "slug": "build-your-own-augmented-reality",
       "anchor": "#build-your-own-augmented-reality",
+      "description": "Blend digital objects into live camera feeds by mastering plane detection, pose estimation, spatial tracking, and scene anchoring.",
       "count": 6
     },
     {
       "name": "BitTorrent Client",
       "slug": "build-your-own-bittorrent-client",
       "anchor": "#build-your-own-bittorrent-client",
+      "description": "Master peer-to-peer networking, Bencode parsing, tracker protocols, piece verification, and concurrent file transfers.",
       "count": 5
     },
     {
       "name": "Blockchain / Cryptocurrency",
       "slug": "build-your-own-blockchain--cryptocurrency",
       "anchor": "#build-your-own-blockchain--cryptocurrency",
+      "description": "Explore cryptographic hashing, Merkle trees, proof-of-work consensus, peer-to-peer ledgers, and digital transactions.",
       "count": 21
     },
     {
       "name": "Bot",
       "slug": "build-your-own-bot",
       "anchor": "#build-your-own-bot",
+      "description": "Build event-driven automation across chat, web, and game platforms using webhooks, REST APIs, real-time sockets, and NLP.",
       "count": 14
     },
     {
       "name": "Command-Line Tool",
       "slug": "build-your-own-command-line-tool",
       "anchor": "#build-your-own-command-line-tool",
+      "description": "Craft fast terminal utilities by mastering argument parsing, stdin/stdout streams, ANSI styling, and cross-platform packaging.",
       "count": 9
     },
     {
       "name": "Database",
       "slug": "build-your-own-database",
       "anchor": "#build-your-own-database",
+      "description": "Build B+Trees, LSM-trees, key-value and graph stores, and cost-based SQL query planners from the ground up.",
       "count": 16
     },
     {
       "name": "Distributed Systems",
       "slug": "build-your-own-distributed-systems",
       "anchor": "#build-your-own-distributed-systems",
+      "description": "Master partitioned append-only logs, message brokers, replication, and fault tolerance by building a Kafka-like system.",
       "count": 1
     },
     {
       "name": "Docker",
       "slug": "build-your-own-docker",
       "anchor": "#build-your-own-docker",
+      "description": "Demystify Linux containers by combining namespaces, cgroups, rootfs isolation, and union filesystems from scratch.",
       "count": 6
     },
     {
       "name": "Emulator / Virtual Machine",
       "slug": "build-your-own-emulator--virtual-machine",
       "anchor": "#build-your-own-emulator--virtual-machine",
+      "description": "Implement fetch-decode-execute loops, bytecode VMs, and retro console hardware like CHIP-8, Game Boy, and NES.",
       "count": 13
     },
     {
       "name": "Front-end Framework / Library",
       "slug": "build-your-own-front-end-framework--library",
       "anchor": "#build-your-own-front-end-framework--library",
+      "description": "Demystify modern UI frameworks by implementing virtual DOM diffing, reactive state stores, component lifecycles, and JSX rendering.",
       "count": 16
     },
     {
       "name": "Game",
       "slug": "build-your-own-game",
       "anchor": "#build-your-own-game",
+      "description": "Learn real-time game loops, input handling, state machines, collision logic, and rendering by crafting classic 2D and 3D games.",
       "count": 35
     },
     {
       "name": "Git",
       "slug": "build-your-own-git",
       "anchor": "#build-your-own-git",
+      "description": "Uncover Git internals by implementing content-addressed object stores, commit graphs, staging indexes, and remote sync.",
       "count": 8
     },
     {
       "name": "Memory Allocator",
       "slug": "build-your-own-memory-allocator",
       "anchor": "#build-your-own-memory-allocator",
+      "description": "Take control of the heap by writing your own malloc and free with block alignment, free lists, splitting, and coalescing.",
       "count": 2
     },
     {
       "name": "Network Stack",
       "slug": "build-your-own-network-stack",
       "anchor": "#build-your-own-network-stack",
+      "description": "Decode raw frames and implement Ethernet, ARP, IP, TCP, sockets, and virtual private networks from the wire up.",
       "count": 4
     },
     {
       "name": "Neural Network",
       "slug": "build-your-own-neural-network",
       "anchor": "#build-your-own-neural-network",
+      "description": "Understand tensors, automatic differentiation, backpropagation, CNNs, and RNNs by implementing deep learning frameworks by hand.",
       "count": 20
     },
     {
       "name": "Operating System",
       "slug": "build-your-own-operating-system",
       "anchor": "#build-your-own-operating-system",
+      "description": "Boot from bare metal to build bootloaders, virtual memory, interrupts, device drivers, and multitasking kernels.",
       "count": 20
     },
     {
       "name": "Physics Engine",
       "slug": "build-your-own-physics-engine",
       "anchor": "#build-your-own-physics-engine",
+      "description": "Simulate believable motion by implementing rigid-body dynamics, spatial partitioning, collision detection, and impulse resolution.",
       "count": 8
     },
     {
       "name": "Processor",
       "slug": "build-your-own-processor",
       "anchor": "#build-your-own-processor",
+      "description": "Design digital logic, registers, ALUs, and a working RISC-V CPU in Verilog from a simple LED blinker up.",
       "count": 1
     },
     {
       "name": "Programming Language",
       "slug": "build-your-own-programming-language",
       "anchor": "#build-your-own-programming-language",
+      "description": "Design lexers, parsers, ASTs, type checkers, bytecode VMs, garbage collectors, and native code generators from first principles.",
       "count": 44
     },
     {
       "name": "Regex Engine",
       "slug": "build-your-own-regex-engine",
       "anchor": "#build-your-own-regex-engine",
+      "description": "Unlock pattern matching internals through Thompson's NFA/DFA constructions, backtracking, and Brzozowski derivatives.",
       "count": 9
     },
     {
       "name": "Search Engine",
       "slug": "build-your-own-search-engine",
       "anchor": "#build-your-own-search-engine",
+      "description": "Learn web crawling, tokenization, inverted indexes, TF-IDF ranking, and vector-space relevance scoring from the ground up.",
       "count": 7
     },
     {
       "name": "Shell",
       "slug": "build-your-own-shell",
       "anchor": "#build-your-own-shell",
+      "description": "Build an interactive command interpreter with tokenization, process spawning, pipes, I/O redirection, and job control.",
       "count": 8
     },
     {
       "name": "Template Engine",
       "slug": "build-your-own-template-engine",
       "anchor": "#build-your-own-template-engine",
+      "description": "Parse template syntax, compile dynamic expressions into executable functions, and render safe HTML output cleanly.",
       "count": 5
     },
     {
       "name": "Text Editor",
       "slug": "build-your-own-text-editor",
       "anchor": "#build-your-own-text-editor",
+      "description": "Work directly with raw terminal mode, escape sequences, text buffer data structures, syntax highlighting, and incremental search.",
       "count": 6
     },
     {
       "name": "Visual Recognition System",
       "slug": "build-your-own-visual-recognition-system",
       "anchor": "#build-your-own-visual-recognition-system",
+      "description": "Build end-to-end computer vision pipelines covering image preprocessing, feature extraction, object detection, and classification.",
       "count": 2
     },
     {
       "name": "Voxel Engine",
       "slug": "build-your-own-voxel-engine",
       "anchor": "#build-your-own-voxel-engine",
+      "description": "Explore 3D grid worlds by building chunk management, face culling, mesh generation, and procedural terrain rendering from scratch.",
       "count": 1
     },
     {
       "name": "Web Browser",
       "slug": "build-your-own-web-browser",
       "anchor": "#build-your-own-web-browser",
+      "description": "Trace a URL to pixels on screen by implementing HTTP fetching, HTML/CSS parsing, DOM trees, layout engines, and painting.",
       "count": 2
     },
     {
       "name": "Web Server",
       "slug": "build-your-own-web-server",
       "anchor": "#build-your-own-web-server",
+      "description": "Understand the backbone of the web via raw TCP sockets, HTTP request/response parsing, routing middleware, and WebSockets.",
       "count": 11
     },
     {
       "name": "Uncategorized",
       "slug": "uncategorized",
       "anchor": "#uncategorized",
+      "description": "Dive into eclectic systems projects spanning NAND-to-Tetris hardware, debuggers, video players, window managers, and protocols.",
       "count": 64
     }
   ],
@@ -358,7 +389,7 @@
       "url": "https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-ray-tracing/how-does-it-work",
       "domain": "scratchapixel.com",
       "is_video": false,
-      "line": 49
+      "line": 313
     },
     {
       "id": "8b90d62d64",
@@ -372,7 +403,7 @@
       "url": "https://github.com/ssloy/tinyrenderer/wiki",
       "domain": "github.com",
       "is_video": false,
-      "line": 50
+      "line": 314
     },
     {
       "id": "8437045676",
@@ -386,7 +417,7 @@
       "url": "http://lodev.org/cgtutor/raycasting.html",
       "domain": "lodev.org",
       "is_video": false,
-      "line": 51
+      "line": 315
     },
     {
       "id": "f593ef751b",
@@ -400,7 +431,7 @@
       "url": "https://www.pbr-book.org/",
       "domain": "pbr-book.org",
       "is_video": false,
-      "line": 52
+      "line": 316
     },
     {
       "id": "3d5e46778a",
@@ -414,7 +445,7 @@
       "url": "https://raytracing.github.io/books/RayTracingInOneWeekend.html",
       "domain": "raytracing.github.io",
       "is_video": false,
-      "line": 53
+      "line": 317
     },
     {
       "id": "1b84c1a64a",
@@ -428,7 +459,7 @@
       "url": "https://www.scratchapixel.com/lessons/3d-basic-rendering/rasterization-practical-implementation/overview-rasterization-algorithm",
       "domain": "scratchapixel.com",
       "is_video": false,
-      "line": 54
+      "line": 318
     },
     {
       "id": "4d22eb3933",
@@ -442,7 +473,7 @@
       "url": "https://www.youtube.com/watch?v=ih20l3pJoeU",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 55
+      "line": 319
     },
     {
       "id": "13952f4c4a",
@@ -458,7 +489,7 @@
       "url": "https://www.davrous.com/2013/06/13/tutorial-series-learning-how-to-write-a-3d-soft-engine-from-scratch-in-c-typescript-or-javascript/",
       "domain": "davrous.com",
       "is_video": false,
-      "line": 56
+      "line": 320
     },
     {
       "id": "9de4e34715",
@@ -473,7 +504,7 @@
       "url": "https://avik-das.github.io/build-your-own-raytracer/",
       "domain": "avik-das.github.io",
       "is_video": false,
-      "line": 57
+      "line": 321
     },
     {
       "id": "76728a96f4",
@@ -487,7 +518,7 @@
       "url": "http://blog.rogach.org/2015/08/how-to-create-your-own-simple-3d-render.html",
       "domain": "blog.rogach.org",
       "is_video": false,
-      "line": 58
+      "line": 322
     },
     {
       "id": "603909c2e8",
@@ -502,7 +533,7 @@
       "url": "https://www.gabrielgambetta.com/computer-graphics-from-scratch/00-introduction.html",
       "domain": "gabrielgambetta.com",
       "is_video": false,
-      "line": 59
+      "line": 323
     },
     {
       "id": "b2ebe25706",
@@ -516,7 +547,7 @@
       "url": "http://aosabook.org/en/500L/a-3d-modeller.html",
       "domain": "aosabook.org",
       "is_video": false,
-      "line": 60
+      "line": 324
     },
     {
       "id": "4790866a53",
@@ -530,7 +561,7 @@
       "url": "https://github.com/rasbt/LLMs-from-scratch",
       "domain": "github.com",
       "is_video": false,
-      "line": 63
+      "line": 332
     },
     {
       "id": "1a314fa774",
@@ -544,7 +575,7 @@
       "url": "https://github.com/rasbt/reasoning-from-scratch",
       "domain": "github.com",
       "is_video": false,
-      "line": 64
+      "line": 333
     },
     {
       "id": "56062516f5",
@@ -558,7 +589,7 @@
       "url": "https://huggingface.co/learn/diffusion-course/en/unit1/3",
       "domain": "huggingface.co",
       "is_video": false,
-      "line": 65
+      "line": 334
     },
     {
       "id": "3f6fa4a8c5",
@@ -572,7 +603,7 @@
       "url": "https://machinelearningmastery.com/building-a-custom-llm-evaluation-harness-in-python-from-scratch/",
       "domain": "machinelearningmastery.com",
       "is_video": false,
-      "line": 66
+      "line": 335
     },
     {
       "id": "3b792db1aa",
@@ -586,7 +617,7 @@
       "url": "https://github.com/langchain-ai/rag-from-scratch",
       "domain": "github.com",
       "is_video": false,
-      "line": 67
+      "line": 336
     },
     {
       "id": "c6fdae948b",
@@ -600,7 +631,7 @@
       "url": "https://github.com/decodingai-magazine/building-a-coding-agent-from-scratch-course",
       "domain": "github.com",
       "is_video": false,
-      "line": 68
+      "line": 337
     },
     {
       "id": "f1013dfe12",
@@ -614,7 +645,7 @@
       "url": "https://learn.arena.education/chapter1_transformer_interp/34_superposition/",
       "domain": "learn.arena.education",
       "is_video": false,
-      "line": 69
+      "line": 338
     },
     {
       "id": "8bda825f83",
@@ -628,7 +659,7 @@
       "url": "https://www.youtube.com/watch?v=uXNjNcqW4kY",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 73
+      "line": 346
     },
     {
       "id": "e6e153c7fb",
@@ -642,7 +673,7 @@
       "url": "https://www.youtube.com/playlist?list=PLKIKuXdn4ZMjuUAtdQfK1vwTZPQn_rgSv",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 74
+      "line": 347
     },
     {
       "id": "a684cded1e",
@@ -656,7 +687,7 @@
       "url": "https://www.youtube.com/playlist?list=PLPCqNOwwN794Gz5fzUSi1p4OqLU0HTmvn",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 75
+      "line": 348
     },
     {
       "id": "ec6bdd55a3",
@@ -670,7 +701,7 @@
       "url": "https://www.youtube.com/watch?v=qTSDPkPyPqs",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 76
+      "line": 349
     },
     {
       "id": "518441498d",
@@ -684,7 +715,7 @@
       "url": "https://www.youtube.com/watch?v=Z5AmqMuNi08",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 77
+      "line": 350
     },
     {
       "id": "b0bf37dae3",
@@ -698,7 +729,7 @@
       "url": "https://bitesofcode.wordpress.com/2017/09/12/augmented-reality-with-python-and-opencv-part-1/",
       "domain": "bitesofcode.wordpress.com",
       "is_video": false,
-      "line": 78
+      "line": 351
     },
     {
       "id": "e6cb80d627",
@@ -712,7 +743,7 @@
       "url": "https://www.seanjoflynn.com/research/bittorrent.html",
       "domain": "seanjoflynn.com",
       "is_video": false,
-      "line": 82
+      "line": 359
     },
     {
       "id": "5ae38e8164",
@@ -726,7 +757,7 @@
       "url": "https://blog.jse.li/posts/torrent/",
       "domain": "blog.jse.li",
       "is_video": false,
-      "line": 83
+      "line": 360
     },
     {
       "id": "5a5d6f8508",
@@ -740,7 +771,7 @@
       "url": "https://xmonader.github.io/nimdays/day02_bencode.html",
       "domain": "xmonader.github.io",
       "is_video": false,
-      "line": 84
+      "line": 361
     },
     {
       "id": "71fa693248",
@@ -754,7 +785,7 @@
       "url": "https://allenkim67.github.io/programming/2016/05/04/how-to-make-your-own-bittorrent-client.html",
       "domain": "allenkim67.github.io",
       "is_video": false,
-      "line": 85
+      "line": 362
     },
     {
       "id": "9ad1088f0d",
@@ -768,7 +799,7 @@
       "url": "http://markuseliasson.se/article/bittorrent-in-python/",
       "domain": "markuseliasson.se",
       "is_video": false,
-      "line": 86
+      "line": 363
     },
     {
       "id": "0e900dc733",
@@ -782,7 +813,7 @@
       "url": "https://beta.observablehq.com/@galletti94/functional-blockchain",
       "domain": "beta.observablehq.com",
       "is_video": false,
-      "line": 90
+      "line": 371
     },
     {
       "id": "372b1cc08b",
@@ -796,7 +827,7 @@
       "url": "https://medium.com/@bradford_hamilton/write-your-own-blockchain-and-pow-algorithm-using-crystal-d53d5d9d0c52",
       "domain": "medium.com",
       "is_video": false,
-      "line": 91
+      "line": 372
     },
     {
       "id": "19dff636d4",
@@ -810,7 +841,7 @@
       "url": "https://jeiwan.net/posts/building-blockchain-in-go-part-1/",
       "domain": "jeiwan.net",
       "is_video": false,
-      "line": 92
+      "line": 373
     },
     {
       "id": "5502235cad",
@@ -824,7 +855,7 @@
       "url": "https://medium.com/@mycoralhealth/code-your-own-blockchain-in-less-than-200-lines-of-go-e296282bcffc",
       "domain": "medium.com",
       "is_video": false,
-      "line": 93
+      "line": 374
     },
     {
       "id": "fb3af0da48",
@@ -838,7 +869,7 @@
       "url": "https://medium.com/programmers-blockchain/create-simple-blockchain-java-tutorial-from-scratch-6eeed3cb03fa",
       "domain": "medium.com",
       "is_video": false,
-      "line": 94
+      "line": 375
     },
     {
       "id": "c7b1c49c5c",
@@ -852,7 +883,7 @@
       "url": "https://github.com/conradoqg/naivecoin",
       "domain": "github.com",
       "is_video": false,
-      "line": 95
+      "line": 376
     },
     {
       "id": "7773bf6905",
@@ -866,7 +897,7 @@
       "url": "https://github.com/nambrot/blockchain-in-js",
       "domain": "github.com",
       "is_video": false,
-      "line": 96
+      "line": 377
     },
     {
       "id": "8ef4904b96",
@@ -880,7 +911,7 @@
       "url": "https://medium.com/digital-alchemy-holdings/learn-build-a-javascript-blockchain-part-1-ca61c285821e",
       "domain": "medium.com",
       "is_video": false,
-      "line": 97
+      "line": 378
     },
     {
       "id": "5f8aa501b6",
@@ -894,7 +925,7 @@
       "url": "https://github.com/Savjee/SavjeeCoin",
       "domain": "github.com",
       "is_video": false,
-      "line": 98
+      "line": 379
     },
     {
       "id": "783f82ef78",
@@ -908,7 +939,7 @@
       "url": "https://hackernoon.com/how-to-launch-your-own-production-ready-cryptocurrency-ab97cb773371",
       "domain": "hackernoon.com",
       "is_video": false,
-      "line": 99
+      "line": 380
     },
     {
       "id": "5e74208a2d",
@@ -922,7 +953,7 @@
       "url": "https://www.smashingmagazine.com/2020/02/cryptocurrency-blockchain-node-js/",
       "domain": "smashingmagazine.com",
       "is_video": false,
-      "line": 100
+      "line": 381
     },
     {
       "id": "2a745016d0",
@@ -936,7 +967,7 @@
       "url": "https://medium.com/@vasilyf/lets-implement-a-cryptocurrency-in-kotlin-part-1-blockchain-8704069f8580",
       "domain": "medium.com",
       "is_video": false,
-      "line": 101
+      "line": 382
     },
     {
       "id": "1affde9a77",
@@ -950,7 +981,7 @@
       "url": "https://hackernoon.com/learn-blockchains-by-building-one-117428612f46",
       "domain": "hackernoon.com",
       "is_video": false,
-      "line": 102
+      "line": 383
     },
     {
       "id": "4c7c84def8",
@@ -964,7 +995,7 @@
       "url": "http://ecomunsing.com/build-your-own-blockchain",
       "domain": "ecomunsing.com",
       "is_video": false,
-      "line": 103
+      "line": 384
     },
     {
       "id": "dbedd07450",
@@ -978,7 +1009,7 @@
       "url": "http://adilmoujahid.com/posts/2018/03/intro-blockchain-bitcoin-python/",
       "domain": "adilmoujahid.com",
       "is_video": false,
-      "line": 104
+      "line": 385
     },
     {
       "id": "fb1ae1322e",
@@ -992,7 +1023,7 @@
       "url": "https://medium.com/crypto-currently/lets-build-the-tiniest-blockchain-e70965a248b",
       "domain": "medium.com",
       "is_video": false,
-      "line": 105
+      "line": 386
     },
     {
       "id": "9eaaac51d3",
@@ -1006,7 +1037,7 @@
       "url": "https://github.com/openblockchains/programming-blockchains",
       "domain": "github.com",
       "is_video": false,
-      "line": 106
+      "line": 387
     },
     {
       "id": "ec40b1469f",
@@ -1020,7 +1051,7 @@
       "url": "https://medium.freecodecamp.org/how-to-build-a-simple-actor-based-blockchain-aac1e996c177",
       "domain": "medium.freecodecamp.org",
       "is_video": false,
-      "line": 107
+      "line": 388
     },
     {
       "id": "ba9713b3fc",
@@ -1034,7 +1065,7 @@
       "url": "https://lhartikk.github.io/",
       "domain": "lhartikk.github.io",
       "is_video": false,
-      "line": 108
+      "line": 389
     },
     {
       "id": "111504a710",
@@ -1048,7 +1079,7 @@
       "url": "https://naivecoinstake.learn.uno/",
       "domain": "naivecoinstake.learn.uno",
       "is_video": false,
-      "line": 109
+      "line": 390
     },
     {
       "id": "5c72561522",
@@ -1062,7 +1093,7 @@
       "url": "https://hackernoon.com/building-a-blockchain-in-rust-and-substrate-a-step-by-step-guide-for-developers-kc223ybp",
       "domain": "hackernoon.com",
       "is_video": false,
-      "line": 110
+      "line": 391
     },
     {
       "id": "350aed7094",
@@ -1076,7 +1107,7 @@
       "url": "https://wiki.haskell.org/Roll_your_own_IRC_bot",
       "domain": "wiki.haskell.org",
       "is_video": false,
-      "line": 115
+      "line": 399
     },
     {
       "id": "58b61a0936",
@@ -1090,7 +1121,7 @@
       "url": "https://tutorials.botsfloor.com/creating-a-simple-facebook-messenger-ai-bot-with-api-ai-in-node-js-50ae2fa5c80d",
       "domain": "tutorials.botsfloor.com",
       "is_video": false,
-      "line": 116
+      "line": 400
     },
     {
       "id": "aca31a2970",
@@ -1104,7 +1135,7 @@
       "url": "https://www.sohamkamani.com/blog/2016/09/21/making-a-telegram-bot/",
       "domain": "sohamkamani.com",
       "is_video": false,
-      "line": 117
+      "line": 401
     },
     {
       "id": "f3f0b43a83",
@@ -1118,7 +1149,7 @@
       "url": "https://discordjs.guide/",
       "domain": "discordjs.guide",
       "is_video": false,
-      "line": 118
+      "line": 402
     },
     {
       "id": "18e2e97764",
@@ -1132,7 +1163,7 @@
       "url": "https://blog.scottlogic.com/2017/05/22/gifbot-github-integration.html",
       "domain": "blog.scottlogic.com",
       "is_video": false,
-      "line": 119
+      "line": 403
     },
     {
       "id": "f1bef9189a",
@@ -1146,7 +1177,7 @@
       "url": "https://www.smashingmagazine.com/2017/08/ai-chatbot-web-speech-api-node-js/",
       "domain": "smashingmagazine.com",
       "is_video": false,
-      "line": 120
+      "line": 404
     },
     {
       "id": "8da2a18bd6",
@@ -1160,7 +1191,7 @@
       "url": "https://www.fullstackpython.com/blog/build-first-slack-bot-python.html",
       "domain": "fullstackpython.com",
       "is_video": false,
-      "line": 121
+      "line": 405
     },
     {
       "id": "9a32bed1c1",
@@ -1174,7 +1205,7 @@
       "url": "https://medium.com/freehunch/how-to-build-a-slack-bot-with-python-using-slack-events-api-django-under-20-minute-code-included-269c3a9bf64e",
       "domain": "medium.com",
       "is_video": false,
-      "line": 122
+      "line": 406
     },
     {
       "id": "3a93c8110c",
@@ -1188,7 +1219,7 @@
       "url": "https://pythonforengineers.com/blog/build-a-reddit-bot-part-1/",
       "domain": "pythonforengineers.com",
       "is_video": false,
-      "line": 123
+      "line": 407
     },
     {
       "id": "9a30f4f143",
@@ -1202,7 +1233,7 @@
       "url": "https://www.youtube.com/watch?v=krTUf7BpTc0",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 124
+      "line": 408
     },
     {
       "id": "26c0c60ccb",
@@ -1216,7 +1247,7 @@
       "url": "https://www.freecodecamp.org/news/how-to-create-a-telegram-bot-using-python/",
       "domain": "freecodecamp.org",
       "is_video": false,
-      "line": 125
+      "line": 409
     },
     {
       "id": "68feddafc1",
@@ -1230,7 +1261,7 @@
       "url": "https://medium.freecodecamp.org/creating-a-twitter-bot-in-python-with-tweepy-ac524157a607",
       "domain": "medium.freecodecamp.org",
       "is_video": false,
-      "line": 126
+      "line": 410
     },
     {
       "id": "172d1f6885",
@@ -1244,7 +1275,7 @@
       "url": "https://towardsdatascience.com/build-a-cryptocurrency-trading-bot-with-r-1445c429e1b1",
       "domain": "towardsdatascience.com",
       "is_video": false,
-      "line": 127
+      "line": 411
     },
     {
       "id": "2132c00ea5",
@@ -1258,7 +1289,7 @@
       "url": "https://habr.com/en/post/436254/",
       "domain": "habr.com",
       "is_video": false,
-      "line": 128
+      "line": 412
     },
     {
       "id": "526feee7bf",
@@ -1272,7 +1303,7 @@
       "url": "https://flaviocopes.com/go-git-contributions/",
       "domain": "flaviocopes.com",
       "is_video": false,
-      "line": 132
+      "line": 420
     },
     {
       "id": "106af7aaa7",
@@ -1286,7 +1317,7 @@
       "url": "https://flaviocopes.com/go-tutorial-lolcat/",
       "domain": "flaviocopes.com",
       "is_video": false,
-      "line": 133
+      "line": 421
     },
     {
       "id": "2db17346b7",
@@ -1300,7 +1331,7 @@
       "url": "https://flaviocopes.com/go-tutorial-cowsay/",
       "domain": "flaviocopes.com",
       "is_video": false,
-      "line": 134
+      "line": 422
     },
     {
       "id": "2765e3a777",
@@ -1314,7 +1345,7 @@
       "url": "https://flaviocopes.com/go-tutorial-fortune/",
       "domain": "flaviocopes.com",
       "is_video": false,
-      "line": 135
+      "line": 423
     },
     {
       "id": "5f6a515808",
@@ -1328,7 +1359,7 @@
       "url": "https://xmonader.github.io/nimdays/day06_nistow.html",
       "domain": "xmonader.github.io",
       "is_video": false,
-      "line": 136
+      "line": 424
     },
     {
       "id": "ee11317807",
@@ -1342,7 +1373,7 @@
       "url": "https://citw.dev/tutorial/create-your-own-cli-tool",
       "domain": "citw.dev",
       "is_video": false,
-      "line": 137
+      "line": 425
     },
     {
       "id": "4b394322c6",
@@ -1356,7 +1387,7 @@
       "url": "https://rust-cli.github.io/book/index.html",
       "domain": "rust-cli.github.io",
       "is_video": false,
-      "line": 138
+      "line": 426
     },
     {
       "id": "d72b7d83cd",
@@ -1370,7 +1401,7 @@
       "url": "https://mattgathu.dev/2017/08/29/writing-cli-app-rust.html",
       "domain": "mattgathu.dev",
       "is_video": false,
-      "line": 139
+      "line": 427
     },
     {
       "id": "29b99a29ff",
@@ -1384,7 +1415,7 @@
       "url": "https://rebuild-x.github.io/docs/#/./zig/terminal/cli",
       "domain": "rebuild-x.github.io",
       "is_video": false,
-      "line": 140
+      "line": 428
     },
     {
       "id": "23360bee6e",
@@ -1398,7 +1429,7 @@
       "url": "https://cstack.github.io/db_tutorial/",
       "domain": "cstack.github.io",
       "is_video": false,
-      "line": 145
+      "line": 436
     },
     {
       "id": "9ac05cea74",
@@ -1412,7 +1443,7 @@
       "url": "https://build-your-own.org/redis",
       "domain": "build-your-own.org",
       "is_video": false,
-      "line": 146
+      "line": 437
     },
     {
       "id": "b48ad0d6d0",
@@ -1426,7 +1457,7 @@
       "url": "https://web.archive.org/web/2017/https://www.codeproject.com/Articles/1029838/Build-Your-Own-Database",
       "domain": "web.archive.org",
       "is_video": false,
-      "line": 147
+      "line": 438
     },
     {
       "id": "ef02fd3d97",
@@ -1440,7 +1471,7 @@
       "url": "http://aosabook.org/en/500L/an-archaeology-inspired-database.html",
       "domain": "aosabook.org",
       "is_video": false,
-      "line": 148
+      "line": 439
     },
     {
       "id": "278824fbd5",
@@ -1454,7 +1485,7 @@
       "url": "https://medium.com/@marceloboeira/why-you-should-build-your-own-nosql-database-9bbba42039f5",
       "domain": "medium.com",
       "is_video": false,
-      "line": 149
+      "line": 440
     },
     {
       "id": "f30d885e43",
@@ -1468,7 +1499,7 @@
       "url": "https://build-your-own.org/database/",
       "domain": "build-your-own.org",
       "is_video": false,
-      "line": 150
+      "line": 441
     },
     {
       "id": "e03c065692",
@@ -1482,7 +1513,7 @@
       "url": "https://trialofcode.org/database/",
       "domain": "trialofcode.org",
       "is_video": false,
-      "line": 151
+      "line": 442
     },
     {
       "id": "cf454ff17a",
@@ -1496,7 +1527,7 @@
       "url": "https://www.build-redis-from-scratch.dev/",
       "domain": "build-redis-from-scratch.dev",
       "is_video": false,
-      "line": 152
+      "line": 443
     },
     {
       "id": "f8aa6df325",
@@ -1510,7 +1541,7 @@
       "url": "http://aosabook.org/en/500L/dagoba-an-in-memory-graph-database.html",
       "domain": "aosabook.org",
       "is_video": false,
-      "line": 153
+      "line": 444
     },
     {
       "id": "d0cb276605",
@@ -1524,7 +1555,7 @@
       "url": "http://aosabook.org/en/500L/dbdb-dog-bed-database.html",
       "domain": "aosabook.org",
       "is_video": false,
-      "line": 154
+      "line": 445
     },
     {
       "id": "facb723bc8",
@@ -1538,7 +1569,7 @@
       "url": "http://charlesleifer.com/blog/building-a-simple-redis-server-with-python/",
       "domain": "charlesleifer.com",
       "is_video": false,
-      "line": 155
+      "line": 446
     },
     {
       "id": "d731b129aa",
@@ -1552,7 +1583,7 @@
       "url": "https://dineshgowda.com/posts/build-your-own-persistent-kv-store/",
       "domain": "dineshgowda.com",
       "is_video": false,
-      "line": 156
+      "line": 447
     },
     {
       "id": "b57b90b2a2",
@@ -1566,7 +1597,7 @@
       "url": "https://skyzh.github.io/mini-lsm/",
       "domain": "skyzh.github.io",
       "is_video": false,
-      "line": 157
+      "line": 448
     },
     {
       "id": "6eda6b3949",
@@ -1580,7 +1611,7 @@
       "url": "https://tokio.rs/tokio/tutorial/setup",
       "domain": "tokio.rs",
       "is_video": false,
-      "line": 158
+      "line": 449
     },
     {
       "id": "8b826cf8fa",
@@ -1594,7 +1625,7 @@
       "url": "https://skyzh.github.io/vector-db-from-scratch/",
       "domain": "skyzh.github.io",
       "is_video": false,
-      "line": 159
+      "line": 450
     },
     {
       "id": "92d90e8002",
@@ -1608,7 +1639,7 @@
       "url": "https://github.com/tuannh982/query-planner-guide",
       "domain": "github.com",
       "is_video": false,
-      "line": 160
+      "line": 451
     },
     {
       "id": "f4bc271015",
@@ -1622,7 +1653,7 @@
       "url": "https://github.com/buildthingsuseful/build-your-own-kafka",
       "domain": "github.com",
       "is_video": false,
-      "line": 164
+      "line": 459
     },
     {
       "id": "7cdf1fce18",
@@ -1636,7 +1667,7 @@
       "url": "https://blog.lizzie.io/linux-containers-in-500-loc.html",
       "domain": "blog.lizzie.io",
       "is_video": false,
-      "line": 168
+      "line": 467
     },
     {
       "id": "8cd0a96eee",
@@ -1650,7 +1681,7 @@
       "url": "https://www.infoq.com/articles/build-a-container-golang",
       "domain": "infoq.com",
       "is_video": false,
-      "line": 169
+      "line": 468
     },
     {
       "id": "5d9d684e7d",
@@ -1664,7 +1695,7 @@
       "url": "https://www.youtube.com/watch?v=8fi7uSYlOdc",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 170
+      "line": 469
     },
     {
       "id": "39dd0022c7",
@@ -1678,7 +1709,7 @@
       "url": "https://github.com/Fewbytes/rubber-docker",
       "domain": "github.com",
       "is_video": false,
-      "line": 171
+      "line": 470
     },
     {
       "id": "33e4bd2890",
@@ -1692,7 +1723,7 @@
       "url": "https://github.com/tonybaloney/mocker",
       "domain": "github.com",
       "is_video": false,
-      "line": 172
+      "line": 471
     },
     {
       "id": "fd29ef49db",
@@ -1706,7 +1737,7 @@
       "url": "https://github.com/p8952/bocker",
       "domain": "github.com",
       "is_video": false,
-      "line": 173
+      "line": 472
     },
     {
       "id": "00d33d5d1a",
@@ -1720,7 +1751,7 @@
       "url": "https://medium.com/bumble-tech/home-grown-bytecode-interpreters-51e12d59b25c",
       "domain": "medium.com",
       "is_video": false,
-      "line": 177
+      "line": 480
     },
     {
       "id": "5d2c92bec3",
@@ -1734,7 +1765,7 @@
       "url": "http://web.archive.org/web/20200121100942/https://blog.felixangell.com/virtual-machine-in-c/",
       "domain": "web.archive.org",
       "is_video": false,
-      "line": 178
+      "line": 481
     },
     {
       "id": "82aa63bb34",
@@ -1748,7 +1779,7 @@
       "url": "https://justinmeiners.github.io/lc3-vm/",
       "domain": "justinmeiners.github.io",
       "is_video": false,
-      "line": 179
+      "line": 482
     },
     {
       "id": "bf3a955570",
@@ -1762,7 +1793,7 @@
       "url": "https://cturt.github.io/cinoop.html",
       "domain": "cturt.github.io",
       "is_video": false,
-      "line": 180
+      "line": 483
     },
     {
       "id": "ec75cdb32c",
@@ -1776,7 +1807,7 @@
       "url": "https://multigesture.net/articles/how-to-write-an-emulator-chip-8-interpreter/",
       "domain": "multigesture.net",
       "is_video": false,
-      "line": 181
+      "line": 484
     },
     {
       "id": "22a4c98d2e",
@@ -1790,7 +1821,7 @@
       "url": "http://www.codeslinger.co.uk/pages/projects/chip8.html",
       "domain": "codeslinger.co.uk",
       "is_video": false,
-      "line": 182
+      "line": 485
     },
     {
       "id": "1ef580e4ab",
@@ -1804,7 +1835,7 @@
       "url": "http://www.codeslinger.co.uk/pages/projects/gameboy.html",
       "domain": "codeslinger.co.uk",
       "is_video": false,
-      "line": 183
+      "line": 486
     },
     {
       "id": "c214a78c51",
@@ -1818,7 +1849,7 @@
       "url": "http://www.codeslinger.co.uk/pages/projects/mastersystem/memory.html",
       "domain": "codeslinger.co.uk",
       "is_video": false,
-      "line": 184
+      "line": 487
     },
     {
       "id": "23c85cac7d",
@@ -1832,7 +1863,7 @@
       "url": "https://www.youtube.com/playlist?list=PLrOv9FMX8xJHqMvSGB_9G9nZZ_4IgteYf",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 185
+      "line": 488
     },
     {
       "id": "467549da34",
@@ -1846,7 +1877,7 @@
       "url": "http://stevelosh.com/blog/2016/12/chip8-cpu/",
       "domain": "stevelosh.com",
       "is_video": false,
-      "line": 186
+      "line": 489
     },
     {
       "id": "922f49e5f7",
@@ -1860,7 +1891,7 @@
       "url": "http://imrannazar.com/GameBoy-Emulation-in-JavaScript",
       "domain": "imrannazar.com",
       "is_video": false,
-      "line": 187
+      "line": 490
     },
     {
       "id": "551838893f",
@@ -1874,7 +1905,7 @@
       "url": "http://omokute.blogspot.com.br/2012/06/emulation-basics-write-your-own-chip-8.html",
       "domain": "omokute.blogspot.com.br",
       "is_video": false,
-      "line": 188
+      "line": 491
     },
     {
       "id": "cc3962632f",
@@ -1888,7 +1919,7 @@
       "url": "https://jeremybanks.github.io/0dmg/",
       "domain": "jeremybanks.github.io",
       "is_video": false,
-      "line": 189
+      "line": 492
     },
     {
       "id": "c10412466e",
@@ -1902,7 +1933,7 @@
       "url": "https://jasonformat.com/wtf-is-jsx/",
       "domain": "jasonformat.com",
       "is_video": false,
-      "line": 193
+      "line": 500
     },
     {
       "id": "73f2a1545b",
@@ -1916,7 +1947,7 @@
       "url": "https://github.com/pomber/didact",
       "domain": "github.com",
       "is_video": false,
-      "line": 194
+      "line": 501
     },
     {
       "id": "abf5cdf270",
@@ -1930,7 +1961,7 @@
       "url": "https://www.youtube.com/watch?v=_MAD4Oly9yg",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 195
+      "line": 502
     },
     {
       "id": "5b549d8d1c",
@@ -1944,7 +1975,7 @@
       "url": "https://medium.com/@sweetpalma/gooact-react-in-160-lines-of-javascript-44e0742ad60f",
       "domain": "medium.com",
       "is_video": false,
-      "line": 196
+      "line": 503
     },
     {
       "id": "a584e2d4d4",
@@ -1958,7 +1989,7 @@
       "url": "https://hackernoon.com/learn-you-some-custom-react-renderers-aed7164a4199",
       "domain": "hackernoon.com",
       "is_video": false,
-      "line": 197
+      "line": 504
     },
     {
       "id": "463763b3d8",
@@ -1972,7 +2003,7 @@
       "url": "https://zapier.com/engineering/how-to-build-redux/",
       "domain": "zapier.com",
       "is_video": false,
-      "line": 198
+      "line": 505
     },
     {
       "id": "f5bd15a012",
@@ -1986,7 +2017,7 @@
       "url": "https://www.jamasoftware.com/blog/lets-write-redux/",
       "domain": "jamasoftware.com",
       "is_video": false,
-      "line": 199
+      "line": 506
     },
     {
       "id": "8b4d661a68",
@@ -2000,7 +2031,7 @@
       "url": "https://egghead.io/lessons/react-redux-implementing-store-from-scratch",
       "domain": "egghead.io",
       "is_video": true,
-      "line": 200
+      "line": 507
     },
     {
       "id": "a678ebefd2",
@@ -2014,7 +2045,7 @@
       "url": "https://blog.mgechev.com/2015/03/09/build-learn-your-own-light-lightweight-angularjs/",
       "domain": "blog.mgechev.com",
       "is_video": false,
-      "line": 201
+      "line": 508
     },
     {
       "id": "f0f78c7ad5",
@@ -2028,7 +2059,7 @@
       "url": "http://teropa.info/blog/2013/11/03/make-your-own-angular-part-1-scopes-and-digest.html",
       "domain": "teropa.info",
       "is_video": false,
-      "line": 202
+      "line": 509
     },
     {
       "id": "912c9c0ed1",
@@ -2042,7 +2073,7 @@
       "url": "https://medium.com/@deathmood/how-to-write-your-own-virtual-dom-ee74acc13060",
       "domain": "medium.com",
       "is_video": false,
-      "line": 203
+      "line": 510
     },
     {
       "id": "b3f3f1d055",
@@ -2056,7 +2087,7 @@
       "url": "https://mfrachet.github.io/create-frontend-framework/",
       "domain": "mfrachet.github.io",
       "is_video": false,
-      "line": 204
+      "line": 511
     },
     {
       "id": "50627b7637",
@@ -2070,7 +2101,7 @@
       "url": "https://pomb.us/build-your-own-react/",
       "domain": "pomb.us",
       "is_video": false,
-      "line": 205
+      "line": 512
     },
     {
       "id": "0b87b839e1",
@@ -2084,7 +2115,7 @@
       "url": "https://youtu.be/CGpMlWVcHok",
       "domain": "youtu.be",
       "is_video": true,
-      "line": 206
+      "line": 513
     },
     {
       "id": "a6f6c9e006",
@@ -2098,7 +2129,7 @@
       "url": "https://www.youtube.com/playlist?list=PLoKaNN3BjQX1OQmFzK9SJnFXEurm1-UxQ",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 207
+      "line": 514
     },
     {
       "id": "89394366f5",
@@ -2112,7 +2143,7 @@
       "url": "https://book.chibivue.land/",
       "domain": "book.chibivue.land",
       "is_video": false,
-      "line": 208
+      "line": 515
     },
     {
       "id": "69e615304c",
@@ -2126,7 +2157,7 @@
       "url": "https://handmadehero.org/",
       "domain": "handmadehero.org",
       "is_video": false,
-      "line": 212
+      "line": 523
     },
     {
       "id": "a376dfb689",
@@ -2140,7 +2171,7 @@
       "url": "https://nesdoug.com/",
       "domain": "nesdoug.com",
       "is_video": false,
-      "line": 213
+      "line": 524
     },
     {
       "id": "9acd898809",
@@ -2154,7 +2185,7 @@
       "url": "https://www.youtube.com/playlist?list=PLZ1QII7yudbc-Ky058TEaOstZHVbT-2hg",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 214
+      "line": 525
     },
     {
       "id": "cd61cf5395",
@@ -2168,7 +2199,7 @@
       "url": "https://www.youtube.com/playlist?list=PLSkJey49cOgTSj465v2KbLZ7LMn10bCF9",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 215
+      "line": 526
     },
     {
       "id": "bf542864e4",
@@ -2182,7 +2213,7 @@
       "url": "https://www.youtube.com/playlist?list=PLT6WFYYZE6uLMcPGS3qfpYm7T_gViYMMt",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 216
+      "line": 527
     },
     {
       "id": "265155dc11",
@@ -2196,7 +2227,7 @@
       "url": "https://www.youtube.com/playlist?list=PLkTXsX7igf8edTYU92nU-f5Ntzuf-RKvW",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 217
+      "line": 528
     },
     {
       "id": "9a30ea257e",
@@ -2210,7 +2241,7 @@
       "url": "https://www.youtube.com/playlist?list=PLkTXsX7igf8erbWGYT4iSAhpnJLJ0Nk5G",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 218
+      "line": 529
     },
     {
       "id": "acad49fd91",
@@ -2224,7 +2255,7 @@
       "url": "https://brennan.io/2015/06/12/tetris-reimplementation/",
       "domain": "brennan.io",
       "is_video": false,
-      "line": 219
+      "line": 530
     },
     {
       "id": "a7e328883c",
@@ -2238,7 +2269,7 @@
       "url": "https://learnopengl.com/In-Practice/2D-Game/Breakout",
       "domain": "learnopengl.com",
       "is_video": false,
-      "line": 220
+      "line": 531
     },
     {
       "id": "421ef4326c",
@@ -2252,7 +2283,7 @@
       "url": "http://lazyfoo.net/tutorials/SDL/",
       "domain": "lazyfoo.net",
       "is_video": false,
-      "line": 221
+      "line": 532
     },
     {
       "id": "cf5df88781",
@@ -2266,7 +2297,7 @@
       "url": "http://javilop.com/gamedev/tetris-tutorial-in-c-platform-independent-focused-in-game-logic-for-beginners/",
       "domain": "javilop.com",
       "is_video": false,
-      "line": 222
+      "line": 533
     },
     {
       "id": "3b46451d21",
@@ -2280,7 +2311,7 @@
       "url": "https://www.youtube.com/watch?v=ETvApbD5xRo&list=PLNOBk_id22bw6LXhrGfhVwqQIa-M2MsLa",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 223
+      "line": 534
     },
     {
       "id": "0483b8cdfc",
@@ -2294,7 +2325,7 @@
       "url": "https://www.youtube.com/playlist?list=PL006xsVEsbKjSKBmLu1clo85yLrwjY67X",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 224
+      "line": 535
     },
     {
       "id": "fbd70087ca",
@@ -2308,7 +2339,7 @@
       "url": "http://nicktasios.nl/posts/space-invaders-from-scratch-part-1.html",
       "domain": "nicktasios.nl",
       "is_video": false,
-      "line": 225
+      "line": 536
     },
     {
       "id": "231cecea85",
@@ -2322,7 +2353,7 @@
       "url": "http://scottlilly.com/learn-c-by-building-a-simple-rpg-index/",
       "domain": "scottlilly.com",
       "is_video": false,
-      "line": 226
+      "line": 537
     },
     {
       "id": "322bad0f35",
@@ -2336,7 +2367,7 @@
       "url": "https://roguesharp.wordpress.com/",
       "domain": "roguesharp.wordpress.com",
       "is_video": false,
-      "line": 227
+      "line": 538
     },
     {
       "id": "a4f1a3330a",
@@ -2350,7 +2381,7 @@
       "url": "https://scottlilly.com/build-a-cwpf-rpg/",
       "domain": "scottlilly.com",
       "is_video": false,
-      "line": 228
+      "line": 539
     },
     {
       "id": "d127c7e387",
@@ -2364,7 +2395,7 @@
       "url": "https://www.youtube.com/playlist?list=PLDZujg-VgQlZUy1iCqBbe5faZLMkA3g2x",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 229
+      "line": 540
     },
     {
       "id": "916d865954",
@@ -2378,7 +2409,7 @@
       "url": "https://www.youtube.com/watch?v=om59cwR7psI&list=PL_QPQmz5C6WUF-pOQDsbsKbaBZqXj4qSq",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 230
+      "line": 541
     },
     {
       "id": "dbacc571d8",
@@ -2392,7 +2423,7 @@
       "url": "https://www.youtube.com/watch?v=025QFeZfeyM",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 231
+      "line": 542
     },
     {
       "id": "fe0c935c93",
@@ -2406,7 +2437,7 @@
       "url": "https://ahbejarano.gitbook.io/lwjglgamedev/",
       "domain": "ahbejarano.gitbook.io",
       "is_video": false,
-      "line": 232
+      "line": 543
     },
     {
       "id": "cd9c24585f",
@@ -2420,7 +2451,7 @@
       "url": "https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_breakout_game_Phaser",
       "domain": "developer.mozilla.org",
       "is_video": false,
-      "line": 233
+      "line": 544
     },
     {
       "id": "6c909fdd36",
@@ -2434,7 +2465,7 @@
       "url": "http://www.lessmilk.com/tutorial/flappy-bird-phaser-1",
       "domain": "lessmilk.com",
       "is_video": false,
-      "line": 234
+      "line": 545
     },
     {
       "id": "d1b450190f",
@@ -2448,7 +2479,7 @@
       "url": "https://auth0.com/blog/developing-games-with-react-redux-and-svg-part-1/",
       "domain": "auth0.com",
       "is_video": false,
-      "line": 235
+      "line": 546
     },
     {
       "id": "3bd3050acf",
@@ -2462,7 +2493,7 @@
       "url": "https://www.youtube.com/watch?v=aXwCrtAo4Wc",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 236
+      "line": 547
     },
     {
       "id": "9b67f7bdc2",
@@ -2476,7 +2507,7 @@
       "url": "https://gamedevelopment.tutsplus.com/tutorials/how-to-make-your-first-roguelike--gamedev-13677",
       "domain": "gamedevelopment.tutsplus.com",
       "is_video": false,
-      "line": 237
+      "line": 548
     },
     {
       "id": "0d71443819",
@@ -2490,7 +2521,7 @@
       "url": "https://medium.freecodecamp.org/think-like-a-programmer-how-to-build-snake-using-only-javascript-html-and-css-7b1479c3339e",
       "domain": "medium.freecodecamp.org",
       "is_video": false,
-      "line": 238
+      "line": 549
     },
     {
       "id": "2c1642bf61",
@@ -2504,7 +2535,7 @@
       "url": "https://github.com/SSYGEN/blog/issues/30",
       "domain": "github.com",
       "is_video": false,
-      "line": 239
+      "line": 550
     },
     {
       "id": "a07b24ecc1",
@@ -2518,7 +2549,7 @@
       "url": "https://pythonprogramming.net/pygame-python-3-part-1-intro/",
       "domain": "pythonprogramming.net",
       "is_video": false,
-      "line": 240
+      "line": 551
     },
     {
       "id": "d4062efb8a",
@@ -2532,7 +2563,7 @@
       "url": "https://inventwithpython.com/makinggames.pdf",
       "domain": "inventwithpython.com",
       "is_video": false,
-      "line": 241
+      "line": 552
     },
     {
       "id": "18953cd07c",
@@ -2546,7 +2577,7 @@
       "url": "http://rogueliketutorials.com/",
       "domain": "rogueliketutorials.com",
       "is_video": false,
-      "line": 242
+      "line": 553
     },
     {
       "id": "c030146aab",
@@ -2560,7 +2591,7 @@
       "url": "https://leanpub.com/developing-games-with-ruby/read",
       "domain": "leanpub.com",
       "is_video": false,
-      "line": 243
+      "line": 554
     },
     {
       "id": "c98626c35d",
@@ -2574,7 +2605,7 @@
       "url": "https://www.diatomenterprises.com/gamedev-on-ruby-why-not/",
       "domain": "diatomenterprises.com",
       "is_video": false,
-      "line": 244
+      "line": 555
     },
     {
       "id": "2d8fac1c08",
@@ -2588,7 +2619,7 @@
       "url": "https://a5huynh.github.io/posts/2018/adventures-in-rust/",
       "domain": "a5huynh.github.io",
       "is_video": false,
-      "line": 245
+      "line": 556
     },
     {
       "id": "9e9a938073",
@@ -2602,7 +2633,7 @@
       "url": "https://tomassedovic.github.io/roguelike-tutorial/",
       "domain": "tomassedovic.github.io",
       "is_video": false,
-      "line": 246
+      "line": 557
     },
     {
       "id": "65b98ea783",
@@ -2616,7 +2647,7 @@
       "url": "http://stefan.saasen.me/articles/git-clone-in-haskell-from-the-bottom-up/",
       "domain": "stefan.saasen.me",
       "is_video": false,
-      "line": 250
+      "line": 565
     },
     {
       "id": "7547398f75",
@@ -2630,7 +2661,7 @@
       "url": "http://gitlet.maryrosecook.com/docs/gitlet.html",
       "domain": "gitlet.maryrosecook.com",
       "is_video": false,
-      "line": 251
+      "line": 566
     },
     {
       "id": "eb797a54c0",
@@ -2644,7 +2675,7 @@
       "url": "https://kushagra.dev/blog/build-git-learn-git/",
       "domain": "kushagra.dev",
       "is_video": false,
-      "line": 252
+      "line": 567
     },
     {
       "id": "09409d9f1c",
@@ -2658,7 +2689,7 @@
       "url": "https://omar-ahmed-elshiekh.github.io/git-php-doc-website/",
       "domain": "omar-ahmed-elshiekh.github.io",
       "is_video": false,
-      "line": 253
+      "line": 568
     },
     {
       "id": "6956089100",
@@ -2672,7 +2703,7 @@
       "url": "https://benhoyt.com/writings/pygit/",
       "domain": "benhoyt.com",
       "is_video": false,
-      "line": 254
+      "line": 569
     },
     {
       "id": "971ff4bfa7",
@@ -2686,7 +2717,7 @@
       "url": "https://wyag.thb.lt/",
       "domain": "wyag.thb.lt",
       "is_video": false,
-      "line": 255
+      "line": 570
     },
     {
       "id": "f2c67d846d",
@@ -2700,7 +2731,7 @@
       "url": "https://www.leshenko.net/p/ugit/",
       "domain": "leshenko.net",
       "is_video": false,
-      "line": 256
+      "line": 571
     },
     {
       "id": "50b75f469e",
@@ -2714,7 +2745,7 @@
       "url": "https://robots.thoughtbot.com/rebuilding-git-in-ruby",
       "domain": "robots.thoughtbot.com",
       "is_video": false,
-      "line": 257
+      "line": 572
     },
     {
       "id": "b7db7e09b9",
@@ -2728,7 +2759,7 @@
       "url": "https://medium.com/p/e0354e914402",
       "domain": "medium.com",
       "is_video": false,
-      "line": 261
+      "line": 580
     },
     {
       "id": "901f2e7ada",
@@ -2742,7 +2773,7 @@
       "url": "https://danluu.com/malloc-tutorial/",
       "domain": "danluu.com",
       "is_video": false,
-      "line": 262
+      "line": 581
     },
     {
       "id": "ac9a8c4b1a",
@@ -2756,7 +2787,7 @@
       "url": "http://beej.us/guide/bgnet/",
       "domain": "beej.us",
       "is_video": false,
-      "line": 266
+      "line": 589
     },
     {
       "id": "515c7994be",
@@ -2770,7 +2801,7 @@
       "url": "http://www.saminiir.com/lets-code-tcp-ip-stack-1-ethernet-arp/",
       "domain": "saminiir.com",
       "is_video": false,
-      "line": 267
+      "line": 590
     },
     {
       "id": "dfcc0a13e5",
@@ -2785,7 +2816,7 @@
       "url": "https://github.com/peiyuanix/build-your-own-zerotier",
       "domain": "github.com",
       "is_video": false,
-      "line": 268
+      "line": 591
     },
     {
       "id": "f7484125c7",
@@ -2799,7 +2830,7 @@
       "url": "https://medium.com/geckoboard-under-the-hood/how-to-build-a-network-stack-in-ruby-f73aeb1b661b",
       "domain": "medium.com",
       "is_video": false,
-      "line": 269
+      "line": 592
     },
     {
       "id": "ad0931134a",
@@ -2813,7 +2844,7 @@
       "url": "https://web.archive.org/web/2012/http://www.codeproject.com/Articles/11285/Neural-Network-OCR",
       "domain": "web.archive.org",
       "is_video": false,
-      "line": 273
+      "line": 600
     },
     {
       "id": "affb84b8cb",
@@ -2827,7 +2858,7 @@
       "url": "https://medium.com/data-science/building-neural-networks-in-f-part-1-a2832ae972e6",
       "domain": "medium.com",
       "is_video": false,
-      "line": 274
+      "line": 601
     },
     {
       "id": "ba4b477320",
@@ -2841,7 +2872,7 @@
       "url": "https://medium.com/data-science/building-neural-networks-in-f-part-2-training-evaluation-5e3a68889da6",
       "domain": "medium.com",
       "is_video": false,
-      "line": 275
+      "line": 602
     },
     {
       "id": "7a373838c4",
@@ -2855,7 +2886,7 @@
       "url": "https://made2591.github.io/posts/neuralnetwork",
       "domain": "made2591.github.io",
       "is_video": false,
-      "line": 276
+      "line": 603
     },
     {
       "id": "c9e9303ca4",
@@ -2869,7 +2900,7 @@
       "url": "https://sausheong.github.io/posts/how-to-build-a-simple-artificial-neural-network-with-go/",
       "domain": "sausheong.github.io",
       "is_video": false,
-      "line": 277
+      "line": 604
     },
     {
       "id": "2f092550c2",
@@ -2883,7 +2914,7 @@
       "url": "https://datadan.io/blog/neural-net-with-go",
       "domain": "datadan.io",
       "is_video": false,
-      "line": 278
+      "line": 605
     },
     {
       "id": "3ddf8326ee",
@@ -2897,7 +2928,7 @@
       "url": "https://blog.jle.im/entry/practical-dependent-types-in-haskell-1.html",
       "domain": "blog.jle.im",
       "is_video": false,
-      "line": 279
+      "line": 606
     },
     {
       "id": "b38c3bb56f",
@@ -2912,7 +2943,7 @@
       "url": "https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aCibgK1PTWWu9by6XFdCfh",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 280
+      "line": 607
     },
     {
       "id": "44c8be5be9",
@@ -2926,7 +2957,7 @@
       "url": "https://hackernoon.com/neural-networks-from-scratch-for-javascript-linguists-part1-the-perceptron-632a4d1fbad2",
       "domain": "hackernoon.com",
       "is_video": false,
-      "line": 281
+      "line": 608
     },
     {
       "id": "ef7a9bc797",
@@ -2940,7 +2971,7 @@
       "url": "https://iamtrask.github.io/2015/07/12/basic-python-network/",
       "domain": "iamtrask.github.io",
       "is_video": false,
-      "line": 282
+      "line": 609
     },
     {
       "id": "fcd4baa101",
@@ -2954,7 +2985,7 @@
       "url": "https://github.com/roiamiel1/Build-Deep-Learning-From-Scratch",
       "domain": "github.com",
       "is_video": false,
-      "line": 283
+      "line": 610
     },
     {
       "id": "19f31e1420",
@@ -2968,7 +2999,7 @@
       "url": "https://victorzhou.com/blog/intro-to-neural-networks/",
       "domain": "victorzhou.com",
       "is_video": false,
-      "line": 284
+      "line": 611
     },
     {
       "id": "3e3c23a00f",
@@ -2982,7 +3013,7 @@
       "url": "http://aosabook.org/en/500L/optical-character-recognition-ocr.html",
       "domain": "aosabook.org",
       "is_video": false,
-      "line": 285
+      "line": 612
     },
     {
       "id": "05278e03f5",
@@ -2996,7 +3027,7 @@
       "url": "https://navoshta.com/traffic-signs-classification/",
       "domain": "navoshta.com",
       "is_video": false,
-      "line": 286
+      "line": 613
     },
     {
       "id": "9ead10918c",
@@ -3010,7 +3041,7 @@
       "url": "https://towardsdatascience.com/how-to-generate-music-using-a-lstm-neural-network-in-keras-68786834d4c5",
       "domain": "towardsdatascience.com",
       "is_video": false,
-      "line": 287
+      "line": 614
     },
     {
       "id": "51098b787f",
@@ -3024,7 +3055,7 @@
       "url": "https://victorzhou.com/blog/intro-to-cnns-part-1/",
       "domain": "victorzhou.com",
       "is_video": false,
-      "line": 288
+      "line": 615
     },
     {
       "id": "3f144b4792",
@@ -3038,7 +3069,7 @@
       "url": "https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 289
+      "line": 616
     },
     {
       "id": "d2f49d42c1",
@@ -3052,7 +3083,7 @@
       "url": "http://neuralnetworksanddeeplearning.com/",
       "domain": "neuralnetworksanddeeplearning.com",
       "is_video": false,
-      "line": 290
+      "line": 617
     },
     {
       "id": "1c8a0cd383",
@@ -3066,7 +3097,7 @@
       "url": "https://github.com/xames3/slowtorch",
       "domain": "github.com",
       "is_video": false,
-      "line": 291
+      "line": 618
     },
     {
       "id": "14acb10a03",
@@ -3080,7 +3111,7 @@
       "url": "https://ai.palashkantikundu.in",
       "domain": "ai.palashkantikundu.in",
       "is_video": false,
-      "line": 292
+      "line": 619
     },
     {
       "id": "9e4bbb0397",
@@ -3094,7 +3125,7 @@
       "url": "http://joebergeron.io/posts/post_two.html",
       "domain": "joebergeron.io",
       "is_video": false,
-      "line": 296
+      "line": 627
     },
     {
       "id": "0bc30c18a1",
@@ -3108,7 +3139,7 @@
       "url": "http://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/os/index.html",
       "domain": "cl.cam.ac.uk",
       "is_video": false,
-      "line": 297
+      "line": 628
     },
     {
       "id": "1270ac9256",
@@ -3122,7 +3153,7 @@
       "url": "https://medium.com/@7amza.dridi/part-1-simple-bootloader-for-linux-6fec2ba20346",
       "domain": "medium.com",
       "is_video": false,
-      "line": 298
+      "line": 629
     },
     {
       "id": "a7c153fd34",
@@ -3136,7 +3167,7 @@
       "url": "https://www.youtube.com/watch?v=ZjwvMcP3Nf0&list=PLU94OURih-CiP4WxKSMt3UcwMSDM3aTtX",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 299
+      "line": 630
     },
     {
       "id": "6983389d79",
@@ -3150,7 +3181,7 @@
       "url": "https://tuhdo.github.io/os01/",
       "domain": "tuhdo.github.io",
       "is_video": false,
-      "line": 300
+      "line": 631
     },
     {
       "id": "c793310d5f",
@@ -3164,7 +3195,7 @@
       "url": "https://littleosbook.github.io/",
       "domain": "littleosbook.github.io",
       "is_video": false,
-      "line": 301
+      "line": 632
     },
     {
       "id": "69275fecbd",
@@ -3178,7 +3209,7 @@
       "url": "https://web.archive.org/web/2020/https://jamesmolloy.co.uk/tutorial_html/",
       "domain": "web.archive.org",
       "is_video": false,
-      "line": 302
+      "line": 633
     },
     {
       "id": "d205cbc537",
@@ -3192,7 +3223,7 @@
       "url": "https://arjunsreedharan.org/post/82710718100/kernel-101-lets-write-a-kernel",
       "domain": "arjunsreedharan.org",
       "is_video": false,
-      "line": 303
+      "line": 634
     },
     {
       "id": "3b89848b52",
@@ -3206,7 +3237,7 @@
       "url": "https://arjunsreedharan.org/post/99370248137/kernel-201-lets-write-a-kernel-with-keyboard",
       "domain": "arjunsreedharan.org",
       "is_video": false,
-      "line": 304
+      "line": 635
     },
     {
       "id": "a234193cd3",
@@ -3220,7 +3251,7 @@
       "url": "https://github.com/jserv/mini-arm-os",
       "domain": "github.com",
       "is_video": false,
-      "line": 305
+      "line": 636
     },
     {
       "id": "ee190b9e02",
@@ -3234,7 +3265,7 @@
       "url": "https://github.com/cfenollosa/os-tutorial",
       "domain": "github.com",
       "is_video": false,
-      "line": 306
+      "line": 637
     },
     {
       "id": "d0a877f258",
@@ -3248,7 +3279,7 @@
       "url": "https://blog.holbertonschool.com/hack-the-virtual-memory-c-strings-proc/",
       "domain": "blog.holbertonschool.com",
       "is_video": false,
-      "line": 307
+      "line": 638
     },
     {
       "id": "d42adcec5d",
@@ -3262,7 +3293,7 @@
       "url": "https://github.com/s-matyukevich/raspberry-pi-os",
       "domain": "github.com",
       "is_video": false,
-      "line": 308
+      "line": 639
     },
     {
       "id": "b543132436",
@@ -3276,7 +3307,7 @@
       "url": "https://medium.com/@lduck11007/operating-systems-development-for-dummies-3d4d786e8ac",
       "domain": "medium.com",
       "is_video": false,
-      "line": 309
+      "line": 640
     },
     {
       "id": "36bad56efd",
@@ -3290,7 +3321,7 @@
       "url": "https://operating-system-in-1000-lines.vercel.app/en/",
       "domain": "operating-system-in-1000-lines.vercel.app",
       "is_video": false,
-      "line": 310
+      "line": 641
     },
     {
       "id": "5cb389d745",
@@ -3304,7 +3335,7 @@
       "url": "https://www.youtube.com/playlist?list=PLHh55M_Kq4OApWScZyPl5HhgsTJS9MZ6M",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 311
+      "line": 642
     },
     {
       "id": "e3d73e0799",
@@ -3318,7 +3349,7 @@
       "url": "http://3zanders.co.uk/2017/10/13/writing-a-bootloader/",
       "domain": "3zanders.co.uk",
       "is_video": false,
-      "line": 312
+      "line": 643
     },
     {
       "id": "2bd9f58c44",
@@ -3332,7 +3363,7 @@
       "url": "https://os.phil-opp.com/",
       "domain": "os.phil-opp.com",
       "is_video": false,
-      "line": 313
+      "line": 644
     },
     {
       "id": "c375c4d54a",
@@ -3346,7 +3377,7 @@
       "url": "https://osblog.stephenmarz.com/",
       "domain": "osblog.stephenmarz.com",
       "is_video": false,
-      "line": 314
+      "line": 645
     },
     {
       "id": "15a254f6f7",
@@ -3360,7 +3391,7 @@
       "url": "https://linuxfromscratch.org/lfs",
       "domain": "linuxfromscratch.org",
       "is_video": false,
-      "line": 315
+      "line": 646
     },
     {
       "id": "4728378451",
@@ -3374,7 +3405,7 @@
       "url": "https://www.toptal.com/game/video-game-physics-part-i-an-introduction-to-rigid-body-dynamics",
       "domain": "toptal.com",
       "is_video": false,
-      "line": 319
+      "line": 654
     },
     {
       "id": "3f8010e51d",
@@ -3388,7 +3419,7 @@
       "url": "http://allenchou.net/game-physics-series/",
       "domain": "allenchou.net",
       "is_video": false,
-      "line": 320
+      "line": 655
     },
     {
       "id": "8d53d6eab0",
@@ -3402,7 +3433,7 @@
       "url": "https://gamedevelopment.tutsplus.com/series/how-to-create-a-custom-physics-engine--gamedev-12715",
       "domain": "gamedevelopment.tutsplus.com",
       "is_video": false,
-      "line": 321
+      "line": 656
     },
     {
       "id": "2f63887a25",
@@ -3416,7 +3447,7 @@
       "url": "https://www.youtube.com/playlist?list=PLEETnX-uPtBXm1KEr_2zQ6K_0hoGH6JJ0",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 322
+      "line": 657
     },
     {
       "id": "36b272e7df",
@@ -3430,7 +3461,7 @@
       "url": "https://www.youtube.com/playlist?list=PLSlpr6o9vURwq3oxVZSimY8iC-cdd3kIs",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 323
+      "line": 658
     },
     {
       "id": "57a802ea40",
@@ -3444,7 +3475,7 @@
       "url": "http://buildnewgames.com/gamephysics/",
       "domain": "buildnewgames.com",
       "is_video": false,
-      "line": 324
+      "line": 659
     },
     {
       "id": "e815a21d06",
@@ -3458,7 +3489,7 @@
       "url": "http://buildnewgames.com/broad-phase-collision-detection/",
       "domain": "buildnewgames.com",
       "is_video": false,
-      "line": 325
+      "line": 660
     },
     {
       "id": "42dc47946c",
@@ -3472,7 +3503,7 @@
       "url": "https://developer.ibm.com/tutorials/wa-build2dphysicsengine/?mhsrc=ibmsearch_a&mhq=2dphysic",
       "domain": "developer.ibm.com",
       "is_video": false,
-      "line": 326
+      "line": 661
     },
     {
       "id": "9ecda8e716",
@@ -3486,7 +3517,7 @@
       "url": "https://github.com/BrunoLevy/learn-fpga/tree/master/FemtoRV/TUTORIALS/FROM_BLINKER_TO_RISCV",
       "domain": "github.com",
       "is_video": false,
-      "line": 330
+      "line": 669
     },
     {
       "id": "098e23d4f3",
@@ -3500,7 +3531,7 @@
       "url": "https://github.com/kanaka/mal#mal---make-a-lisp",
       "domain": "github.com",
       "is_video": false,
-      "line": 334
+      "line": 677
     },
     {
       "id": "d708aac813",
@@ -3514,7 +3545,7 @@
       "url": "https://github.com/nornagon/jonesforth/blob/master/jonesforth.S",
       "domain": "github.com",
       "is_video": false,
-      "line": 335
+      "line": 678
     },
     {
       "id": "329e7cb309",
@@ -3528,7 +3559,7 @@
       "url": "http://journal.stuffwithstuff.com/2013/12/08/babys-first-garbage-collector/",
       "domain": "journal.stuffwithstuff.com",
       "is_video": false,
-      "line": 336
+      "line": 679
     },
     {
       "id": "e335b7b433",
@@ -3542,7 +3573,7 @@
       "url": "http://www.buildyourownlisp.com/",
       "domain": "buildyourownlisp.com",
       "is_video": false,
-      "line": 337
+      "line": 680
     },
     {
       "id": "8a1df5f411",
@@ -3556,7 +3587,7 @@
       "url": "http://maplant.com/gc.html",
       "domain": "maplant.com",
       "is_video": false,
-      "line": 338
+      "line": 681
     },
     {
       "id": "53a3a09741",
@@ -3570,7 +3601,7 @@
       "url": "https://github.com/lotabout/write-a-C-interpreter",
       "domain": "github.com",
       "is_video": false,
-      "line": 339
+      "line": 682
     },
     {
       "id": "04df93efaf",
@@ -3584,7 +3615,7 @@
       "url": "https://github.com/lotabout/Let-s-build-a-compiler",
       "domain": "github.com",
       "is_video": false,
-      "line": 340
+      "line": 683
     },
     {
       "id": "3f9b527566",
@@ -3598,7 +3629,7 @@
       "url": "http://craftinginterpreters.com/a-bytecode-virtual-machine.html",
       "domain": "craftinginterpreters.com",
       "is_video": false,
-      "line": 341
+      "line": 684
     },
     {
       "id": "55f2b61fc0",
@@ -3612,7 +3643,7 @@
       "url": "https://github.com/DoctorWkt/acwj",
       "domain": "github.com",
       "is_video": false,
-      "line": 342
+      "line": 685
     },
     {
       "id": "322172c53a",
@@ -3626,7 +3657,7 @@
       "url": "https://bernsteinbear.com/blog/compiling-a-lisp-0/",
       "domain": "bernsteinbear.com",
       "is_video": false,
-      "line": 343
+      "line": 686
     },
     {
       "id": "7c24c1680c",
@@ -3640,7 +3671,7 @@
       "url": "https://gnuu.org/2009/09/18/writing-your-own-toy-compiler/",
       "domain": "gnuu.org",
       "is_video": false,
-      "line": 344
+      "line": 687
     },
     {
       "id": "7343bbe840",
@@ -3654,7 +3685,7 @@
       "url": "https://www.youtube.com/watch?v=eF9qWbuQLuw",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 345
+      "line": 688
     },
     {
       "id": "d47ac951c3",
@@ -3668,7 +3699,7 @@
       "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html",
       "domain": "llvm.org",
       "is_video": false,
-      "line": 346
+      "line": 689
     },
     {
       "id": "d6a95ad2a5",
@@ -3683,7 +3714,7 @@
       "url": "https://mukulrathi.com/create-your-own-programming-language/intro-to-compiler/",
       "domain": "mukulrathi.com",
       "is_video": false,
-      "line": 347
+      "line": 690
     },
     {
       "id": "8cfb48f4ef",
@@ -3697,7 +3728,7 @@
       "url": "https://fsharpforfunandprofit.com/posts/understanding-parser-combinators/",
       "domain": "fsharpforfunandprofit.com",
       "is_video": false,
-      "line": 348
+      "line": 691
     },
     {
       "id": "76922fce5d",
@@ -3711,7 +3742,7 @@
       "url": "https://www.youtube.com/watch?v=zMJYoYwOCd4",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 349
+      "line": 692
     },
     {
       "id": "2dc8884639",
@@ -3725,7 +3756,7 @@
       "url": "https://github.com/hazbo/the-super-tiny-compiler",
       "domain": "github.com",
       "is_video": false,
-      "line": 350
+      "line": 693
     },
     {
       "id": "b3ed8c6324",
@@ -3739,7 +3770,7 @@
       "url": "https://www.youtube.com/watch?v=HxaD_trXwRE",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 351
+      "line": 694
     },
     {
       "id": "66963c2fbb",
@@ -3753,7 +3784,7 @@
       "url": "https://g-ford.github.io/cradle/",
       "domain": "g-ford.github.io",
       "is_video": false,
-      "line": 352
+      "line": 695
     },
     {
       "id": "9c07aaaab0",
@@ -3767,7 +3798,7 @@
       "url": "https://web.archive.org/web/2020/https://dev.stephendiehl.com/fun/",
       "domain": "web.archive.org",
       "is_video": false,
-      "line": 353
+      "line": 696
     },
     {
       "id": "66d256c60e",
@@ -3781,7 +3812,7 @@
       "url": "https://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours",
       "domain": "en.wikibooks.org",
       "is_video": false,
-      "line": 354
+      "line": 697
     },
     {
       "id": "030193168f",
@@ -3795,7 +3826,7 @@
       "url": "https://www.wespiser.com/writings/wyas/home.html",
       "domain": "wespiser.com",
       "is_video": false,
-      "line": 355
+      "line": 698
     },
     {
       "id": "a423619d6e",
@@ -3809,7 +3840,7 @@
       "url": "http://craftinginterpreters.com/a-tree-walk-interpreter.html",
       "domain": "craftinginterpreters.com",
       "is_video": false,
-      "line": 356
+      "line": 699
     },
     {
       "id": "2d669e7042",
@@ -3823,7 +3854,7 @@
       "url": "http://jakubdziworski.github.io/categories.html#Enkel-ref",
       "domain": "jakubdziworski.github.io",
       "is_video": false,
-      "line": 357
+      "line": 700
     },
     {
       "id": "62f0e1c8ba",
@@ -3837,7 +3868,7 @@
       "url": "https://github.com/jamiebuilds/the-super-tiny-compiler",
       "domain": "github.com",
       "is_video": false,
-      "line": 358
+      "line": 701
     },
     {
       "id": "3e199360c0",
@@ -3851,7 +3882,7 @@
       "url": "https://github.com/keyz/the-super-tiny-interpreter",
       "domain": "github.com",
       "is_video": false,
-      "line": 359
+      "line": 702
     },
     {
       "id": "ba3943642b",
@@ -3865,7 +3896,7 @@
       "url": "https://maryrosecook.com/blog/post/little-lisp-interpreter",
       "domain": "maryrosecook.com",
       "is_video": false,
-      "line": 360
+      "line": 703
     },
     {
       "id": "b403309b01",
@@ -3879,7 +3910,7 @@
       "url": "http://lisperator.net/pltut/",
       "domain": "lisperator.net",
       "is_video": false,
-      "line": 361
+      "line": 704
     },
     {
       "id": "20106e3980",
@@ -3893,7 +3924,7 @@
       "url": "https://idiocy.org/lets-go-write-a-lisp/part-1.html",
       "domain": "idiocy.org",
       "is_video": false,
-      "line": 362
+      "line": 705
     },
     {
       "id": "d87effa9d4",
@@ -3907,7 +3938,7 @@
       "url": "https://norasandler.com/2017/11/29/Write-a-Compiler.html",
       "domain": "norasandler.com",
       "is_video": false,
-      "line": 363
+      "line": 706
     },
     {
       "id": "68e7de1c99",
@@ -3921,7 +3952,7 @@
       "url": "https://bernsteinbear.com/blog/lisp/",
       "domain": "bernsteinbear.com",
       "is_video": false,
-      "line": 364
+      "line": 707
     },
     {
       "id": "4ed6bab16a",
@@ -3935,7 +3966,7 @@
       "url": "https://compilers.iecc.com/crenshaw/",
       "domain": "compilers.iecc.com",
       "is_video": false,
-      "line": 365
+      "line": 708
     },
     {
       "id": "e218d4161a",
@@ -3949,7 +3980,7 @@
       "url": "http://aosabook.org/en/500L/a-python-interpreter-written-in-python.html",
       "domain": "aosabook.org",
       "is_video": false,
-      "line": 366
+      "line": 709
     },
     {
       "id": "9e9ecc5df4",
@@ -3963,7 +3994,7 @@
       "url": "http://khamidou.com/compilers/lisp.py/",
       "domain": "khamidou.com",
       "is_video": false,
-      "line": 367
+      "line": 710
     },
     {
       "id": "508897c7b3",
@@ -3977,7 +4008,7 @@
       "url": "http://norvig.com/lispy.html",
       "domain": "norvig.com",
       "is_video": false,
-      "line": 368
+      "line": 711
     },
     {
       "id": "910361c810",
@@ -3991,7 +4022,7 @@
       "url": "https://ruslanspivak.com/lsbasi-part1/",
       "domain": "ruslanspivak.com",
       "is_video": false,
-      "line": 369
+      "line": 712
     },
     {
       "id": "96300cb29a",
@@ -4005,7 +4036,7 @@
       "url": "https://www.youtube.com/watch?v=dj9CBS3ikGA&list=PLZQftyCk7_SdoVexSmwy_tBgs7P0b97yD&index=1",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 370
+      "line": 713
     },
     {
       "id": "5ef7c2fd36",
@@ -4019,7 +4050,7 @@
       "url": "https://build-your-own.org/compiler/",
       "domain": "build-your-own.org",
       "is_video": false,
-      "line": 371
+      "line": 714
     },
     {
       "id": "701b82dd3d",
@@ -4033,7 +4064,7 @@
       "url": "https://beautifulracket.com/",
       "domain": "beautifulracket.com",
       "is_video": false,
-      "line": 372
+      "line": 715
     },
     {
       "id": "8d3067d5c6",
@@ -4047,7 +4078,7 @@
       "url": "https://www.destroyallsoftware.com/screencasts/catalog/a-compiler-from-scratch",
       "domain": "destroyallsoftware.com",
       "is_video": false,
-      "line": 373
+      "line": 716
     },
     {
       "id": "11c70d4899",
@@ -4061,7 +4092,7 @@
       "url": "https://blog.beezwax.net/2017/07/07/writing-a-markdown-compiler/",
       "domain": "blog.beezwax.net",
       "is_video": false,
-      "line": 374
+      "line": 717
     },
     {
       "id": "3889509c2d",
@@ -4075,7 +4106,7 @@
       "url": "https://bodil.lol/parser-combinators/",
       "domain": "bodil.lol",
       "is_video": false,
-      "line": 375
+      "line": 718
     },
     {
       "id": "2057bb6b51",
@@ -4089,7 +4120,7 @@
       "url": "https://www.uraimo.com/2017/02/05/building-a-lisp-from-scratch-with-swift/",
       "domain": "uraimo.com",
       "is_video": false,
-      "line": 376
+      "line": 719
     },
     {
       "id": "a4ef517172",
@@ -4103,7 +4134,7 @@
       "url": "https://blog.scottlogic.com/2019/05/17/webassembly-compiler.html",
       "domain": "blog.scottlogic.com",
       "is_video": false,
-      "line": 377
+      "line": 720
     },
     {
       "id": "86d8c968e1",
@@ -4117,7 +4148,7 @@
       "url": "https://www.cs.princeton.edu/courses/archive/spr09/cos333/beautiful.html",
       "domain": "cs.princeton.edu",
       "is_video": false,
-      "line": 381
+      "line": 728
     },
     {
       "id": "f8361d594f",
@@ -4131,7 +4162,7 @@
       "url": "https://swtch.com/~rsc/regexp/regexp1.html",
       "domain": "swtch.com",
       "is_video": false,
-      "line": 382
+      "line": 729
     },
     {
       "id": "c2ab05b244",
@@ -4145,7 +4176,7 @@
       "url": "https://rhaeguard.github.io/posts/regex",
       "domain": "rhaeguard.github.io",
       "is_video": false,
-      "line": 383
+      "line": 730
     },
     {
       "id": "66f248f912",
@@ -4159,7 +4190,7 @@
       "url": "https://nickdrane.com/build-your-own-regex/",
       "domain": "nickdrane.com",
       "is_video": false,
-      "line": 384
+      "line": 731
     },
     {
       "id": "593176af4d",
@@ -4173,7 +4204,7 @@
       "url": "http://dpk.io/dregs/toydregs",
       "domain": "dpk.io",
       "is_video": false,
-      "line": 385
+      "line": 732
     },
     {
       "id": "d35e04ad84",
@@ -4187,7 +4218,7 @@
       "url": "https://deniskyashif.com/2019/02/17/implementing-a-regular-expression-engine/",
       "domain": "deniskyashif.com",
       "is_video": false,
-      "line": 386
+      "line": 733
     },
     {
       "id": "644ad477a3",
@@ -4201,7 +4232,7 @@
       "url": "https://perl.plover.com/Regex/article.html",
       "domain": "perl.plover.com",
       "is_video": false,
-      "line": 387
+      "line": 734
     },
     {
       "id": "db8c1f7f7f",
@@ -4215,7 +4246,7 @@
       "url": "https://build-your-own.org/b2a/r0_intro",
       "domain": "build-your-own.org",
       "is_video": false,
-      "line": 388
+      "line": 735
     },
     {
       "id": "211648342d",
@@ -4229,7 +4260,7 @@
       "url": "https://rcoh.svbtle.com/no-magic-regular-expressions",
       "domain": "rcoh.svbtle.com",
       "is_video": false,
-      "line": 389
+      "line": 736
     },
     {
       "id": "5dcb1a2859",
@@ -4243,7 +4274,7 @@
       "url": "https://www.algolia.com/blog/engineering/real-demo-fake-css-api-client",
       "domain": "algolia.com",
       "is_video": false,
-      "line": 393
+      "line": 744
     },
     {
       "id": "bd21094ff5",
@@ -4257,7 +4288,7 @@
       "url": "https://www.0xkishan.com/blogs/build-your-own-search-engine-from-scratch-in-java/",
       "domain": "0xkishan.com",
       "is_video": false,
-      "line": 394
+      "line": 745
     },
     {
       "id": "840342fb02",
@@ -4271,7 +4302,7 @@
       "url": "http://www.dr-josiah.com/2010/07/building-search-engine-using-redis-and.html",
       "domain": "dr-josiah.com",
       "is_video": false,
-      "line": 395
+      "line": 746
     },
     {
       "id": "c43a03864a",
@@ -4285,7 +4316,7 @@
       "url": "https://boyter.org/2010/08/build-vector-space-search-engine-python/",
       "domain": "boyter.org",
       "is_video": false,
-      "line": 396
+      "line": 747
     },
     {
       "id": "f3ab286801",
@@ -4299,7 +4330,7 @@
       "url": "https://www.youtube.com/watch?v=cY7pE7vX6MU",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 397
+      "line": 748
     },
     {
       "id": "2633fff600",
@@ -4313,7 +4344,7 @@
       "url": "https://medium.com/filament-ai/making-text-search-learn-from-feedback-4fe210fd87b0",
       "domain": "medium.com",
       "is_video": false,
-      "line": 398
+      "line": 749
     },
     {
       "id": "678a76e47b",
@@ -4327,7 +4358,7 @@
       "url": "https://stevenloria.com/tf-idf/",
       "domain": "stevenloria.com",
       "is_video": false,
-      "line": 399
+      "line": 750
     },
     {
       "id": "2ec15a3d95",
@@ -4341,7 +4372,7 @@
       "url": "https://brennan.io/2015/01/16/write-a-shell-in-c/",
       "domain": "brennan.io",
       "is_video": false,
-      "line": 403
+      "line": 758
     },
     {
       "id": "e3e412e048",
@@ -4355,7 +4386,7 @@
       "url": "https://github.com/kamalmarhubi/shell-workshop",
       "domain": "github.com",
       "is_video": false,
-      "line": 404
+      "line": 759
     },
     {
       "id": "ff33c751cf",
@@ -4369,7 +4400,7 @@
       "url": "https://indradhanush.github.io/blog/writing-a-unix-shell-part-1/",
       "domain": "indradhanush.github.io",
       "is_video": false,
-      "line": 405
+      "line": 760
     },
     {
       "id": "40484813d1",
@@ -4383,7 +4414,7 @@
       "url": "https://github.com/tokenrove/build-your-own-shell",
       "domain": "github.com",
       "is_video": false,
-      "line": 406
+      "line": 761
     },
     {
       "id": "cdf8fc8a57",
@@ -4397,7 +4428,7 @@
       "url": "https://danishpraka.sh/posts/write-a-shell/",
       "domain": "danishpraka.sh",
       "is_video": false,
-      "line": 407
+      "line": 762
     },
     {
       "id": "a85283088b",
@@ -4411,7 +4442,7 @@
       "url": "https://medium.com/@wasif.bscs24seecs/building-a-cross-platform-shell-in-c-what-fork-does-that-spawnvp-cant-02913b59d9c7",
       "domain": "medium.com",
       "is_video": false,
-      "line": 408
+      "line": 763
     },
     {
       "id": "3b3b8e1b7e",
@@ -4425,7 +4456,7 @@
       "url": "https://sj14.gitlab.io/post/2018-07-01-go-unix-shell/",
       "domain": "sj14.gitlab.io",
       "is_video": false,
-      "line": 409
+      "line": 764
     },
     {
       "id": "eb206f6987",
@@ -4439,7 +4470,7 @@
       "url": "https://www.joshmcguigan.com/blog/build-your-own-shell-rust/",
       "domain": "joshmcguigan.com",
       "is_video": false,
-      "line": 410
+      "line": 765
     },
     {
       "id": "d0453080f5",
@@ -4453,7 +4484,7 @@
       "url": "http://krasimirtsonev.com/blog/article/Javascript-template-engine-in-just-20-line",
       "domain": "krasimirtsonev.com",
       "is_video": false,
-      "line": 414
+      "line": 773
     },
     {
       "id": "8ae1470ba1",
@@ -4467,7 +4498,7 @@
       "url": "https://medium.com/wdstack/understanding-javascript-micro-templating-f37a37b3b40e",
       "domain": "medium.com",
       "is_video": false,
-      "line": 415
+      "line": 774
     },
     {
       "id": "a8fae6727a",
@@ -4481,7 +4512,7 @@
       "url": "http://alexmic.net/building-a-template-engine/",
       "domain": "alexmic.net",
       "is_video": false,
-      "line": 416
+      "line": 775
     },
     {
       "id": "d9cb482410",
@@ -4495,7 +4526,7 @@
       "url": "http://aosabook.org/en/500L/a-template-engine.html",
       "domain": "aosabook.org",
       "is_video": false,
-      "line": 417
+      "line": 776
     },
     {
       "id": "277afe9b25",
@@ -4509,7 +4540,7 @@
       "url": "http://bits.citrusbyte.com/how-to-write-a-template-library/",
       "domain": "bits.citrusbyte.com",
       "is_video": false,
-      "line": 418
+      "line": 777
     },
     {
       "id": "43f27da73d",
@@ -4523,7 +4554,7 @@
       "url": "https://viewsourcecode.org/snaptoken/kilo/",
       "domain": "viewsourcecode.org",
       "is_video": false,
-      "line": 422
+      "line": 785
     },
     {
       "id": "5ccc11994c",
@@ -4537,7 +4568,7 @@
       "url": "http://www.fltk.org/doc-1.1/editor.html",
       "domain": "fltk.org",
       "is_video": false,
-      "line": 423
+      "line": 786
     },
     {
       "id": "d8ab7dddd6",
@@ -4551,7 +4582,7 @@
       "url": "https://www.youtube.com/watch?v=xqDonHEYPgA",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 424
+      "line": 787
     },
     {
       "id": "5d7ab81dd1",
@@ -4565,7 +4596,7 @@
       "url": "http://www.instructables.com/id/Create-a-Simple-Python-Text-Editor/",
       "domain": "instructables.com",
       "is_video": false,
-      "line": 425
+      "line": 788
     },
     {
       "id": "e2681f75e7",
@@ -4579,7 +4610,7 @@
       "url": "https://blog.aha.io/text-editor/",
       "domain": "blog.aha.io",
       "is_video": false,
-      "line": 426
+      "line": 789
     },
     {
       "id": "43f9a1eaea",
@@ -4593,7 +4624,7 @@
       "url": "https://philippflenker.com/hecto/",
       "domain": "philippflenker.com",
       "is_video": false,
-      "line": 427
+      "line": 790
     },
     {
       "id": "a088830a87",
@@ -4607,7 +4638,7 @@
       "url": "https://medium.com/devcenter/developing-a-license-plate-recognition-system-with-machine-learning-in-python-787833569ccd",
       "domain": "medium.com",
       "is_video": false,
-      "line": 431
+      "line": 798
     },
     {
       "id": "db1ffe380c",
@@ -4621,7 +4652,7 @@
       "url": "https://hackernoon.com/building-a-facial-recognition-pipeline-with-deep-learning-in-tensorflow-66e7645015b8",
       "domain": "hackernoon.com",
       "is_video": false,
-      "line": 432
+      "line": 799
     },
     {
       "id": "8149824b6a",
@@ -4635,7 +4666,7 @@
       "url": "https://sites.google.com/site/letsmakeavoxelengine/home",
       "domain": "sites.google.com",
       "is_video": false,
-      "line": 436
+      "line": 807
     },
     {
       "id": "383fe6a44c",
@@ -4649,7 +4680,7 @@
       "url": "https://limpet.net/mbrubeck/2014/08/08/toy-layout-engine-1.html",
       "domain": "limpet.net",
       "is_video": false,
-      "line": 440
+      "line": 815
     },
     {
       "id": "2091b16a7e",
@@ -4663,7 +4694,7 @@
       "url": "https://browser.engineering",
       "domain": "browser.engineering",
       "is_video": false,
-      "line": 441
+      "line": 816
     },
     {
       "id": "e4703a5ea8",
@@ -4677,7 +4708,7 @@
       "url": "https://web.archive.org/web/2017/https://www.codeproject.com/Articles/859108/Writing-a-Web-Server-from-Scratch",
       "domain": "web.archive.org",
       "is_video": false,
-      "line": 445
+      "line": 824
     },
     {
       "id": "d908d9e04a",
@@ -4691,7 +4722,7 @@
       "url": "https://build-your-own.org/webserver/",
       "domain": "build-your-own.org",
       "is_video": false,
-      "line": 446
+      "line": 825
     },
     {
       "id": "fbfb5591be",
@@ -4705,7 +4736,7 @@
       "url": "https://www.codementor.io/@ziad-saab/let-s-code-a-web-server-from-scratch-with-nodejs-streams-h4uc9utji",
       "domain": "codementor.io",
       "is_video": false,
-      "line": 447
+      "line": 826
     },
     {
       "id": "95eb2d0668",
@@ -4719,7 +4750,7 @@
       "url": "https://github.com/antsmartian/lets-build-express",
       "domain": "github.com",
       "is_video": false,
-      "line": 448
+      "line": 827
     },
     {
       "id": "cddc85a4ac",
@@ -4733,7 +4764,7 @@
       "url": "http://station.clancats.com/writing-a-webserver-in-pure-php/",
       "domain": "station.clancats.com",
       "is_video": false,
-      "line": 449
+      "line": 828
     },
     {
       "id": "e1d51fea11",
@@ -4747,7 +4778,7 @@
       "url": "http://aosabook.org/en/500L/a-simple-web-server.html",
       "domain": "aosabook.org",
       "is_video": false,
-      "line": 450
+      "line": 829
     },
     {
       "id": "beb34b89e2",
@@ -4761,7 +4792,7 @@
       "url": "https://ruslanspivak.com/lsbaws-part1/",
       "domain": "ruslanspivak.com",
       "is_video": false,
-      "line": 451
+      "line": 830
     },
     {
       "id": "d84bb77071",
@@ -4775,7 +4806,7 @@
       "url": "https://defn.io/2018/02/25/web-app-from-scratch-01/",
       "domain": "defn.io",
       "is_video": false,
-      "line": 452
+      "line": 831
     },
     {
       "id": "f9940e0ee7",
@@ -4789,7 +4820,7 @@
       "url": "http://joaoventura.net/blog/2017/python-webserver/",
       "domain": "joaoventura.net",
       "is_video": false,
-      "line": 453
+      "line": 832
     },
     {
       "id": "5886caa654",
@@ -4803,7 +4834,7 @@
       "url": "http://blog.luisrei.com/articles/flaskrest.html",
       "domain": "blog.luisrei.com",
       "is_video": false,
-      "line": 454
+      "line": 833
     },
     {
       "id": "79d4d37a60",
@@ -4817,7 +4848,7 @@
       "url": "http://blog.honeybadger.io/building-a-simple-websockets-server-from-scratch-in-ruby/",
       "domain": "blog.honeybadger.io",
       "is_video": false,
-      "line": 455
+      "line": 834
     },
     {
       "id": "67a85f5e54",
@@ -4831,7 +4862,7 @@
       "url": "http://nand2tetris.org/",
       "domain": "nand2tetris.org",
       "is_video": false,
-      "line": 459
+      "line": 842
     },
     {
       "id": "a09a1547e6",
@@ -4845,7 +4876,7 @@
       "url": "https://github.com/inFaaa/build-your-own-x-vibe-coding",
       "domain": "github.com",
       "is_video": false,
-      "line": 460
+      "line": 843
     },
     {
       "id": "b2b8743d2a",
@@ -4859,7 +4890,7 @@
       "url": "http://aosabook.org/en/500L/the-same-origin-policy.html",
       "domain": "aosabook.org",
       "is_video": false,
-      "line": 461
+      "line": 844
     },
     {
       "id": "5e7e50edf6",
@@ -4873,7 +4904,7 @@
       "url": "http://dranger.com/ffmpeg/ffmpeg.html",
       "domain": "dranger.com",
       "is_video": false,
-      "line": 462
+      "line": 845
     },
     {
       "id": "ca9012c6a2",
@@ -4887,7 +4918,7 @@
       "url": "https://github.com/jamesroutley/write-a-hash-table",
       "domain": "github.com",
       "is_video": false,
-      "line": 463
+      "line": 846
     },
     {
       "id": "8fe2d02e2f",
@@ -4901,7 +4932,7 @@
       "url": "https://www.uninformativ.de/blog/postings/2018-02-24/0/POSTING-en.html",
       "domain": "uninformativ.de",
       "is_video": false,
-      "line": 464
+      "line": 847
     },
     {
       "id": "c7e9c35c54",
@@ -4915,7 +4946,7 @@
       "url": "https://brennan.io/2016/11/14/kernel-dev-ep3/",
       "domain": "brennan.io",
       "is_video": false,
-      "line": 465
+      "line": 848
     },
     {
       "id": "bb5087a2e2",
@@ -4929,7 +4960,7 @@
       "url": "https://codepr.github.io/posts/sol-mqtt-broker",
       "domain": "codepr.github.io",
       "is_video": false,
-      "line": 466
+      "line": 849
     },
     {
       "id": "df5013be53",
@@ -4943,7 +4974,7 @@
       "url": "https://github.com/relativty/Relativty",
       "domain": "github.com",
       "is_video": false,
-      "line": 467
+      "line": 850
     },
     {
       "id": "d05e10d36a",
@@ -4957,7 +4988,7 @@
       "url": "https://jichu4n.com/posts/how-x-window-managers-work-and-how-to-write-one-part-i/",
       "domain": "jichu4n.com",
       "is_video": false,
-      "line": 468
+      "line": 851
     },
     {
       "id": "668364c53d",
@@ -4971,7 +5002,7 @@
       "url": "https://blog.tartanllama.xyz/writing-a-linux-debugger-setup/",
       "domain": "blog.tartanllama.xyz",
       "is_video": false,
-      "line": 469
+      "line": 852
     },
     {
       "id": "24bf758df1",
@@ -4985,7 +5016,7 @@
       "url": "http://www.lofibucket.com/articles/64k_intro.html",
       "domain": "lofibucket.com",
       "is_video": false,
-      "line": 470
+      "line": 853
     },
     {
       "id": "8a5ca5eb18",
@@ -4999,7 +5030,7 @@
       "url": "https://www.youtube.com/playlist?list=PLlrATfBNZ98dC-V-N3m0Go4deliWHPFwT",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 471
+      "line": 854
     },
     {
       "id": "a52c7524a6",
@@ -5013,7 +5044,7 @@
       "url": "https://16bpp.net/tutorials/csharp-networking",
       "domain": "16bpp.net",
       "is_video": false,
-      "line": 472
+      "line": 855
     },
     {
       "id": "693e6d58ca",
@@ -5027,7 +5058,7 @@
       "url": "https://www.seanjoflynn.com/research/skeletal-animation.html",
       "domain": "seanjoflynn.com",
       "is_video": false,
-      "line": 473
+      "line": 856
     },
     {
       "id": "ee81885e48",
@@ -5041,7 +5072,7 @@
       "url": "https://bernhardwenzel.com/articles/clojure-spellchecker/",
       "domain": "bernhardwenzel.com",
       "is_video": false,
-      "line": 474
+      "line": 857
     },
     {
       "id": "20804f04a8",
@@ -5055,7 +5086,7 @@
       "url": "https://ishuah.com/2021/03/10/build-a-terminal-emulator-in-100-lines-of-go/",
       "domain": "ishuah.com",
       "is_video": false,
-      "line": 475
+      "line": 858
     },
     {
       "id": "4a0cedde92",
@@ -5069,7 +5100,7 @@
       "url": "https://kasvith.me/posts/lets-create-a-simple-lb-go/",
       "domain": "kasvith.me",
       "is_video": false,
-      "line": 476
+      "line": 859
     },
     {
       "id": "e3e81962bc",
@@ -5083,7 +5114,7 @@
       "url": "https://github.com/kevmo314/codec-from-scratch",
       "domain": "github.com",
       "is_video": false,
-      "line": 477
+      "line": 860
     },
     {
       "id": "c43afd43ff",
@@ -5097,7 +5128,7 @@
       "url": "https://medium.com/@devdhanadiya07/building-http-from-scratch-using-tcp-f21fbe46fd5b",
       "domain": "medium.com",
       "is_video": false,
-      "line": 478
+      "line": 861
     },
     {
       "id": "ad55d56afb",
@@ -5111,7 +5142,7 @@
       "url": "https://www.youtube.com/playlist?list=PLgCYzUzKIBE9HUJU-upNvl3TRVAo9W47y",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 479
+      "line": 862
     },
     {
       "id": "5630dcfb61",
@@ -5125,7 +5156,7 @@
       "url": "https://github.com/ronami/minipack",
       "domain": "github.com",
       "is_video": false,
-      "line": 480
+      "line": 863
     },
     {
       "id": "8036c39661",
@@ -5139,7 +5170,7 @@
       "url": "https://levelup.gitconnected.com/understand-javascript-promises-by-building-a-promise-from-scratch-84c0fd855720",
       "domain": "levelup.gitconnected.com",
       "is_video": false,
-      "line": 481
+      "line": 864
     },
     {
       "id": "4f607095b0",
@@ -5153,7 +5184,7 @@
       "url": "https://www.mauriciopoppe.com/notes/computer-science/computation/promises/",
       "domain": "mauriciopoppe.com",
       "is_video": false,
-      "line": 482
+      "line": 865
     },
     {
       "id": "2af55ddc9c",
@@ -5167,7 +5198,7 @@
       "url": "https://blog.usejournal.com/implement-your-own-call-apply-and-bind-method-in-javascript-42cc85dba1b",
       "domain": "blog.usejournal.com",
       "is_video": false,
-      "line": 483
+      "line": 866
     },
     {
       "id": "f27d9f3c3d",
@@ -5181,7 +5212,7 @@
       "url": "https://github.com/trekhleb/javascript-algorithms",
       "domain": "github.com",
       "is_video": false,
-      "line": 484
+      "line": 867
     },
     {
       "id": "81c7377a39",
@@ -5195,7 +5226,7 @@
       "url": "https://pusher.com/tutorials/ride-hailing-react-native",
       "domain": "pusher.com",
       "is_video": false,
-      "line": 485
+      "line": 868
     },
     {
       "id": "17fde12d69",
@@ -5209,7 +5240,7 @@
       "url": "https://levelup.gitconnected.com/building-your-own-adblocker-in-literally-10-minutes-1eec093b04cd",
       "domain": "levelup.gitconnected.com",
       "is_video": false,
-      "line": 486
+      "line": 869
     },
     {
       "id": "880bd03f9c",
@@ -5223,7 +5254,7 @@
       "url": "https://medium.com/@ahanshankar/creating-a-websocket-server-using-only-the-rfc-doc-part-1-handshakes-6cbbe16552e5",
       "domain": "medium.com",
       "is_video": false,
-      "line": 487
+      "line": 870
     },
     {
       "id": "531c1a1070",
@@ -5237,7 +5268,7 @@
       "url": "https://github.com/kezhenxu94/cache-lite",
       "domain": "github.com",
       "is_video": false,
-      "line": 488
+      "line": 871
     },
     {
       "id": "a913d2cfa0",
@@ -5251,7 +5282,7 @@
       "url": "https://github.com/leandromoreira/cdn-up-and-running",
       "domain": "github.com",
       "is_video": false,
-      "line": 489
+      "line": 872
     },
     {
       "id": "57a376308c",
@@ -5265,7 +5296,7 @@
       "url": "https://xmonader.github.io/nimdays/day12_resp.html",
       "domain": "xmonader.github.io",
       "is_video": false,
-      "line": 490
+      "line": 873
     },
     {
       "id": "596d0fbb86",
@@ -5279,7 +5310,7 @@
       "url": "https://xmonader.github.io/nimdays/day11_buildsystem.html",
       "domain": "xmonader.github.io",
       "is_video": false,
-      "line": 491
+      "line": 874
     },
     {
       "id": "9b363bec9d",
@@ -5293,7 +5324,7 @@
       "url": "https://xmonader.github.io/nimdays/day08_minitest.html",
       "domain": "xmonader.github.io",
       "is_video": false,
-      "line": 492
+      "line": 875
     },
     {
       "id": "bbda50eefb",
@@ -5307,7 +5338,7 @@
       "url": "https://xmonader.github.io/nimdays/day01_dmidecode.html",
       "domain": "xmonader.github.io",
       "is_video": false,
-      "line": 493
+      "line": 876
     },
     {
       "id": "c7d31408ce",
@@ -5321,7 +5352,7 @@
       "url": "https://xmonader.github.io/nimdays/day05_iniparser.html",
       "domain": "xmonader.github.io",
       "is_video": false,
-      "line": 494
+      "line": 877
     },
     {
       "id": "23e9291ff3",
@@ -5335,7 +5366,7 @@
       "url": "https://xmonader.github.io/nimdays/day04_asynclinkschecker.html",
       "domain": "xmonader.github.io",
       "is_video": false,
-      "line": 495
+      "line": 878
     },
     {
       "id": "05ef436f08",
@@ -5349,7 +5380,7 @@
       "url": "https://xmonader.github.io/nimdays/day07_shorturl.html",
       "domain": "xmonader.github.io",
       "is_video": false,
-      "line": 496
+      "line": 879
     },
     {
       "id": "7dc35947d0",
@@ -5363,7 +5394,7 @@
       "url": "https://www.webdevdrops.com/en/build-static-site-generator-nodejs-8969ebe34b22/",
       "domain": "webdevdrops.com",
       "is_video": false,
-      "line": 497
+      "line": 880
     },
     {
       "id": "d802ba4268",
@@ -5377,7 +5408,7 @@
       "url": "https://codeburst.io/building-a-simple-single-sign-on-sso-server-and-solution-from-scratch-in-node-js-ea6ee5fdf340",
       "domain": "codeburst.io",
       "is_video": false,
-      "line": 498
+      "line": 881
     },
     {
       "id": "3b87b691ce",
@@ -5391,7 +5422,7 @@
       "url": "https://medium.freecodecamp.org/how-to-create-a-real-world-node-cli-app-with-node-391b727bbed3",
       "domain": "medium.freecodecamp.org",
       "is_video": false,
-      "line": 499
+      "line": 882
     },
     {
       "id": "b67addf6b1",
@@ -5405,7 +5436,7 @@
       "url": "https://engineerhead.github.io/dns-server/",
       "domain": "engineerhead.github.io",
       "is_video": false,
-      "line": 500
+      "line": 883
     },
     {
       "id": "9b7201a212",
@@ -5419,7 +5450,7 @@
       "url": "https://greenvitriol.com/posts/sync-engine-for-everyone",
       "domain": "greenvitriol.com",
       "is_video": false,
-      "line": 501
+      "line": 884
     },
     {
       "id": "0c9708c01b",
@@ -5433,7 +5464,7 @@
       "url": "https://chaitya62.github.io/2018/04/29/Writing-your-own-MVC-from-Scratch-in-PHP.html",
       "domain": "chaitya62.github.io",
       "is_video": false,
-      "line": 502
+      "line": 885
     },
     {
       "id": "d89c2a39dd",
@@ -5447,7 +5478,7 @@
       "url": "https://web.archive.org/web/20260829062331/https://ilovephp.jondh.me.uk/en/tutorial/make-your-own-blog",
       "domain": "web.archive.org",
       "is_video": false,
-      "line": 503
+      "line": 886
     },
     {
       "id": "eea523b4ba",
@@ -5461,7 +5492,7 @@
       "url": "https://kevinsmith.io/modern-php-without-a-framework",
       "domain": "kevinsmith.io",
       "is_video": false,
-      "line": 504
+      "line": 887
     },
     {
       "id": "0cba94a101",
@@ -5475,7 +5506,7 @@
       "url": "https://boyter.org/2013/01/code-for-a-search-engine-in-php-part-1/",
       "domain": "boyter.org",
       "is_video": false,
-      "line": 505
+      "line": 888
     },
     {
       "id": "ac65632fc1",
@@ -5489,7 +5520,7 @@
       "url": "https://www.youtube.com/watch?v=o64FV-ez6Gw",
       "domain": "youtube.com",
       "is_video": true,
-      "line": 506
+      "line": 889
     },
     {
       "id": "4a11bbaff2",
@@ -5503,7 +5534,7 @@
       "url": "https://www.pyimagesearch.com/2014/09/01/build-kick-ass-mobile-document-scanner-just-5-minutes/",
       "domain": "pyimagesearch.com",
       "is_video": false,
-      "line": 507
+      "line": 890
     },
     {
       "id": "a26579bac3",
@@ -5517,7 +5548,7 @@
       "url": "http://aosabook.org/en/500L/a-continuous-integration-system.html",
       "domain": "aosabook.org",
       "is_video": false,
-      "line": 508
+      "line": 891
     },
     {
       "id": "667c0824cd",
@@ -5531,7 +5562,7 @@
       "url": "https://www.datacamp.com/community/tutorials/recommender-systems-python",
       "domain": "datacamp.com",
       "is_video": false,
-      "line": 509
+      "line": 892
     },
     {
       "id": "89e9d5934f",
@@ -5545,7 +5576,7 @@
       "url": "https://medium.com/@kopilov.vlad/detect-sms-spam-in-kaggle-with-scikit-learn-5f6afa7a3ca2",
       "domain": "medium.com",
       "is_video": false,
-      "line": 510
+      "line": 893
     },
     {
       "id": "ff8f45549e",
@@ -5559,7 +5590,7 @@
       "url": "http://blog.untrod.com/2016/06/simple-similar-products-recommendation-engine-in-python.html",
       "domain": "blog.untrod.com",
       "is_video": false,
-      "line": 511
+      "line": 894
     },
     {
       "id": "3d52cf2e03",
@@ -5573,7 +5604,7 @@
       "url": "https://www.datacamp.com/community/tutorials/lstm-python-stock-market",
       "domain": "datacamp.com",
       "is_video": false,
-      "line": 512
+      "line": 895
     },
     {
       "id": "db6330f727",
@@ -5587,7 +5618,7 @@
       "url": "https://blog.paperspace.com/implementing-gans-in-tensorflow/",
       "domain": "blog.paperspace.com",
       "is_video": false,
-      "line": 513
+      "line": 896
     },
     {
       "id": "5a899dd86c",
@@ -5601,7 +5632,7 @@
       "url": "https://lethalbrains.com/learn-ml-algorithms-by-coding-decision-trees-439ac503c9a4",
       "domain": "lethalbrains.com",
       "is_video": false,
-      "line": 514
+      "line": 897
     },
     {
       "id": "b9be970e85",
@@ -5615,7 +5646,7 @@
       "url": "https://github.com/cheery/json-algorithm",
       "domain": "github.com",
       "is_video": false,
-      "line": 515
+      "line": 898
     },
     {
       "id": "38431a6983",
@@ -5629,7 +5660,7 @@
       "url": "https://joshburns-xyz.vercel.app/posts/build-your-own-git-plugin",
       "domain": "joshburns-xyz.vercel.app",
       "is_video": false,
-      "line": 516
+      "line": 899
     },
     {
       "id": "c342c43d84",
@@ -5643,7 +5674,7 @@
       "url": "http://aosabook.org/en/500L/a-pedometer-in-the-real-world.html",
       "domain": "aosabook.org",
       "is_video": false,
-      "line": 517
+      "line": 900
     },
     {
       "id": "69ddb3fd3c",
@@ -5657,7 +5688,7 @@
       "url": "https://iridakos.com/tutorials/2018/01/25/creating-a-gtk-todo-application-with-ruby",
       "domain": "iridakos.com",
       "is_video": false,
-      "line": 518
+      "line": 901
     },
     {
       "id": "d6f0725782",
@@ -5671,7 +5702,7 @@
       "url": "https://github.com/EmilHernvall/dnsguide/blob/master/README.md",
       "domain": "github.com",
       "is_video": false,
-      "line": 519
+      "line": 902
     },
     {
       "id": "cc2f6c4d36",
@@ -5685,7 +5716,7 @@
       "url": "https://nbaksalyar.github.io/2015/07/10/writing-chat-in-rust.html",
       "domain": "nbaksalyar.github.io",
       "is_video": false,
-      "line": 520
+      "line": 903
     },
     {
       "id": "04469e8f47",
@@ -5699,7 +5730,7 @@
       "url": "https://www.chinedufn.com/3d-webgl-basic-water-tutorial/",
       "domain": "chinedufn.com",
       "is_video": false,
-      "line": 521
+      "line": 904
     },
     {
       "id": "3b5dfb9986",
@@ -5713,7 +5744,7 @@
       "url": "https://github.com/g-plane/tiny-package-manager",
       "domain": "github.com",
       "is_video": false,
-      "line": 522
+      "line": 905
     }
   ]
 }

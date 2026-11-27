@@ -6,6 +6,7 @@ from __future__ import annotations
 import io
 import json
 import sys
+import tempfile
 import unittest
 from contextlib import redirect_stdout
 from pathlib import Path
@@ -54,6 +55,154 @@ class TestBuildData(unittest.TestCase):
         # Ensure IDs are unique
         ids = [t["id"] for t in dataset["tutorials"]]
         self.assertEqual(len(ids), len(set(ids)), "Duplicate tutorial IDs found")
+
+    def _parse_markdown(self, content: str) -> tuple[dict, list[str], list[str]]:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            readme = Path(tmpdir) / "README.md"
+            readme.write_text(content, encoding="utf-8")
+            return build_data.parse_readme(readme)
+
+    def test_category_descriptions_and_defaults(self) -> None:
+        md = """
+* [3D Renderer](#build-your-own-3d-renderer)
+* [Database](#build-your-own-database)
+* [Uncategorized](#uncategorized)
+
+## Tutorials
+
+#### Build your own `3D Renderer`
+> Learn rasterization, ray tracing, and 3D projection matrices from first principles.
+
+* [**C++**: _TinyRenderer_](https://example.com/tinyrenderer)
+
+#### Build your own `Database`
+
+* [**C**: _Let's Build a Simple Database_](https://example.com/simpledb)
+
+#### Uncategorized
+
+> Assorted deep dives into systems and tools that span multiple domains.
+
+* [**Python**: _Build a Tool_](https://example.com/tool)
+"""
+        dataset, errors, warnings = self._parse_markdown(md)
+        self.assertEqual(errors, [])
+        self.assertEqual(warnings, [])
+        by_name = {c["name"]: c for c in dataset["categories"]}
+        self.assertEqual(
+            by_name["3D Renderer"]["description"],
+            "Learn rasterization, ray tracing, and 3D projection matrices from first principles.",
+        )
+        self.assertEqual(by_name["Database"]["description"], "")
+        self.assertEqual(
+            by_name["Uncategorized"]["description"],
+            "Assorted deep dives into systems and tools that span multiple domains.",
+        )
+
+        # Strictness: blockquote after tutorials must fail as unrecognized
+        bad_md = """
+* [Database](#build-your-own-database)
+
+## Tutorials
+
+#### Build your own `Database`
+* [**C**: _Let's Build a Simple Database_](https://example.com/simpledb)
+> Stray quote after tutorials
+"""
+        _, bad_errors, _ = self._parse_markdown(bad_md)
+        self.assertEqual(len(bad_errors), 1)
+        self.assertIn("Unrecognized line", bad_errors[0])
+
+    def test_navigation_lines_and_horizontal_rules_ignored(self) -> None:
+        md = """
+* [Database](#build-your-own-database)
+* [Uncategorized](#uncategorized)
+
+## Tutorials
+
+#### Build your own `Database`
+> Build B-trees and storage engines from scratch.
+
+* [**C**: _Let's Build a Simple Database_](https://example.com/simpledb)
+
+[↑ Back to Top](#top)
+
+---
+
+#### Uncategorized
+
+* [**Python**: _Build a Tool_](https://example.com/tool)
+
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+**[↑ Back to Top](#table-of-contents)**
+"""
+        dataset, errors, warnings = self._parse_markdown(md)
+        self.assertEqual(errors, [])
+        self.assertEqual(warnings, [])
+        self.assertEqual(dataset["stats"]["total_tutorials"], 2)
+
+        # Strictness: non-anchor link or stray text still fails
+        bad_md = """
+* [Database](#build-your-own-database)
+
+## Tutorials
+
+#### Build your own `Database`
+* [**C**: _Let's Build a Simple Database_](https://example.com/simpledb)
+[External Link](https://example.com/not-a-nav-link)
+"""
+        _, bad_errors, _ = self._parse_markdown(bad_md)
+        self.assertEqual(len(bad_errors), 1)
+        self.assertIn("Unrecognized line", bad_errors[0])
+
+    def test_toc_ignores_non_category_nav_anchors_and_validates_category_anchors(self) -> None:
+        md = """
+* [Ecosystem & Tools](#ecosystem--tools)
+* [Learning Paths](#learning-paths)
+* [Stats & Languages](#stats--languages)
+* [Tutorials](#tutorials)
+* [Contribute](#contribute)
+* [Origins & License](#origins--license)
+* [FAQ](#faq)
+* [Back to Top](#top)
+
+### Graphics & Games
+<details open>
+<summary>Categories</summary>
+
+  * [3D Renderer](#build-your-own-3d-renderer)
+  * [Uncategorized](#uncategorized)
+
+</details>
+
+## Tutorials
+
+#### Build your own `3D Renderer`
+* [**C++**: _TinyRenderer_](https://example.com/tinyrenderer)
+
+#### Uncategorized
+* [**Python**: _Build a Tool_](https://example.com/tool)
+"""
+        dataset, errors, warnings = self._parse_markdown(md)
+        self.assertEqual(errors, [])
+        self.assertEqual(warnings, [])
+        self.assertEqual(dataset["stats"]["total_categories"], 2)
+
+        # Strictness: broken category anchor in TOC must still error
+        bad_md = """
+* [Ecosystem & Tools](#ecosystem--tools)
+* [Missing Cat](#build-your-own-missing)
+* [3D Renderer](#build-your-own-3d-renderer)
+
+## Tutorials
+
+#### Build your own `3D Renderer`
+* [**C++**: _TinyRenderer_](https://example.com/tinyrenderer)
+"""
+        _, bad_errors, _ = self._parse_markdown(bad_md)
+        self.assertEqual(len(bad_errors), 1)
+        self.assertIn("#build-your-own-missing", bad_errors[0])
 
     def test_generated_json_is_in_sync(self) -> None:
         json_path = ROOT_DIR / "docs" / "data" / "tutorials.json"

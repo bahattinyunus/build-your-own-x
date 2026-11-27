@@ -1,50 +1,314 @@
+<a id="top"></a>
+
 [![Banner](https://codecrafters.io/images/new-ccgithub-banner.png)](https://codecrafters.io/github-banner)
 
-## Build your own &lt;insert-technology-here&gt;
+<div align="center">
 
-This repository is a compilation of well-written, step-by-step guides for re-creating our favorite technologies from scratch.
+<h1>Build your own <code>&lt;insert-technology-here&gt;</code></h1>
 
-> *What I cannot create, I do not understand — Richard Feynman.*
+**A curated compilation of 383 step-by-step guides for re-creating your favorite technologies from scratch.**
 
-It's a great way to learn.
+<p>
+  <a href="#tutorials"><img src="https://img.shields.io/badge/Tutorials-383-2563eb?style=for-the-badge" alt="Tutorials: 383" /></a>
+  <a href="#table-of-contents"><img src="https://img.shields.io/badge/Categories-31-7c3aed?style=for-the-badge" alt="Categories: 31" /></a>
+  <a href="#stats--languages"><img src="https://img.shields.io/badge/Languages-37-059669?style=for-the-badge" alt="Languages: 37" /></a>
+  <a href="#tutorials"><img src="https://img.shields.io/badge/Videos-39-dc2626?style=for-the-badge" alt="Videos: 39" /></a>
+  <a href="#origins--license"><img src="https://img.shields.io/badge/License-CC0--1.0-f59e0b?style=for-the-badge" alt="License: CC0-1.0" /></a>
+  <a href="https://github.com/bahattinyunus/build-your-own-x/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/bahattinyunus/build-your-own-x/ci.yml?style=for-the-badge&label=CI" alt="CI Status" /></a>
+</p>
 
-> **Interactive Explorer & CLI**: Browse with instant search, language/category filters, dark/light themes, and progress tracking via the [Interactive Web Explorer](docs/index.html) (GitHub Pages ready in `docs/`), or explore from your terminal with `python scripts/byox_cli.py --help`. See [CONTRIBUTING.md](CONTRIBUTING.md) for development and validation instructions.
+<p>
+  <a href="#ecosystem--tools"><strong>Ecosystem &amp; Tools</strong></a> &nbsp;&middot;&nbsp;
+  <a href="#learning-paths"><strong>Learning Paths</strong></a> &nbsp;&middot;&nbsp;
+  <a href="#stats--languages"><strong>Stats &amp; Languages</strong></a> &nbsp;&middot;&nbsp;
+  <a href="#tutorials"><strong>Tutorials</strong></a> &nbsp;&middot;&nbsp;
+  <a href="#contribute"><strong>Contribute</strong></a> &nbsp;&middot;&nbsp;
+  <a href="#origins--license"><strong>Origins &amp; License</strong></a>
+</p>
 
-* [3D Renderer](#build-your-own-3d-renderer)
-* [AI Model](#build-your-own-ai-model)
-* [Augmented Reality](#build-your-own-augmented-reality)
-* [BitTorrent Client](#build-your-own-bittorrent-client)
-* [Blockchain / Cryptocurrency](#build-your-own-blockchain--cryptocurrency)
-* [Bot](#build-your-own-bot)
-* [Command-Line Tool](#build-your-own-command-line-tool)
+</div>
+
+---
+
+> *"What I cannot create, I do not understand."* — **Richard Feynman**
+
+### Why Build From Scratch?
+
+Modern software abstractions make us productive, yet they also hide the machinery that powers our daily tools. By rebuilding real-world systems from first principles—whether an operating system, a database engine, a neural network, or a web browser—you replace black-box assumptions with deep, durable engineering intuition. This repository gathers **383 vetted resources** (**344 written guides** and **39 video walkthroughs**) spanning **31 technical domains** and **37 programming languages** so you can learn by building.
+
+---
+
+## Table of Contents
+
+### Systems & Infrastructure
+
+* [Operating System](#build-your-own-operating-system)
+* [Processor](#build-your-own-processor)
+* [Emulator / Virtual Machine](#build-your-own-emulator--virtual-machine)
+* [Memory Allocator](#build-your-own-memory-allocator)
+* [Docker](#build-your-own-docker)
+* [Shell](#build-your-own-shell)
 * [Database](#build-your-own-database)
 * [Distributed Systems](#build-your-own-distributed-systems)
-* [Docker](#build-your-own-docker)
-* [Emulator / Virtual Machine](#build-your-own-emulator--virtual-machine)
-* [Front-end Framework / Library](#build-your-own-front-end-framework--library)
-* [Game](#build-your-own-game)
-* [Git](#build-your-own-git)
-* [Memory Allocator](#build-your-own-memory-allocator)
-* [Network Stack](#build-your-own-network-stack)
-* [Neural Network](#build-your-own-neural-network)
-* [Operating System](#build-your-own-operating-system)
-* [Physics Engine](#build-your-own-physics-engine)
-* [Processor](#build-your-own-processor)
+
+### Languages, Compilers & Developer Tools
+
 * [Programming Language](#build-your-own-programming-language)
 * [Regex Engine](#build-your-own-regex-engine)
-* [Search Engine](#build-your-own-search-engine)
-* [Shell](#build-your-own-shell)
 * [Template Engine](#build-your-own-template-engine)
 * [Text Editor](#build-your-own-text-editor)
-* [Visual Recognition System](#build-your-own-visual-recognition-system)
-* [Voxel Engine](#build-your-own-voxel-engine)
+* [Git](#build-your-own-git)
+* [Command-Line Tool](#build-your-own-command-line-tool)
+
+### Web, Networking & Protocols
+
 * [Web Browser](#build-your-own-web-browser)
 * [Web Server](#build-your-own-web-server)
+* [Front-end Framework / Library](#build-your-own-front-end-framework--library)
+* [Network Stack](#build-your-own-network-stack)
+* [BitTorrent Client](#build-your-own-bittorrent-client)
+* [Blockchain / Cryptocurrency](#build-your-own-blockchain--cryptocurrency)
+
+### AI, Search & Automation
+
+* [AI Model](#build-your-own-ai-model)
+* [Neural Network](#build-your-own-neural-network)
+* [Visual Recognition System](#build-your-own-visual-recognition-system)
+* [Search Engine](#build-your-own-search-engine)
+* [Bot](#build-your-own-bot)
+
+### Graphics, Simulation & Games
+
+* [3D Renderer](#build-your-own-3d-renderer)
+* [Game](#build-your-own-game)
+* [Physics Engine](#build-your-own-physics-engine)
+* [Voxel Engine](#build-your-own-voxel-engine)
+* [Augmented Reality](#build-your-own-augmented-reality)
+
+### More Projects
+
 * [Uncategorized](#uncategorized)
+
+---
+
+## Ecosystem & Tools
+
+Beyond this markdown catalog, the repository ships a zero-dependency **Interactive Web Explorer**, a **Command-Line Explorer**, and an automated **data & validation pipeline**—all driven directly from `README.md`.
+
+### Interactive Web Explorer (`docs/`)
+
+Browse, filter, and track your learning progress in a fast, static web app powered by `docs/data/tutorials.json`:
+
+| Feature | What It Does |
+| :--- | :--- |
+| **Instant Search** | Press `/` anywhere to search across titles, categories, languages, and source domains |
+| **Multi-Facet Filtering** | Filter by category and multiple language chips simultaneously, and sort by category, title, or language |
+| **Guides & Videos Toggle** | Switch between `All`, written `Guides`, and `Videos` in one click |
+| **Grid & List Views** | Toggle between rich tutorial cards (`Grid`) and a compact scannable `List` layout |
+| **Dark / Light Theme** | Auto-detects system theme preference with a manual toggle persisted in `localStorage` |
+| **Bookmarks & Progress** | Mark tutorials as bookmarked or completed (`localStorage`), filter by status (`Bookmarked`, `Completed`, `Unread`), and **export/import JSON** backups |
+| **Surprise Me Randomizer** | Roll a random tutorial from your currently active filters inside an interactive modal |
+| **Stats Dashboard** | Inspect repository insights alongside your personal completion progress |
+
+**Run locally in one command:**
+
+```bash
+python -m http.server 8000 --directory docs
+```
+
+Open `http://localhost:8000` in your browser.
+
+> **GitHub Pages Tip:** To host the explorer on GitHub Pages, go to **Settings → Pages → Source**, choose **Deploy from a branch**, and select `master` with the `/docs` folder.
+
+---
+
+### CLI Explorer (`scripts/byox_cli.py`)
+
+Prefer the terminal? `scripts/byox_cli.py` uses only the Python 3 standard library, reads `docs/data/tutorials.json` (falling back to parsing `README.md` if needed), and supports `--json` and `--no-color` across all subcommands:
+
+```bash
+# 1. Search tutorials by keyword and language (also supports -c/--category, --video, --article, -n/--limit)
+python scripts/byox_cli.py search database --lang rust
+
+# 2. Pick a random written guide in Python to build today (add --seed for reproducible picks)
+python scripts/byox_cli.py random --lang python --article -n 3
+
+# 3. List all categories sorted by tutorial count
+python scripts/byox_cli.py categories --sort count
+
+# 4. Show the top 15 programming languages with ASCII bar charts
+python scripts/byox_cli.py languages --top 15
+
+# 5. Export repository statistics as machine-readable JSON (works with every subcommand)
+python scripts/byox_cli.py stats --json
+```
+
+---
+
+### Repository Architecture & Pipeline
+
+`README.md` is the single source of truth. Running `python scripts/build_data.py` parses every category and tutorial, normalizes language aliases, detects video links, validates Table of Contents anchors, and generates `docs/data/tutorials.json`. On every push and pull request, GitHub Actions (`.github/workflows/ci.yml`) runs `python scripts/build_data.py --check --strict` and the unit test suite (`python -m unittest discover -s tests -v`) to guarantee everything stays in sync.
+
+```mermaid
+flowchart LR
+    A["README.md (Source of Truth)"] --> B["scripts/build_data.py"]
+    B --> C["docs/data/tutorials.json"]
+    C --> D["Web Explorer (docs/)"]
+    C --> E["CLI Tool (scripts/byox_cli.py)"]
+    C --> F["GitHub Actions CI (ci.yml)"]
+```
+
+---
+
+## Learning Paths
+
+Not sure where to start? Pick a guided track below to progress from **Beginner** fundamentals to **Advanced** systems. Every step links directly to a tutorial in this repository, and each category name jumps to more alternatives in that domain.
+
+| # | Track | Progression | Primary Stack | Steps |
+| :-: | :--- | :--- | :--- | :-: |
+| 1 | **Systems & Operating Systems** | Shell → Memory Allocator → Network Stack → Operating System → Docker | `C` | 5 |
+| 2 | **AI, Neural Networks & LLMs** | Neural Network → Visual Recognition → LLM → Reasoning Model → Coding Agent | `Python` | 5 |
+| 3 | **Compilers, Interpreters & Languages** | Regex Engine → Template Engine → Programming Language → Emulator / VM | `Python`, `C` | 4 |
+| 4 | **Web, Databases & Distributed Systems** | Web Server → Front-end Framework → Database → Search Engine → Distributed Systems | `Python`, `JS`, `Go`, `Java` | 5 |
+| 5 | **Graphics & Game Engines** | Game → 3D Renderer → Physics Engine → Voxel Engine | `C++` | 4 |
+
+<details>
+<summary><strong>1. Systems &amp; Operating Systems Track</strong> — <em>Shell → Memory Allocator → Network Stack → Operating System → Docker</em></summary>
+
+Go all the way down the systems stack—from process spawning and manual heap management to packet parsing, kernel internals, and Linux container isolation.
+
+| Step | Level | Category | Recommended Tutorial | Language |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | Beginner | [Shell](#build-your-own-shell) | [Tutorial - Write a Shell in C](https://brennan.io/2015/01/16/write-a-shell-in-c/) | `C` |
+| 2 | Beginner–Intermediate | [Memory Allocator](#build-your-own-memory-allocator) | [Malloc tutorial](https://danluu.com/malloc-tutorial/) | `C` |
+| 3 | Intermediate | [Network Stack](#build-your-own-network-stack) | [Let's code a TCP/IP stack](http://www.saminiir.com/lets-code-tcp-ip-stack-1-ethernet-arp/) | `C` |
+| 4 | Advanced | [Operating System](#build-your-own-operating-system) | [Operating System in 1,000 Lines](https://operating-system-in-1000-lines.vercel.app/en/) | `C` |
+| 5 | Advanced | [Docker](#build-your-own-docker) | [Linux containers in 500 lines of code](https://blog.lizzie.io/linux-containers-in-500-loc.html) | `C` |
+
+</details>
+
+<details>
+<summary><strong>2. AI, Neural Networks &amp; LLMs Track</strong> — <em>Neural Network → Visual Recognition → LLM → Reasoning Model → Coding Agent</em></summary>
+
+Build modern AI from first principles: start with backpropagation in pure Python, move through deep vision pipelines, and finish by training an LLM, adding reasoning, and building an autonomous coding agent.
+
+| Step | Level | Category | Recommended Tutorial | Language |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | Beginner | [Neural Network](#build-your-own-neural-network) | [Implement a Neural Network from Scratch](https://victorzhou.com/blog/intro-to-neural-networks/) | `Python` |
+| 2 | Beginner–Intermediate | [Visual Recognition System](#build-your-own-visual-recognition-system) | [Building a Facial Recognition Pipeline with Deep Learning in Tensorflow](https://hackernoon.com/building-a-facial-recognition-pipeline-with-deep-learning-in-tensorflow-66e7645015b8) | `Python` |
+| 3 | Intermediate | [AI Model](#build-your-own-ai-model) | [A Large Language Model (LLM)](https://github.com/rasbt/LLMs-from-scratch) | `Python` |
+| 4 | Advanced | [AI Model](#build-your-own-ai-model) | [A Reasoning Model (LLM with inference-time scaling, GRPO and distillation)](https://github.com/rasbt/reasoning-from-scratch) | `Python` |
+| 5 | Advanced | [AI Model](#build-your-own-ai-model) | [Building a Coding Agent From Scratch](https://github.com/decodingai-magazine/building-a-coding-agent-from-scratch-course) | `Python` |
+
+</details>
+
+<details>
+<summary><strong>3. Compilers, Interpreters &amp; Languages Track</strong> — <em>Regex Engine → Template Engine → Programming Language → Emulator / VM</em></summary>
+
+Master lexing, parsing, code generation, and virtual execution—progressing from finite automata and template compilers to a full bytecode VM and hardware architecture emulator.
+
+| Step | Level | Category | Recommended Tutorial | Language |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | Beginner | [Regex Engine](#build-your-own-regex-engine) | [Build Your Own Regular Expression Engines: Backtracking, NFA, DFA](https://build-your-own.org/b2a/r0_intro) | `Python` |
+| 2 | Beginner–Intermediate | [Template Engine](#build-your-own-template-engine) | [A Template Engine](http://aosabook.org/en/500L/a-template-engine.html) | `Python` |
+| 3 | Intermediate | [Programming Language](#build-your-own-programming-language) | [Crafting Interpreters: A Bytecode Virtual Machine](http://craftinginterpreters.com/a-bytecode-virtual-machine.html) | `C` |
+| 4 | Advanced | [Emulator / Virtual Machine](#build-your-own-emulator--virtual-machine) | [Write your Own Virtual Machine](https://justinmeiners.github.io/lc3-vm/) | `C` |
+
+</details>
+
+<details>
+<summary><strong>4. Web, Databases &amp; Distributed Systems Track</strong> — <em>Web Server → Front-end Framework → Database → Search Engine → Distributed Systems</em></summary>
+
+Demystify the entire web and data infrastructure stack: handle raw HTTP sockets, build a virtual DOM reconciler, design B+Tree storage, index full-text documents, and coordinate distributed logs.
+
+| Step | Level | Category | Recommended Tutorial | Language |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | Beginner | [Web Server](#build-your-own-web-server) | [Let’s Build A Web Server.](https://ruslanspivak.com/lsbaws-part1/) | `Python` |
+| 2 | Beginner–Intermediate | [Front-end Framework / Library](#build-your-own-front-end-framework--library) | [Build your own React](https://pomb.us/build-your-own-react/) | `JavaScript` |
+| 3 | Intermediate | [Database](#build-your-own-database) | [Build Your Own Database from Scratch: From B+Tree To SQL in 3000 Lines](https://build-your-own.org/database/) | `Go` |
+| 4 | Intermediate–Advanced | [Search Engine](#build-your-own-search-engine) | [Build your own Search Engine from Scratch in Java](https://www.0xkishan.com/blogs/build-your-own-search-engine-from-scratch-in-java/) | `Java` |
+| 5 | Advanced | [Distributed Systems](#build-your-own-distributed-systems) | [Building Your Own Kafka-like System From Scratch: A Step-by-Step Guide](https://github.com/buildthingsuseful/build-your-own-kafka) | `Java` |
+
+</details>
+
+<details>
+<summary><strong>5. Graphics &amp; Game Engines Track</strong> — <em>Game → 3D Renderer → Physics Engine → Voxel Engine</em></summary>
+
+Learn real-time graphics and simulation in C++—starting with a complete 2D OpenGL game, then implementing ray tracing, rigid-body physics, and a chunked 3D voxel world.
+
+| Step | Level | Category | Recommended Tutorial | Language |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | Beginner | [Game](#build-your-own-game) | [Breakout](https://learnopengl.com/In-Practice/2D-Game/Breakout) | `C++` |
+| 2 | Intermediate | [3D Renderer](#build-your-own-3d-renderer) | [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html) | `C++` |
+| 3 | Intermediate–Advanced | [Physics Engine](#build-your-own-physics-engine) | [How to Create a Custom Physics Engine](https://gamedevelopment.tutsplus.com/series/how-to-create-a-custom-physics-engine--gamedev-12715) | `C++` |
+| 4 | Advanced | [Voxel Engine](#build-your-own-voxel-engine) | [Let's Make a Voxel Engine](https://sites.google.com/site/letsmakeavoxelengine/home) | `C++` |
+
+</details>
+
+---
+
+## Stats & Languages
+
+All metrics below are generated directly from [`docs/data/tutorials.json`](docs/data/tutorials.json) (built from this `README.md` via [`scripts/build_data.py`](scripts/build_data.py)).
+
+### Repository Snapshot
+
+| Metric | Count | Breakdown / Notes |
+| :--- | ---: | :--- |
+| **Total Tutorials** | **383** | Curated step-by-step build-from-scratch resources |
+| **Categories** | **31** | Spanning systems, AI, compilers, web, graphics, and more |
+| **Programming Languages** | **37** | Distinct languages & ecosystems represented |
+| **Written Guides** | **344** | `89.8%` of all tutorials (articles, books, repositories) |
+| **Video Tutorials** | **39** | `10.2%` of all tutorials (screencasts & lecture series) |
+
+### Top 12 Languages
+
+| Rank | Language | Tutorials | Share | Distribution | Quick CLI Filter |
+| :---: | :--- | ---: | ---: | :---: | :--- |
+| 1 | **Python** | 77 | 20.1% | `██████████` | `python scripts/byox_cli.py search -l python` |
+| 2 | **JavaScript** | 57 | 14.9% | `███████░░░` | `python scripts/byox_cli.py search -l javascript` |
+| 3 | **C** | 53 | 13.8% | `███████░░░` | `python scripts/byox_cli.py search -l c` |
+| 4 | **C++** | 36 | 9.4% | `█████░░░░░` | `python scripts/byox_cli.py search -l c++` |
+| 5 | **Go** | 24 | 6.3% | `███░░░░░░░` | `python scripts/byox_cli.py search -l go` |
+| 6 | **Rust** | 20 | 5.2% | `███░░░░░░░` | `python scripts/byox_cli.py search -l rust` |
+| 7 | **C#** | 16 | 4.2% | `██░░░░░░░░` | `python scripts/byox_cli.py search -l "c#"` |
+| 8 | **Node.js** | 15 | 3.9% | `██░░░░░░░░` | `python scripts/byox_cli.py search -l node.js` |
+| 9 | **Ruby** | 13 | 3.4% | `██░░░░░░░░` | `python scripts/byox_cli.py search -l ruby` |
+| 10 | **Java** | 12 | 3.1% | `██░░░░░░░░` | `python scripts/byox_cli.py search -l java` |
+| 11 | **Nim** | 9 | 2.3% | `█░░░░░░░░░` | `python scripts/byox_cli.py search -l nim` |
+| 12 | **Haskell** | 7 | 1.8% | `█░░░░░░░░░` | `python scripts/byox_cli.py search -l haskell` |
+
+> *Share is calculated as a percentage of all 383 tutorials; bars are scaled relative to the top language (Python). Because 6 tutorials cover multiple languages, there are 390 total language tags across 37 languages — the remaining 25 languages account for 51 tags. Run `python scripts/byox_cli.py languages` to view the complete language index.*
+
+<details>
+<summary><strong>Top 10 Categories by Tutorial Count</strong> (263 of 383 tutorials &mdash; 68.7%)</summary>
+
+<br>
+
+| Rank | Category | Tutorials | Share | Distribution |
+| :---: | :--- | ---: | ---: | :---: |
+| 1 | [Uncategorized](#uncategorized) | 64 | 16.7% | `██████████` |
+| 2 | [Programming Language](#build-your-own-programming-language) | 44 | 11.5% | `███████░░░` |
+| 3 | [Game](#build-your-own-game) | 35 | 9.1% | `█████░░░░░` |
+| 4 | [Blockchain / Cryptocurrency](#build-your-own-blockchain--cryptocurrency) | 21 | 5.5% | `███░░░░░░░` |
+| 5 | [Neural Network](#build-your-own-neural-network) | 20 | 5.2% | `███░░░░░░░` |
+| 6 | [Operating System](#build-your-own-operating-system) | 20 | 5.2% | `███░░░░░░░` |
+| 7 | [Database](#build-your-own-database) | 16 | 4.2% | `███░░░░░░░` |
+| 8 | [Front-end Framework / Library](#build-your-own-front-end-framework--library) | 16 | 4.2% | `███░░░░░░░` |
+| 9 | [Bot](#build-your-own-bot) | 14 | 3.7% | `██░░░░░░░░` |
+| 10 | [Emulator / Virtual Machine](#build-your-own-emulator--virtual-machine) | 13 | 3.4% | `██░░░░░░░░` |
+
+> *Run `python scripts/byox_cli.py categories` or `python scripts/byox_cli.py stats` for the full 31-category breakdown.*
+
+</details>
+
+---
 
 ## Tutorials
 
 #### Build your own `3D Renderer`
+
+> Master ray tracing, rasterization, projection matrices, and shading pipelines by turning raw 3D geometry into pixels from scratch.
 
 * [**C++**: _Introduction to Ray Tracing: a Simple Method for Creating 3D Images_](https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-ray-tracing/how-does-it-work)
 * [**C++**: _How OpenGL works: software rendering in 500 lines of code_](https://github.com/ssloy/tinyrenderer/wiki)
@@ -59,7 +323,12 @@ It's a great way to learn.
 * [**JavaScript / Pseudocode**: _Computer Graphics from scratch_](https://www.gabrielgambetta.com/computer-graphics-from-scratch/00-introduction.html)
 * [**Python**: _A 3D Modeller_](http://aosabook.org/en/500L/a-3d-modeller.html)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `AI Model`
+
+> Demystify modern AI by coding LLMs, diffusion models, RAG pipelines, reasoning loops, and autonomous agents from first principles.
+
 * [**Python**: _A Large Language Model (LLM)_](https://github.com/rasbt/LLMs-from-scratch)
 * [**Python**: _A Reasoning Model (LLM with inference-time scaling, GRPO and distillation)_](https://github.com/rasbt/reasoning-from-scratch)
 * [**Python**: _Diffusion Models for Image Generation_](https://huggingface.co/learn/diffusion-course/en/unit1/3)
@@ -68,7 +337,11 @@ It's a great way to learn.
 * [**Python**: _Building a Coding Agent From Scratch_](https://github.com/decodingai-magazine/building-a-coding-agent-from-scratch-course)
 * [**Python**: _Sparse Autoencoders (toy models of superposition, then train your own SAE)_](https://learn.arena.education/chapter1_transformer_interp/34_superposition/)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Augmented Reality`
+
+> Blend digital objects into live camera feeds by mastering plane detection, pose estimation, spatial tracking, and scene anchoring.
 
 * [**C#**: _How To: Augmented Reality App Tutorial for Beginners with Vuforia and Unity 3D_](https://www.youtube.com/watch?v=uXNjNcqW4kY) [video]
 * [**C#**: _How To Unity ARCore_](https://www.youtube.com/playlist?list=PLKIKuXdn4ZMjuUAtdQfK1vwTZPQn_rgSv) [video]
@@ -77,7 +350,11 @@ It's a great way to learn.
 * [**C#**: _How to Augmented Reality AR Tutorial: ARKit Portal to the Upside Down_](https://www.youtube.com/watch?v=Z5AmqMuNi08) [video]
 * [**Python**: _Augmented Reality with Python and OpenCV_](https://bitesofcode.wordpress.com/2017/09/12/augmented-reality-with-python-and-opencv-part-1/)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `BitTorrent Client`
+
+> Master peer-to-peer networking, Bencode parsing, tracker protocols, piece verification, and concurrent file transfers.
 
 * [**C#**: _Building a BitTorrent client from scratch in C#_](https://www.seanjoflynn.com/research/bittorrent.html)
 * [**Go**: _Building a BitTorrent client from the ground up in Go_](https://blog.jse.li/posts/torrent/)
@@ -85,7 +362,11 @@ It's a great way to learn.
 * [**Node.js**: _Write your own bittorrent client_](https://allenkim67.github.io/programming/2016/05/04/how-to-make-your-own-bittorrent-client.html)
 * [**Python**: _A BitTorrent client in Python 3.5_](http://markuseliasson.se/article/bittorrent-in-python/)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Blockchain / Cryptocurrency`
+
+> Explore cryptographic hashing, Merkle trees, proof-of-work consensus, peer-to-peer ledgers, and digital transactions.
 
 * [**ATS**: _Functional Blockchain_](https://beta.observablehq.com/@galletti94/functional-blockchain)
 * [**Crystal**: _Write your own blockchain and PoW algorithm using Crystal_](https://medium.com/@bradford_hamilton/write-your-own-blockchain-and-pow-algorithm-using-crystal-d53d5d9d0c52)
@@ -109,8 +390,11 @@ It's a great way to learn.
 * [**TypeScript**: _NaivecoinStake: a tutorial for building a cryptocurrency with the Proof of Stake consensus_](https://naivecoinstake.learn.uno/)
 * [**Rust**: _Building A Blockchain in Rust & Substrate_](https://hackernoon.com/building-a-blockchain-in-rust-and-substrate-a-step-by-step-guide-for-developers-kc223ybp)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
 
 #### Build your own `Bot`
+
+> Build event-driven automation across chat, web, and game platforms using webhooks, REST APIs, real-time sockets, and NLP.
 
 * [**Haskell**: _Roll your own IRC bot_](https://wiki.haskell.org/Roll_your_own_IRC_bot)
 * [**Node.js**: _Creating a Simple Facebook Messenger AI Bot with API.ai in Node.js_](https://tutorials.botsfloor.com/creating-a-simple-facebook-messenger-ai-bot-with-api-ai-in-node-js-50ae2fa5c80d)
@@ -127,7 +411,11 @@ It's a great way to learn.
 * [**R**: _Build A Cryptocurrency Trading Bot with R_](https://towardsdatascience.com/build-a-cryptocurrency-trading-bot-with-r-1445c429e1b1)
 * [**Rust**: _A bot for Starcraft in Rust, C or any other language_](https://habr.com/en/post/436254/)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Command-Line Tool`
+
+> Craft fast terminal utilities by mastering argument parsing, stdin/stdout streams, ANSI styling, and cross-platform packaging.
 
 * [**Go**: _Visualize your local git contributions with Go_](https://flaviocopes.com/go-git-contributions/)
 * [**Go**: _Build a command line app with Go: lolcat_](https://flaviocopes.com/go-tutorial-lolcat/)
@@ -139,8 +427,11 @@ It's a great way to learn.
 * [**Rust**: _Writing a Command Line Tool in Rust_](https://mattgathu.dev/2017/08/29/writing-cli-app-rust.html)
 * [**Zig**: _Build Your Own CLI App in Zig from Scratch_](https://rebuild-x.github.io/docs/#/./zig/terminal/cli)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
 
 #### Build your own `Database`
+
+> Build B+Trees, LSM-trees, key-value and graph stores, and cost-based SQL query planners from the ground up.
 
 * [**C**: _Let's Build a Simple Database_](https://cstack.github.io/db_tutorial/)
 * [**C++**: _Build Your Own Redis from Scratch_](https://build-your-own.org/redis)
@@ -159,11 +450,19 @@ It's a great way to learn.
 * [**Rust**: _Vector Database from Scratch_](https://skyzh.github.io/vector-db-from-scratch/)
 * [**Scala**: _A Practical Guide to Building a Cost-Based Query Planner_](https://github.com/tuannh982/query-planner-guide)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Distributed Systems`
+
+> Master partitioned append-only logs, message brokers, replication, and fault tolerance by building a Kafka-like system.
 
 * [**Java**: _Building Your Own Kafka-like System From Scratch: A Step-by-Step Guide_](https://github.com/buildthingsuseful/build-your-own-kafka)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Docker`
+
+> Demystify Linux containers by combining namespaces, cgroups, rootfs isolation, and union filesystems from scratch.
 
 * [**C**: _Linux containers in 500 lines of code_](https://blog.lizzie.io/linux-containers-in-500-loc.html)
 * [**Go**: _Build Your Own Container Using Less than 100 Lines of Go_](https://www.infoq.com/articles/build-a-container-golang)
@@ -172,7 +471,11 @@ It's a great way to learn.
 * [**Python**: _A proof-of-concept imitation of Docker, written in 100% Python_](https://github.com/tonybaloney/mocker)
 * [**Shell**: _Docker implemented in around 100 lines of bash_](https://github.com/p8952/bocker)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Emulator / Virtual Machine`
+
+> Implement fetch-decode-execute loops, bytecode VMs, and retro console hardware like CHIP-8, Game Boy, and NES.
 
 * [**C**: _Home-grown bytecode interpreters_](https://medium.com/bumble-tech/home-grown-bytecode-interpreters-51e12d59b25c)
 * [**C**: _Virtual machine in C_](http://web.archive.org/web/20200121100942/https://blog.felixangell.com/virtual-machine-in-c/)
@@ -188,7 +491,11 @@ It's a great way to learn.
 * [**Python**: _Emulation Basics: Write your own Chip 8 Emulator/Interpreter_](http://omokute.blogspot.com.br/2012/06/emulation-basics-write-your-own-chip-8.html)
 * [**Rust**: _0dmg: Learning Rust by building a partial Game Boy emulator_](https://jeremybanks.github.io/0dmg/)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Front-end Framework / Library`
+
+> Demystify modern UI frameworks by implementing virtual DOM diffing, reactive state stores, component lifecycles, and JSX rendering.
 
 * [**JavaScript**: _WTF is JSX (Let's Build a JSX Renderer)_](https://jasonformat.com/wtf-is-jsx/)
 * [**JavaScript**: _A DIY guide to build your own React_](https://github.com/pomber/didact)
@@ -207,7 +514,11 @@ It's a great way to learn.
 * [**JavaScript**: _Build your own Svelte_](https://www.youtube.com/playlist?list=PLoKaNN3BjQX1OQmFzK9SJnFXEurm1-UxQ) [video]
 * [**TypeScript**: _chibivue_](https://book.chibivue.land/)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Game`
+
+> Learn real-time game loops, input handling, state machines, collision logic, and rendering by crafting classic 2D and 3D games.
 
 * [**C**: _Handmade Hero_](https://handmadehero.org/)
 * [**C**: _How to Program an NES game in C_](https://nesdoug.com/)
@@ -245,7 +556,11 @@ It's a great way to learn.
 * [**Rust**: _Adventures in Rust: A Basic 2D Game_](https://a5huynh.github.io/posts/2018/adventures-in-rust/)
 * [**Rust**: _Roguelike Tutorial in Rust + tcod_](https://tomassedovic.github.io/roguelike-tutorial/)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Git`
+
+> Uncover Git internals by implementing content-addressed object stores, commit graphs, staging indexes, and remote sync.
 
 * [**Haskell**: _Reimplementing “git clone” in Haskell from the bottom up_](http://stefan.saasen.me/articles/git-clone-in-haskell-from-the-bottom-up/)
 * [**JavaScript**: _Gitlet_](http://gitlet.maryrosecook.com/docs/gitlet.html)
@@ -256,19 +571,31 @@ It's a great way to learn.
 * [**Python**: _ugit: Learn Git Internals by Building Git Yourself_](https://www.leshenko.net/p/ugit/)
 * [**Ruby**: _Rebuilding Git in Ruby_](https://robots.thoughtbot.com/rebuilding-git-in-ruby)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Memory Allocator`
+
+> Take control of the heap by writing your own malloc and free with block alignment, free lists, splitting, and coalescing.
 
 * [**C**: _Malloc is not magic -- Implementing your own memory allocator_](https://medium.com/p/e0354e914402)
 * [**C**: _Malloc tutorial_](https://danluu.com/malloc-tutorial/)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Network Stack`
+
+> Decode raw frames and implement Ethernet, ARP, IP, TCP, sockets, and virtual private networks from the wire up.
 
 * [**C**: _Beej's Guide to Network Programming_](http://beej.us/guide/bgnet/)
 * [**C**: _Let's code a TCP/IP stack_](http://www.saminiir.com/lets-code-tcp-ip-stack-1-ethernet-arp/)
 * [**C / Python**: _Build your own VPN/Virtual Switch_](https://github.com/peiyuanix/build-your-own-zerotier)
 * [**Ruby**: _How to build a network stack in Ruby_](https://medium.com/geckoboard-under-the-hood/how-to-build-a-network-stack-in-ruby-f73aeb1b661b)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Neural Network`
+
+> Understand tensors, automatic differentiation, backpropagation, CNNs, and RNNs by implementing deep learning frameworks by hand.
 
 * [**C#**: _Neural Network OCR_](https://web.archive.org/web/2012/http://www.codeproject.com/Articles/11285/Neural-Network-OCR)
 * [**F#**: _Building Neural Networks in F#: Part 1_](https://medium.com/data-science/building-neural-networks-in-f-part-1-a2832ae972e6)
@@ -291,7 +618,11 @@ It's a great way to learn.
 * [**Python**: _SlowTorch: Implementation of PyTorch from the ground up in 100% pure Python_](https://github.com/xames3/slowtorch)
 * [**Rust**: _Deep Learning from First Principles_](https://ai.palashkantikundu.in)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Operating System`
+
+> Boot from bare metal to build bootloaders, virtual memory, interrupts, device drivers, and multitasking kernels.
 
 * [**Assembly**: _Writing a Tiny x86 Bootloader_](http://joebergeron.io/posts/post_two.html)
 * [**Assembly**: _Baking Pi – Operating Systems Development_](http://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/os/index.html)
@@ -314,7 +645,11 @@ It's a great way to learn.
 * [**Rust**: _Add RISC-V Rust Operating System Tutorial_](https://osblog.stephenmarz.com/)
 * [**(any)**: _Linux from scratch_](https://linuxfromscratch.org/lfs)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Physics Engine`
+
+> Simulate believable motion by implementing rigid-body dynamics, spatial partitioning, collision detection, and impulse resolution.
 
 * [**C**: _Video Game Physics Tutorial_](https://www.toptal.com/game/video-game-physics-part-i-an-introduction-to-rigid-body-dynamics)
 * [**C++**: _Game physics series by Allen Chou_](http://allenchou.net/game-physics-series/)
@@ -325,11 +660,19 @@ It's a great way to learn.
 * [**JavaScript**: _Broad Phase Collision Detection Using Spatial Partitioning_](http://buildnewgames.com/broad-phase-collision-detection/)
 * [**JavaScript**: _Build a simple 2D physics engine for JavaScript games_](https://developer.ibm.com/tutorials/wa-build2dphysicsengine/?mhsrc=ibmsearch_a&mhq=2dphysic)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Processor`
+
+> Design digital logic, registers, ALUs, and a working RISC-V CPU in Verilog from a simple LED blinker up.
 
 * [**Verilog**: _From Blinker to RISC-V_](https://github.com/BrunoLevy/learn-fpga/tree/master/FemtoRV/TUTORIALS/FROM_BLINKER_TO_RISCV)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Programming Language`
+
+> Design lexers, parsers, ASTs, type checkers, bytecode VMs, garbage collectors, and native code generators from first principles.
 
 * [**(any)**: _mal - Make a Lisp_](https://github.com/kanaka/mal#mal---make-a-lisp)
 * [**Assembly**: _Jonesforth_](https://github.com/nornagon/jonesforth/blob/master/jonesforth.S)
@@ -376,7 +719,11 @@ It's a great way to learn.
 * [**Swift**: _Building a LISP from scratch with Swift_](https://www.uraimo.com/2017/02/05/building-a-lisp-from-scratch-with-swift/)
 * [**TypeScript**: _Build your own WebAssembly Compiler_](https://blog.scottlogic.com/2019/05/17/webassembly-compiler.html)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Regex Engine`
+
+> Unlock pattern matching internals through Thompson's NFA/DFA constructions, backtracking, and Brzozowski derivatives.
 
 * [**C**: _A Regular Expression Matcher_](https://www.cs.princeton.edu/courses/archive/spr09/cos333/beautiful.html)
 * [**C**: _Regular Expression Matching Can Be Simple And Fast_](https://swtch.com/~rsc/regexp/regexp1.html)
@@ -388,7 +735,11 @@ It's a great way to learn.
 * [**Python**: _Build Your Own Regular Expression Engines: Backtracking, NFA, DFA_](https://build-your-own.org/b2a/r0_intro)
 * [**Scala**: _No Magic: Regular Expressions_](https://rcoh.svbtle.com/no-magic-regular-expressions)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Search Engine`
+
+> Learn web crawling, tokenization, inverted indexes, TF-IDF ranking, and vector-space relevance scoring from the ground up.
 
 * [**CSS**: _How we built the real demo for our fake CSS API client_](https://www.algolia.com/blog/engineering/real-demo-fake-css-api-client)
 * [**Java**: _Build your own Search Engine from Scratch in Java_](https://www.0xkishan.com/blogs/build-your-own-search-engine-from-scratch-in-java/)
@@ -398,7 +749,11 @@ It's a great way to learn.
 * [**Python**: _Making text search learn from feedback_](https://medium.com/filament-ai/making-text-search-learn-from-feedback-4fe210fd87b0)
 * [**Python**: _Finding Important Words in Text Using TF-IDF_](https://stevenloria.com/tf-idf/)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Shell`
+
+> Build an interactive command interpreter with tokenization, process spawning, pipes, I/O redirection, and job control.
 
 * [**C**: _Tutorial - Write a Shell in C_](https://brennan.io/2015/01/16/write-a-shell-in-c/)
 * [**C**: _Let's build a shell!_](https://github.com/kamalmarhubi/shell-workshop)
@@ -409,7 +764,11 @@ It's a great way to learn.
 * [**Go**: _Writing a simple shell in Go_](https://sj14.gitlab.io/post/2018-07-01-go-unix-shell/)
 * [**Rust**: _Build Your Own Shell using Rust_](https://www.joshmcguigan.com/blog/build-your-own-shell-rust/)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Template Engine`
+
+> Parse template syntax, compile dynamic expressions into executable functions, and render safe HTML output cleanly.
 
 * [**JavaScript**: _JavaScript template engine in just 20 lines_](http://krasimirtsonev.com/blog/article/Javascript-template-engine-in-just-20-line)
 * [**JavaScript**: _Understanding JavaScript Micro-Templating_](https://medium.com/wdstack/understanding-javascript-micro-templating-f37a37b3b40e)
@@ -417,7 +776,11 @@ It's a great way to learn.
 * [**Python**: _A Template Engine_](http://aosabook.org/en/500L/a-template-engine.html)
 * [**Ruby**: _How to write a template engine in less than 30 lines of code_](http://bits.citrusbyte.com/how-to-write-a-template-library/)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Text Editor`
+
+> Work directly with raw terminal mode, escape sequences, text buffer data structures, syntax highlighting, and incremental search.
 
 * [**C**: _Build Your Own Text Editor_](https://viewsourcecode.org/snaptoken/kilo/)
 * [**C++**: _Designing a Simple Text Editor_](http://www.fltk.org/doc-1.1/editor.html)
@@ -426,21 +789,37 @@ It's a great way to learn.
 * [**Ruby**: _Build a Collaborative Text Editor Using Rails_](https://blog.aha.io/text-editor/)
 * [**Rust**: _Hecto: Build your own text editor in Rust_ ](https://philippflenker.com/hecto/)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Visual Recognition System`
+
+> Build end-to-end computer vision pipelines covering image preprocessing, feature extraction, object detection, and classification.
 
 * [**Python**: _Developing a License Plate Recognition System with Machine Learning in Python_](https://medium.com/devcenter/developing-a-license-plate-recognition-system-with-machine-learning-in-python-787833569ccd)
 * [**Python**: _Building a Facial Recognition Pipeline with Deep Learning in Tensorflow_](https://hackernoon.com/building-a-facial-recognition-pipeline-with-deep-learning-in-tensorflow-66e7645015b8)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Voxel Engine`
+
+> Explore 3D grid worlds by building chunk management, face culling, mesh generation, and procedural terrain rendering from scratch.
 
 * [**C++**: _Let's Make a Voxel Engine_](https://sites.google.com/site/letsmakeavoxelengine/home)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Web Browser`
+
+> Trace a URL to pixels on screen by implementing HTTP fetching, HTML/CSS parsing, DOM trees, layout engines, and painting.
 
 * [**Rust**: _Let's build a browser engine_](https://limpet.net/mbrubeck/2014/08/08/toy-layout-engine-1.html)
 * [**Python**: _Browser Engineering_](https://browser.engineering)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Build your own `Web Server`
+
+> Understand the backbone of the web via raw TCP sockets, HTTP request/response parsing, routing middleware, and WebSockets.
 
 * [**C#**: _Writing a Web Server from Scratch_](https://web.archive.org/web/2017/https://www.codeproject.com/Articles/859108/Writing-a-Web-Server-from-Scratch)
 * [**Node.js**: _Build Your Own Web Server From Scratch In JavaScript_](https://build-your-own.org/webserver/)
@@ -454,7 +833,11 @@ It's a great way to learn.
 * [**Python**: _Implementing a RESTful Web API with Python & Flask_](http://blog.luisrei.com/articles/flaskrest.html)
 * [**Ruby**: _Building a simple websockets server from scratch in Ruby_](http://blog.honeybadger.io/building-a-simple-websockets-server-from-scratch-in-ruby/)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
 #### Uncategorized
+
+> Dive into eclectic systems projects spanning NAND-to-Tetris hardware, debuggers, video players, window managers, and protocols.
 
 * [**(any)**: _From NAND to Tetris: Building a Modern Computer From First Principles_](http://nand2tetris.org/)
 * [**(any)**:  build-your-own-x-vibe-coding: BYOX-style tutorials adapted for vibe coding](https://github.com/inFaaa/build-your-own-x-vibe-coding)
@@ -521,12 +904,84 @@ It's a great way to learn.
 * [**Rust**: _WebGL + Rust: Basic Water Tutorial_](https://www.chinedufn.com/3d-webgl-basic-water-tutorial/)
 * [**TypeScript**: _Tiny Package Manager: Learn how npm or Yarn works_](https://github.com/g-plane/tiny-package-manager)
 
+<p align="right"><a href="#top">↑ Back to Top</a></p>
+
+---
+
 ## Contribute
-* Submissions welcome, just send a PR, or [create an issue](https://github.com/codecrafters-io/build-your-own-x/issues/new)
-* Help us review [pending submissions](https://github.com/codecrafters-io/build-your-own-x/issues) by leaving comments and "reactions"
+
+Contributions are welcome — whether you are adding a new tutorial, fixing a broken link, or reviewing community submissions!
+
+- **Submit a tutorial:** Open a pull request or [create an issue](https://github.com/codecrafters-io/build-your-own-x/issues/new).
+- **Review submissions:** Help evaluate [pending submissions](https://github.com/codecrafters-io/build-your-own-x/issues) by leaving comments and reactions.
+- **Full guidelines:** Read [`CONTRIBUTING.md`](CONTRIBUTING.md) for formatting conventions and local tooling details.
+
+### Quick 4-Step PR Workflow
+
+1. **Add your entry** to the right category in `README.md` (alphabetical by language; append `[video]` on the same line for video tutorials):
+   ```markdown
+   * [**Language**: _Tutorial Title_](https://example.com/tutorial)
+   ```
+2. **Regenerate the JSON dataset** so the Web Explorer and CLI stay in sync:
+   ```bash
+   python scripts/build_data.py
+   ```
+3. **Validate formatting and strict sync**:
+   ```bash
+   python scripts/build_data.py --check --strict
+   ```
+4. **Run the unit test suite**:
+   ```bash
+   python -m unittest discover -s tests -v
+   ```
+
+---
+
+## FAQ
+
+<details>
+<summary><strong>How should I pick my first project?</strong></summary>
+
+Start with a small, self-contained system in a language you already know — a **Shell**, **Regex Engine**, **Git**, or **Web Server** can be built in a weekend. Check the [Learning Paths](#learning-paths) section for curated Beginner → Advanced tracks, or let the CLI pick one for you:
+
+```bash
+python scripts/byox_cli.py random --lang python --article
+```
+
+</details>
+
+<details>
+<summary><strong>How do I track my progress in the Interactive Web Explorer?</strong></summary>
+
+Launch the web explorer locally with `python -m http.server 8000 --directory docs` and open `http://localhost:8000`. You can bookmark tutorials and mark them as completed — your progress is saved automatically in your browser's `localStorage`, and you can **export/import JSON** backups anytime to transfer progress across devices.
+
+</details>
+
+<details>
+<summary><strong>How do I search and filter tutorials from the terminal?</strong></summary>
+
+Use the zero-dependency CLI at `scripts/byox_cli.py`. It supports `search`, `random`, `categories`, `languages`, and `stats` subcommands, plus `--json` output for scripting:
+
+```bash
+python scripts/byox_cli.py search compiler --lang rust
+python scripts/byox_cli.py categories --sort count
+```
+
+</details>
+
+<details>
+<summary><strong>How do I host the Interactive Web Explorer on GitHub Pages?</strong></summary>
+
+In your repository or fork, open **Settings → Pages → Source**, choose **Deploy from a branch**, and select the `master` branch with the `/docs` folder. GitHub Pages will serve `docs/index.html` and `docs/data/tutorials.json` automatically with no build step required.
+
+</details>
+
+---
 
 ## Origins & License
 
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-This repository is the work of [many contributors](https://github.com/codecrafters-io/build-your-own-x/graphs/contributors). It was started by [Daniel Stefanovic](https://github.com/danistefanovic), and is now maintained by [CodeCrafters, Inc.](https://codecrafters.io) To the extent possible under law, [CodeCrafters, Inc.](https://codecrafters.io) has waived all copyright and related or neighboring rights to this work.
+This repository is the work of [many contributors](https://github.com/codecrafters-io/build-your-own-x/graphs/contributors). It was started by [Daniel Stefanovic](https://github.com/danistefanovic), and is now maintained by [CodeCrafters, Inc.](https://codecrafters.io). To the extent possible under law, [CodeCrafters, Inc.](https://codecrafters.io) has waived all copyright and related or neighboring rights to this work.
+
+<p align="right"><a href="#top">↑ Back to Top</a></p>

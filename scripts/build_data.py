@@ -25,6 +25,14 @@ TOC_RE = re.compile(r"^\*\s+\[([^\]]+)\]\(#([^)]+)\)\s*$")
 TUTORIAL_RE = re.compile(
     r"^\*\s+\[\*\*([^*]+)\*\*:\s*(.+?)\]\((https?://[^)\s]+)\)(.*)$"
 )
+HORIZONTAL_RULE_RE = re.compile(r"^(?:-{3,}|\*{3,}|_{3,}|<hr\s*/?>)$", re.IGNORECASE)
+NAV_LINE_RE = re.compile(
+    r"^(?:"
+    r"(?:\*\*|<sub>)?\[[^\]]+\]\(#[^)\s]+\)(?:\*\*|</sub>)?"
+    r"|<p\s+align=[\"']right[\"']>\s*\(?<a\s+href=[\"']#[^\"'\s]+[\"']>.*?</a>\)?\s*</p>"
+    r")$",
+    re.IGNORECASE,
+)
 
 LANGUAGE_ALIASES: dict[str, str] = {
     "js": "JavaScript",
@@ -134,6 +142,12 @@ def make_tutorial_id(category_slug: str, url: str, title: str) -> str:
     return digest[:10]
 
 
+def is_category_toc_anchor(anchor: str) -> bool:
+    """Return True if a TOC anchor (without leading '#') targets a tutorial category."""
+    normalized = anchor.lstrip("#").lower()
+    return normalized.startswith("build-your-own-") or normalized == "uncategorized"
+
+
 def parse_readme(readme_path: Path = README_PATH) -> tuple[dict[str, Any], list[str], list[str]]:
     """
     Parse README.md and return (dataset, errors, warnings).
@@ -149,6 +163,8 @@ def parse_readme(readme_path: Path = README_PATH) -> tuple[dict[str, Any], list[
     tutorials: list[dict[str, Any]] = []
 
     in_tutorials = False
+    seen_tutorials_section = False
+    expecting_category_description = False
     current_category: str | None = None
     current_category_slug: str | None = None
     seen_urls: dict[str, int] = {}
@@ -158,15 +174,21 @@ def parse_readme(readme_path: Path = README_PATH) -> tuple[dict[str, Any], list[
 
         if line == "## Tutorials":
             in_tutorials = True
+            seen_tutorials_section = True
+            expecting_category_description = False
             continue
         if in_tutorials and line.startswith("## ") and line != "## Tutorials":
             in_tutorials = False
+            expecting_category_description = False
             continue
 
         if not in_tutorials:
-            toc_match = TOC_RE.match(line)
-            if toc_match:
-                toc_entries.append((toc_match.group(1).strip(), toc_match.group(2).strip()))
+            if not seen_tutorials_section:
+                toc_match = TOC_RE.match(line)
+                if toc_match:
+                    anchor = toc_match.group(2).strip()
+                    if is_category_toc_anchor(anchor):
+                        toc_entries.append((toc_match.group(1).strip(), anchor))
             continue
 
         if not line:
@@ -179,14 +201,27 @@ def parse_readme(readme_path: Path = README_PATH) -> tuple[dict[str, Any], list[
             cat_slug = slugify(full_heading)
             current_category = cat_name
             current_category_slug = cat_slug
+            expecting_category_description = True
             categories.append(
                 {
                     "name": cat_name,
                     "slug": cat_slug,
                     "anchor": f"#{cat_slug}",
+                    "description": "",
                     "count": 0,
                 }
             )
+            continue
+
+        # Optional single-line category description right after a category heading
+        if expecting_category_description and line.startswith("> ") and categories:
+            categories[-1]["description"] = line[2:].strip()
+            expecting_category_description = False
+            continue
+
+        # Ignore clean navigation links and horizontal rules inside ## Tutorials
+        if HORIZONTAL_RULE_RE.match(line) or NAV_LINE_RE.match(line):
+            expecting_category_description = False
             continue
 
         # Handle wrapped "[video]" line after a tutorial bullet
@@ -203,6 +238,7 @@ def parse_readme(readme_path: Path = README_PATH) -> tuple[dict[str, Any], list[
                 errors.append(f"Line {idx}: Tutorial found before any category heading.")
                 continue
 
+            expecting_category_description = False
             raw_lang = tut_match.group(1).strip()
             raw_title = tut_match.group(2).strip()
             url = tut_match.group(3).strip()

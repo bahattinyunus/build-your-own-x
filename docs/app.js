@@ -133,9 +133,10 @@
     const html = state.dataset.categories
       .map((cat) => {
         const active = state.category === cat.slug ? "active" : "";
+        const descAttr = cat.description ? ` title="${escapeHtml(cat.description)}"` : "";
         return `
           <li>
-            <button class="category-item ${active}" data-cat="${escapeHtml(cat.slug)}" type="button">
+            <button class="category-item ${active}" data-cat="${escapeHtml(cat.slug)}" type="button"${descAttr}>
               <span>${escapeHtml(cat.name)}</span>
               <span class="category-count">${cat.count}</span>
             </button>
