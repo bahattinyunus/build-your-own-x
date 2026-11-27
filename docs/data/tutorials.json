@@ -1,0 +1,5719 @@
+{
+  "schema_version": 1,
+  "stats": {
+    "total_tutorials": 383,
+    "total_categories": 31,
+    "total_languages": 37,
+    "video_count": 39,
+    "article_count": 344
+  },
+  "categories": [
+    {
+      "name": "3D Renderer",
+      "slug": "build-your-own-3d-renderer",
+      "anchor": "#build-your-own-3d-renderer",
+      "count": 12
+    },
+    {
+      "name": "AI Model",
+      "slug": "build-your-own-ai-model",
+      "anchor": "#build-your-own-ai-model",
+      "count": 7
+    },
+    {
+      "name": "Augmented Reality",
+      "slug": "build-your-own-augmented-reality",
+      "anchor": "#build-your-own-augmented-reality",
+      "count": 6
+    },
+    {
+      "name": "BitTorrent Client",
+      "slug": "build-your-own-bittorrent-client",
+      "anchor": "#build-your-own-bittorrent-client",
+      "count": 5
+    },
+    {
+      "name": "Blockchain / Cryptocurrency",
+      "slug": "build-your-own-blockchain--cryptocurrency",
+      "anchor": "#build-your-own-blockchain--cryptocurrency",
+      "count": 21
+    },
+    {
+      "name": "Bot",
+      "slug": "build-your-own-bot",
+      "anchor": "#build-your-own-bot",
+      "count": 14
+    },
+    {
+      "name": "Command-Line Tool",
+      "slug": "build-your-own-command-line-tool",
+      "anchor": "#build-your-own-command-line-tool",
+      "count": 9
+    },
+    {
+      "name": "Database",
+      "slug": "build-your-own-database",
+      "anchor": "#build-your-own-database",
+      "count": 16
+    },
+    {
+      "name": "Distributed Systems",
+      "slug": "build-your-own-distributed-systems",
+      "anchor": "#build-your-own-distributed-systems",
+      "count": 1
+    },
+    {
+      "name": "Docker",
+      "slug": "build-your-own-docker",
+      "anchor": "#build-your-own-docker",
+      "count": 6
+    },
+    {
+      "name": "Emulator / Virtual Machine",
+      "slug": "build-your-own-emulator--virtual-machine",
+      "anchor": "#build-your-own-emulator--virtual-machine",
+      "count": 13
+    },
+    {
+      "name": "Front-end Framework / Library",
+      "slug": "build-your-own-front-end-framework--library",
+      "anchor": "#build-your-own-front-end-framework--library",
+      "count": 16
+    },
+    {
+      "name": "Game",
+      "slug": "build-your-own-game",
+      "anchor": "#build-your-own-game",
+      "count": 35
+    },
+    {
+      "name": "Git",
+      "slug": "build-your-own-git",
+      "anchor": "#build-your-own-git",
+      "count": 8
+    },
+    {
+      "name": "Memory Allocator",
+      "slug": "build-your-own-memory-allocator",
+      "anchor": "#build-your-own-memory-allocator",
+      "count": 2
+    },
+    {
+      "name": "Network Stack",
+      "slug": "build-your-own-network-stack",
+      "anchor": "#build-your-own-network-stack",
+      "count": 4
+    },
+    {
+      "name": "Neural Network",
+      "slug": "build-your-own-neural-network",
+      "anchor": "#build-your-own-neural-network",
+      "count": 20
+    },
+    {
+      "name": "Operating System",
+      "slug": "build-your-own-operating-system",
+      "anchor": "#build-your-own-operating-system",
+      "count": 20
+    },
+    {
+      "name": "Physics Engine",
+      "slug": "build-your-own-physics-engine",
+      "anchor": "#build-your-own-physics-engine",
+      "count": 8
+    },
+    {
+      "name": "Processor",
+      "slug": "build-your-own-processor",
+      "anchor": "#build-your-own-processor",
+      "count": 1
+    },
+    {
+      "name": "Programming Language",
+      "slug": "build-your-own-programming-language",
+      "anchor": "#build-your-own-programming-language",
+      "count": 44
+    },
+    {
+      "name": "Regex Engine",
+      "slug": "build-your-own-regex-engine",
+      "anchor": "#build-your-own-regex-engine",
+      "count": 9
+    },
+    {
+      "name": "Search Engine",
+      "slug": "build-your-own-search-engine",
+      "anchor": "#build-your-own-search-engine",
+      "count": 7
+    },
+    {
+      "name": "Shell",
+      "slug": "build-your-own-shell",
+      "anchor": "#build-your-own-shell",
+      "count": 8
+    },
+    {
+      "name": "Template Engine",
+      "slug": "build-your-own-template-engine",
+      "anchor": "#build-your-own-template-engine",
+      "count": 5
+    },
+    {
+      "name": "Text Editor",
+      "slug": "build-your-own-text-editor",
+      "anchor": "#build-your-own-text-editor",
+      "count": 6
+    },
+    {
+      "name": "Visual Recognition System",
+      "slug": "build-your-own-visual-recognition-system",
+      "anchor": "#build-your-own-visual-recognition-system",
+      "count": 2
+    },
+    {
+      "name": "Voxel Engine",
+      "slug": "build-your-own-voxel-engine",
+      "anchor": "#build-your-own-voxel-engine",
+      "count": 1
+    },
+    {
+      "name": "Web Browser",
+      "slug": "build-your-own-web-browser",
+      "anchor": "#build-your-own-web-browser",
+      "count": 2
+    },
+    {
+      "name": "Web Server",
+      "slug": "build-your-own-web-server",
+      "anchor": "#build-your-own-web-server",
+      "count": 11
+    },
+    {
+      "name": "Uncategorized",
+      "slug": "uncategorized",
+      "anchor": "#uncategorized",
+      "count": 64
+    }
+  ],
+  "languages": [
+    {
+      "name": "Python",
+      "count": 77
+    },
+    {
+      "name": "JavaScript",
+      "count": 57
+    },
+    {
+      "name": "C",
+      "count": 53
+    },
+    {
+      "name": "C++",
+      "count": 36
+    },
+    {
+      "name": "Go",
+      "count": 24
+    },
+    {
+      "name": "Rust",
+      "count": 20
+    },
+    {
+      "name": "C#",
+      "count": 16
+    },
+    {
+      "name": "Node.js",
+      "count": 15
+    },
+    {
+      "name": "Ruby",
+      "count": 13
+    },
+    {
+      "name": "Java",
+      "count": 12
+    },
+    {
+      "name": "Nim",
+      "count": 9
+    },
+    {
+      "name": "Haskell",
+      "count": 7
+    },
+    {
+      "name": "PHP",
+      "count": 6
+    },
+    {
+      "name": "TypeScript",
+      "count": 6
+    },
+    {
+      "name": "Assembly",
+      "count": 4
+    },
+    {
+      "name": "Language Agnostic",
+      "count": 4
+    },
+    {
+      "name": "F#",
+      "count": 3
+    },
+    {
+      "name": "OCaml",
+      "count": 3
+    },
+    {
+      "name": "Scala",
+      "count": 3
+    },
+    {
+      "name": "Clojure",
+      "count": 2
+    },
+    {
+      "name": "Crystal",
+      "count": 2
+    },
+    {
+      "name": "Kotlin",
+      "count": 2
+    },
+    {
+      "name": "Lua",
+      "count": 2
+    },
+    {
+      "name": "Alloy",
+      "count": 1
+    },
+    {
+      "name": "ATS",
+      "count": 1
+    },
+    {
+      "name": "Common Lisp",
+      "count": 1
+    },
+    {
+      "name": "Elixir",
+      "count": 1
+    },
+    {
+      "name": "HTML/CSS",
+      "count": 1
+    },
+    {
+      "name": "Pascal",
+      "count": 1
+    },
+    {
+      "name": "Perl",
+      "count": 1
+    },
+    {
+      "name": "Pseudocode",
+      "count": 1
+    },
+    {
+      "name": "R",
+      "count": 1
+    },
+    {
+      "name": "Racket",
+      "count": 1
+    },
+    {
+      "name": "Shell",
+      "count": 1
+    },
+    {
+      "name": "Swift",
+      "count": 1
+    },
+    {
+      "name": "Verilog",
+      "count": 1
+    },
+    {
+      "name": "Zig",
+      "count": 1
+    }
+  ],
+  "tutorials": [
+    {
+      "id": "486e4655ad",
+      "category": "3D Renderer",
+      "category_slug": "build-your-own-3d-renderer",
+      "title": "Introduction to Ray Tracing: a Simple Method for Creating 3D Images",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-ray-tracing/how-does-it-work",
+      "domain": "scratchapixel.com",
+      "is_video": false,
+      "line": 49
+    },
+    {
+      "id": "8b90d62d64",
+      "category": "3D Renderer",
+      "category_slug": "build-your-own-3d-renderer",
+      "title": "How OpenGL works: software rendering in 500 lines of code",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://github.com/ssloy/tinyrenderer/wiki",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 50
+    },
+    {
+      "id": "8437045676",
+      "category": "3D Renderer",
+      "category_slug": "build-your-own-3d-renderer",
+      "title": "Raycasting engine of Wolfenstein 3D",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "http://lodev.org/cgtutor/raycasting.html",
+      "domain": "lodev.org",
+      "is_video": false,
+      "line": 51
+    },
+    {
+      "id": "f593ef751b",
+      "category": "3D Renderer",
+      "category_slug": "build-your-own-3d-renderer",
+      "title": "Physically Based Rendering:From Theory To Implementation",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://www.pbr-book.org/",
+      "domain": "pbr-book.org",
+      "is_video": false,
+      "line": 52
+    },
+    {
+      "id": "3d5e46778a",
+      "category": "3D Renderer",
+      "category_slug": "build-your-own-3d-renderer",
+      "title": "Ray Tracing in One Weekend",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://raytracing.github.io/books/RayTracingInOneWeekend.html",
+      "domain": "raytracing.github.io",
+      "is_video": false,
+      "line": 53
+    },
+    {
+      "id": "1b84c1a64a",
+      "category": "3D Renderer",
+      "category_slug": "build-your-own-3d-renderer",
+      "title": "Rasterization: a Practical Implementation",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://www.scratchapixel.com/lessons/3d-basic-rendering/rasterization-practical-implementation/overview-rasterization-algorithm",
+      "domain": "scratchapixel.com",
+      "is_video": false,
+      "line": 54
+    },
+    {
+      "id": "4d22eb3933",
+      "category": "3D Renderer",
+      "category_slug": "build-your-own-3d-renderer",
+      "title": "Code-It-Yourself! 3D Graphics Engine Part #1 - Triangles & Projection",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://www.youtube.com/watch?v=ih20l3pJoeU",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 55
+    },
+    {
+      "id": "13952f4c4a",
+      "category": "3D Renderer",
+      "category_slug": "build-your-own-3d-renderer",
+      "title": "Learning how to write a 3D soft engine from scratch in C#, TypeScript or JavaScript",
+      "raw_language": "C# / TypeScript / JavaScript",
+      "languages": [
+        "C#",
+        "TypeScript",
+        "JavaScript"
+      ],
+      "url": "https://www.davrous.com/2013/06/13/tutorial-series-learning-how-to-write-a-3d-soft-engine-from-scratch-in-c-typescript-or-javascript/",
+      "domain": "davrous.com",
+      "is_video": false,
+      "line": 56
+    },
+    {
+      "id": "9de4e34715",
+      "category": "3D Renderer",
+      "category_slug": "build-your-own-3d-renderer",
+      "title": "Build your own 3D renderer",
+      "raw_language": "Java / JavaScript",
+      "languages": [
+        "Java",
+        "JavaScript"
+      ],
+      "url": "https://avik-das.github.io/build-your-own-raytracer/",
+      "domain": "avik-das.github.io",
+      "is_video": false,
+      "line": 57
+    },
+    {
+      "id": "76728a96f4",
+      "category": "3D Renderer",
+      "category_slug": "build-your-own-3d-renderer",
+      "title": "How to create your own simple 3D render engine in pure Java",
+      "raw_language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "url": "http://blog.rogach.org/2015/08/how-to-create-your-own-simple-3d-render.html",
+      "domain": "blog.rogach.org",
+      "is_video": false,
+      "line": 58
+    },
+    {
+      "id": "603909c2e8",
+      "category": "3D Renderer",
+      "category_slug": "build-your-own-3d-renderer",
+      "title": "Computer Graphics from scratch",
+      "raw_language": "JavaScript / Pseudocode",
+      "languages": [
+        "JavaScript",
+        "Pseudocode"
+      ],
+      "url": "https://www.gabrielgambetta.com/computer-graphics-from-scratch/00-introduction.html",
+      "domain": "gabrielgambetta.com",
+      "is_video": false,
+      "line": 59
+    },
+    {
+      "id": "b2ebe25706",
+      "category": "3D Renderer",
+      "category_slug": "build-your-own-3d-renderer",
+      "title": "A 3D Modeller",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://aosabook.org/en/500L/a-3d-modeller.html",
+      "domain": "aosabook.org",
+      "is_video": false,
+      "line": 60
+    },
+    {
+      "id": "4790866a53",
+      "category": "AI Model",
+      "category_slug": "build-your-own-ai-model",
+      "title": "A Large Language Model (LLM)",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 63
+    },
+    {
+      "id": "1a314fa774",
+      "category": "AI Model",
+      "category_slug": "build-your-own-ai-model",
+      "title": "A Reasoning Model (LLM with inference-time scaling, GRPO and distillation)",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://github.com/rasbt/reasoning-from-scratch",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 64
+    },
+    {
+      "id": "56062516f5",
+      "category": "AI Model",
+      "category_slug": "build-your-own-ai-model",
+      "title": "Diffusion Models for Image Generation",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://huggingface.co/learn/diffusion-course/en/unit1/3",
+      "domain": "huggingface.co",
+      "is_video": false,
+      "line": 65
+    },
+    {
+      "id": "3f6fa4a8c5",
+      "category": "AI Model",
+      "category_slug": "build-your-own-ai-model",
+      "title": "An LLM Evaluation Harness (test cases, runner, rule-based and LLM judges)",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://machinelearningmastery.com/building-a-custom-llm-evaluation-harness-in-python-from-scratch/",
+      "domain": "machinelearningmastery.com",
+      "is_video": false,
+      "line": 66
+    },
+    {
+      "id": "3b792db1aa",
+      "category": "AI Model",
+      "category_slug": "build-your-own-ai-model",
+      "title": "RAG for Document Search",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://github.com/langchain-ai/rag-from-scratch",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 67
+    },
+    {
+      "id": "c6fdae948b",
+      "category": "AI Model",
+      "category_slug": "build-your-own-ai-model",
+      "title": "Building a Coding Agent From Scratch",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://github.com/decodingai-magazine/building-a-coding-agent-from-scratch-course",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 68
+    },
+    {
+      "id": "f1013dfe12",
+      "category": "AI Model",
+      "category_slug": "build-your-own-ai-model",
+      "title": "Sparse Autoencoders (toy models of superposition, then train your own SAE)",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://learn.arena.education/chapter1_transformer_interp/34_superposition/",
+      "domain": "learn.arena.education",
+      "is_video": false,
+      "line": 69
+    },
+    {
+      "id": "8bda825f83",
+      "category": "Augmented Reality",
+      "category_slug": "build-your-own-augmented-reality",
+      "title": "How To: Augmented Reality App Tutorial for Beginners with Vuforia and Unity 3D",
+      "raw_language": "C#",
+      "languages": [
+        "C#"
+      ],
+      "url": "https://www.youtube.com/watch?v=uXNjNcqW4kY",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 73
+    },
+    {
+      "id": "e6e153c7fb",
+      "category": "Augmented Reality",
+      "category_slug": "build-your-own-augmented-reality",
+      "title": "How To Unity ARCore",
+      "raw_language": "C#",
+      "languages": [
+        "C#"
+      ],
+      "url": "https://www.youtube.com/playlist?list=PLKIKuXdn4ZMjuUAtdQfK1vwTZPQn_rgSv",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 74
+    },
+    {
+      "id": "a684cded1e",
+      "category": "Augmented Reality",
+      "category_slug": "build-your-own-augmented-reality",
+      "title": "AR Portal Tutorial with Unity",
+      "raw_language": "C#",
+      "languages": [
+        "C#"
+      ],
+      "url": "https://www.youtube.com/playlist?list=PLPCqNOwwN794Gz5fzUSi1p4OqLU0HTmvn",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 75
+    },
+    {
+      "id": "ec6bdd55a3",
+      "category": "Augmented Reality",
+      "category_slug": "build-your-own-augmented-reality",
+      "title": "How to create a Dragon in Augmented Reality in Unity ARCore",
+      "raw_language": "C#",
+      "languages": [
+        "C#"
+      ],
+      "url": "https://www.youtube.com/watch?v=qTSDPkPyPqs",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 76
+    },
+    {
+      "id": "518441498d",
+      "category": "Augmented Reality",
+      "category_slug": "build-your-own-augmented-reality",
+      "title": "How to Augmented Reality AR Tutorial: ARKit Portal to the Upside Down",
+      "raw_language": "C#",
+      "languages": [
+        "C#"
+      ],
+      "url": "https://www.youtube.com/watch?v=Z5AmqMuNi08",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 77
+    },
+    {
+      "id": "b0bf37dae3",
+      "category": "Augmented Reality",
+      "category_slug": "build-your-own-augmented-reality",
+      "title": "Augmented Reality with Python and OpenCV",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://bitesofcode.wordpress.com/2017/09/12/augmented-reality-with-python-and-opencv-part-1/",
+      "domain": "bitesofcode.wordpress.com",
+      "is_video": false,
+      "line": 78
+    },
+    {
+      "id": "e6cb80d627",
+      "category": "BitTorrent Client",
+      "category_slug": "build-your-own-bittorrent-client",
+      "title": "Building a BitTorrent client from scratch in C#",
+      "raw_language": "C#",
+      "languages": [
+        "C#"
+      ],
+      "url": "https://www.seanjoflynn.com/research/bittorrent.html",
+      "domain": "seanjoflynn.com",
+      "is_video": false,
+      "line": 82
+    },
+    {
+      "id": "5ae38e8164",
+      "category": "BitTorrent Client",
+      "category_slug": "build-your-own-bittorrent-client",
+      "title": "Building a BitTorrent client from the ground up in Go",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://blog.jse.li/posts/torrent/",
+      "domain": "blog.jse.li",
+      "is_video": false,
+      "line": 83
+    },
+    {
+      "id": "5a5d6f8508",
+      "category": "BitTorrent Client",
+      "category_slug": "build-your-own-bittorrent-client",
+      "title": "Writing a Bencode Parser",
+      "raw_language": "Nim",
+      "languages": [
+        "Nim"
+      ],
+      "url": "https://xmonader.github.io/nimdays/day02_bencode.html",
+      "domain": "xmonader.github.io",
+      "is_video": false,
+      "line": 84
+    },
+    {
+      "id": "71fa693248",
+      "category": "BitTorrent Client",
+      "category_slug": "build-your-own-bittorrent-client",
+      "title": "Write your own bittorrent client",
+      "raw_language": "Node.js",
+      "languages": [
+        "Node.js"
+      ],
+      "url": "https://allenkim67.github.io/programming/2016/05/04/how-to-make-your-own-bittorrent-client.html",
+      "domain": "allenkim67.github.io",
+      "is_video": false,
+      "line": 85
+    },
+    {
+      "id": "9ad1088f0d",
+      "category": "BitTorrent Client",
+      "category_slug": "build-your-own-bittorrent-client",
+      "title": "A BitTorrent client in Python 3.5",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://markuseliasson.se/article/bittorrent-in-python/",
+      "domain": "markuseliasson.se",
+      "is_video": false,
+      "line": 86
+    },
+    {
+      "id": "0e900dc733",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "Functional Blockchain",
+      "raw_language": "ATS",
+      "languages": [
+        "ATS"
+      ],
+      "url": "https://beta.observablehq.com/@galletti94/functional-blockchain",
+      "domain": "beta.observablehq.com",
+      "is_video": false,
+      "line": 90
+    },
+    {
+      "id": "372b1cc08b",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "Write your own blockchain and PoW algorithm using Crystal",
+      "raw_language": "Crystal",
+      "languages": [
+        "Crystal"
+      ],
+      "url": "https://medium.com/@bradford_hamilton/write-your-own-blockchain-and-pow-algorithm-using-crystal-d53d5d9d0c52",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 91
+    },
+    {
+      "id": "19dff636d4",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "Building Blockchain in Go",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://jeiwan.net/posts/building-blockchain-in-go-part-1/",
+      "domain": "jeiwan.net",
+      "is_video": false,
+      "line": 92
+    },
+    {
+      "id": "5502235cad",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "Code your own blockchain in less than 200 lines of Go",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://medium.com/@mycoralhealth/code-your-own-blockchain-in-less-than-200-lines-of-go-e296282bcffc",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 93
+    },
+    {
+      "id": "fb3af0da48",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "Creating Your First Blockchain with Java",
+      "raw_language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "url": "https://medium.com/programmers-blockchain/create-simple-blockchain-java-tutorial-from-scratch-6eeed3cb03fa",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 94
+    },
+    {
+      "id": "c7b1c49c5c",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "A cryptocurrency implementation in less than 1500 lines of code",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/conradoqg/naivecoin",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 95
+    },
+    {
+      "id": "7773bf6905",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "Build your own Blockchain in JavaScript",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/nambrot/blockchain-in-js",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 96
+    },
+    {
+      "id": "8ef4904b96",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "Learn & Build a JavaScript Blockchain",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://medium.com/digital-alchemy-holdings/learn-build-a-javascript-blockchain-part-1-ca61c285821e",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 97
+    },
+    {
+      "id": "5f8aa501b6",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "Creating a blockchain with JavaScript",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/Savjee/SavjeeCoin",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 98
+    },
+    {
+      "id": "783f82ef78",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "How To Launch Your Own Production-Ready Cryptocurrency",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://hackernoon.com/how-to-launch-your-own-production-ready-cryptocurrency-ab97cb773371",
+      "domain": "hackernoon.com",
+      "is_video": false,
+      "line": 99
+    },
+    {
+      "id": "5e74208a2d",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "Writing a Blockchain in Node.js",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://www.smashingmagazine.com/2020/02/cryptocurrency-blockchain-node-js/",
+      "domain": "smashingmagazine.com",
+      "is_video": false,
+      "line": 100
+    },
+    {
+      "id": "2a745016d0",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "Let’s implement a cryptocurrency in Kotlin",
+      "raw_language": "Kotlin",
+      "languages": [
+        "Kotlin"
+      ],
+      "url": "https://medium.com/@vasilyf/lets-implement-a-cryptocurrency-in-kotlin-part-1-blockchain-8704069f8580",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 101
+    },
+    {
+      "id": "1affde9a77",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "Learn Blockchains by Building One",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://hackernoon.com/learn-blockchains-by-building-one-117428612f46",
+      "domain": "hackernoon.com",
+      "is_video": false,
+      "line": 102
+    },
+    {
+      "id": "4c7c84def8",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "Build your own blockchain: a Python tutorial",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://ecomunsing.com/build-your-own-blockchain",
+      "domain": "ecomunsing.com",
+      "is_video": false,
+      "line": 103
+    },
+    {
+      "id": "dbedd07450",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "A Practical Introduction to Blockchain with Python",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://adilmoujahid.com/posts/2018/03/intro-blockchain-bitcoin-python/",
+      "domain": "adilmoujahid.com",
+      "is_video": false,
+      "line": 104
+    },
+    {
+      "id": "fb1ae1322e",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "Let’s Build the Tiniest Blockchain",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://medium.com/crypto-currently/lets-build-the-tiniest-blockchain-e70965a248b",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 105
+    },
+    {
+      "id": "9eaaac51d3",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "Programming Blockchains Step-by-Step (Manuscripts Book Edition)",
+      "raw_language": "Ruby",
+      "languages": [
+        "Ruby"
+      ],
+      "url": "https://github.com/openblockchains/programming-blockchains",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 106
+    },
+    {
+      "id": "ec40b1469f",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "How to build a simple actor-based blockchain",
+      "raw_language": "Scala",
+      "languages": [
+        "Scala"
+      ],
+      "url": "https://medium.freecodecamp.org/how-to-build-a-simple-actor-based-blockchain-aac1e996c177",
+      "domain": "medium.freecodecamp.org",
+      "is_video": false,
+      "line": 107
+    },
+    {
+      "id": "ba9713b3fc",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "Naivecoin: a tutorial for building a cryptocurrency",
+      "raw_language": "TypeScript",
+      "languages": [
+        "TypeScript"
+      ],
+      "url": "https://lhartikk.github.io/",
+      "domain": "lhartikk.github.io",
+      "is_video": false,
+      "line": 108
+    },
+    {
+      "id": "111504a710",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "NaivecoinStake: a tutorial for building a cryptocurrency with the Proof of Stake consensus",
+      "raw_language": "TypeScript",
+      "languages": [
+        "TypeScript"
+      ],
+      "url": "https://naivecoinstake.learn.uno/",
+      "domain": "naivecoinstake.learn.uno",
+      "is_video": false,
+      "line": 109
+    },
+    {
+      "id": "5c72561522",
+      "category": "Blockchain / Cryptocurrency",
+      "category_slug": "build-your-own-blockchain--cryptocurrency",
+      "title": "Building A Blockchain in Rust & Substrate",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://hackernoon.com/building-a-blockchain-in-rust-and-substrate-a-step-by-step-guide-for-developers-kc223ybp",
+      "domain": "hackernoon.com",
+      "is_video": false,
+      "line": 110
+    },
+    {
+      "id": "350aed7094",
+      "category": "Bot",
+      "category_slug": "build-your-own-bot",
+      "title": "Roll your own IRC bot",
+      "raw_language": "Haskell",
+      "languages": [
+        "Haskell"
+      ],
+      "url": "https://wiki.haskell.org/Roll_your_own_IRC_bot",
+      "domain": "wiki.haskell.org",
+      "is_video": false,
+      "line": 115
+    },
+    {
+      "id": "58b61a0936",
+      "category": "Bot",
+      "category_slug": "build-your-own-bot",
+      "title": "Creating a Simple Facebook Messenger AI Bot with API.ai in Node.js",
+      "raw_language": "Node.js",
+      "languages": [
+        "Node.js"
+      ],
+      "url": "https://tutorials.botsfloor.com/creating-a-simple-facebook-messenger-ai-bot-with-api-ai-in-node-js-50ae2fa5c80d",
+      "domain": "tutorials.botsfloor.com",
+      "is_video": false,
+      "line": 116
+    },
+    {
+      "id": "aca31a2970",
+      "category": "Bot",
+      "category_slug": "build-your-own-bot",
+      "title": "How to make a responsive telegram bot",
+      "raw_language": "Node.js",
+      "languages": [
+        "Node.js"
+      ],
+      "url": "https://www.sohamkamani.com/blog/2016/09/21/making-a-telegram-bot/",
+      "domain": "sohamkamani.com",
+      "is_video": false,
+      "line": 117
+    },
+    {
+      "id": "f3f0b43a83",
+      "category": "Bot",
+      "category_slug": "build-your-own-bot",
+      "title": "Create a Discord bot",
+      "raw_language": "Node.js",
+      "languages": [
+        "Node.js"
+      ],
+      "url": "https://discordjs.guide/",
+      "domain": "discordjs.guide",
+      "is_video": false,
+      "line": 118
+    },
+    {
+      "id": "18e2e97764",
+      "category": "Bot",
+      "category_slug": "build-your-own-bot",
+      "title": "gifbot - Building a GitHub App",
+      "raw_language": "Node.js",
+      "languages": [
+        "Node.js"
+      ],
+      "url": "https://blog.scottlogic.com/2017/05/22/gifbot-github-integration.html",
+      "domain": "blog.scottlogic.com",
+      "is_video": false,
+      "line": 119
+    },
+    {
+      "id": "f1bef9189a",
+      "category": "Bot",
+      "category_slug": "build-your-own-bot",
+      "title": "Building A Simple AI Chatbot With Web Speech API And Node.js",
+      "raw_language": "Node.js",
+      "languages": [
+        "Node.js"
+      ],
+      "url": "https://www.smashingmagazine.com/2017/08/ai-chatbot-web-speech-api-node-js/",
+      "domain": "smashingmagazine.com",
+      "is_video": false,
+      "line": 120
+    },
+    {
+      "id": "8da2a18bd6",
+      "category": "Bot",
+      "category_slug": "build-your-own-bot",
+      "title": "How to Build Your First Slack Bot with Python",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://www.fullstackpython.com/blog/build-first-slack-bot-python.html",
+      "domain": "fullstackpython.com",
+      "is_video": false,
+      "line": 121
+    },
+    {
+      "id": "9a32bed1c1",
+      "category": "Bot",
+      "category_slug": "build-your-own-bot",
+      "title": "How to build a Slack Bot with Python using Slack Events API & Django under 20 minute",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://medium.com/freehunch/how-to-build-a-slack-bot-with-python-using-slack-events-api-django-under-20-minute-code-included-269c3a9bf64e",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 122
+    },
+    {
+      "id": "3a93c8110c",
+      "category": "Bot",
+      "category_slug": "build-your-own-bot",
+      "title": "Build a Reddit Bot",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://pythonforengineers.com/blog/build-a-reddit-bot-part-1/",
+      "domain": "pythonforengineers.com",
+      "is_video": false,
+      "line": 123
+    },
+    {
+      "id": "9a30f4f143",
+      "category": "Bot",
+      "category_slug": "build-your-own-bot",
+      "title": "How To Make A Reddit Bot",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://www.youtube.com/watch?v=krTUf7BpTc0",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 124
+    },
+    {
+      "id": "26c0c60ccb",
+      "category": "Bot",
+      "category_slug": "build-your-own-bot",
+      "title": "How To Create a Telegram Bot Using Python",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://www.freecodecamp.org/news/how-to-create-a-telegram-bot-using-python/",
+      "domain": "freecodecamp.org",
+      "is_video": false,
+      "line": 125
+    },
+    {
+      "id": "68feddafc1",
+      "category": "Bot",
+      "category_slug": "build-your-own-bot",
+      "title": "Create a Twitter Bot in Python Using Tweepy",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://medium.freecodecamp.org/creating-a-twitter-bot-in-python-with-tweepy-ac524157a607",
+      "domain": "medium.freecodecamp.org",
+      "is_video": false,
+      "line": 126
+    },
+    {
+      "id": "172d1f6885",
+      "category": "Bot",
+      "category_slug": "build-your-own-bot",
+      "title": "Build A Cryptocurrency Trading Bot with R",
+      "raw_language": "R",
+      "languages": [
+        "R"
+      ],
+      "url": "https://towardsdatascience.com/build-a-cryptocurrency-trading-bot-with-r-1445c429e1b1",
+      "domain": "towardsdatascience.com",
+      "is_video": false,
+      "line": 127
+    },
+    {
+      "id": "2132c00ea5",
+      "category": "Bot",
+      "category_slug": "build-your-own-bot",
+      "title": "A bot for Starcraft in Rust, C or any other language",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://habr.com/en/post/436254/",
+      "domain": "habr.com",
+      "is_video": false,
+      "line": 128
+    },
+    {
+      "id": "526feee7bf",
+      "category": "Command-Line Tool",
+      "category_slug": "build-your-own-command-line-tool",
+      "title": "Visualize your local git contributions with Go",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://flaviocopes.com/go-git-contributions/",
+      "domain": "flaviocopes.com",
+      "is_video": false,
+      "line": 132
+    },
+    {
+      "id": "106af7aaa7",
+      "category": "Command-Line Tool",
+      "category_slug": "build-your-own-command-line-tool",
+      "title": "Build a command line app with Go: lolcat",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://flaviocopes.com/go-tutorial-lolcat/",
+      "domain": "flaviocopes.com",
+      "is_video": false,
+      "line": 133
+    },
+    {
+      "id": "2db17346b7",
+      "category": "Command-Line Tool",
+      "category_slug": "build-your-own-command-line-tool",
+      "title": "Building a cli command with Go: cowsay",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://flaviocopes.com/go-tutorial-cowsay/",
+      "domain": "flaviocopes.com",
+      "is_video": false,
+      "line": 134
+    },
+    {
+      "id": "2765e3a777",
+      "category": "Command-Line Tool",
+      "category_slug": "build-your-own-command-line-tool",
+      "title": "Go CLI tutorial: fortune clone",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://flaviocopes.com/go-tutorial-fortune/",
+      "domain": "flaviocopes.com",
+      "is_video": false,
+      "line": 135
+    },
+    {
+      "id": "5f6a515808",
+      "category": "Command-Line Tool",
+      "category_slug": "build-your-own-command-line-tool",
+      "title": "Writing a stow alternative to manage dotfiles",
+      "raw_language": "Nim",
+      "languages": [
+        "Nim"
+      ],
+      "url": "https://xmonader.github.io/nimdays/day06_nistow.html",
+      "domain": "xmonader.github.io",
+      "is_video": false,
+      "line": 136
+    },
+    {
+      "id": "ee11317807",
+      "category": "Command-Line Tool",
+      "category_slug": "build-your-own-command-line-tool",
+      "title": "Create a CLI tool in Javascript",
+      "raw_language": "Node.js",
+      "languages": [
+        "Node.js"
+      ],
+      "url": "https://citw.dev/tutorial/create-your-own-cli-tool",
+      "domain": "citw.dev",
+      "is_video": false,
+      "line": 137
+    },
+    {
+      "id": "4b394322c6",
+      "category": "Command-Line Tool",
+      "category_slug": "build-your-own-command-line-tool",
+      "title": "Command line apps in Rust",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://rust-cli.github.io/book/index.html",
+      "domain": "rust-cli.github.io",
+      "is_video": false,
+      "line": 138
+    },
+    {
+      "id": "d72b7d83cd",
+      "category": "Command-Line Tool",
+      "category_slug": "build-your-own-command-line-tool",
+      "title": "Writing a Command Line Tool in Rust",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://mattgathu.dev/2017/08/29/writing-cli-app-rust.html",
+      "domain": "mattgathu.dev",
+      "is_video": false,
+      "line": 139
+    },
+    {
+      "id": "29b99a29ff",
+      "category": "Command-Line Tool",
+      "category_slug": "build-your-own-command-line-tool",
+      "title": "Build Your Own CLI App in Zig from Scratch",
+      "raw_language": "Zig",
+      "languages": [
+        "Zig"
+      ],
+      "url": "https://rebuild-x.github.io/docs/#/./zig/terminal/cli",
+      "domain": "rebuild-x.github.io",
+      "is_video": false,
+      "line": 140
+    },
+    {
+      "id": "23360bee6e",
+      "category": "Database",
+      "category_slug": "build-your-own-database",
+      "title": "Let's Build a Simple Database",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://cstack.github.io/db_tutorial/",
+      "domain": "cstack.github.io",
+      "is_video": false,
+      "line": 145
+    },
+    {
+      "id": "9ac05cea74",
+      "category": "Database",
+      "category_slug": "build-your-own-database",
+      "title": "Build Your Own Redis from Scratch",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://build-your-own.org/redis",
+      "domain": "build-your-own.org",
+      "is_video": false,
+      "line": 146
+    },
+    {
+      "id": "b48ad0d6d0",
+      "category": "Database",
+      "category_slug": "build-your-own-database",
+      "title": "Build Your Own Database",
+      "raw_language": "C#",
+      "languages": [
+        "C#"
+      ],
+      "url": "https://web.archive.org/web/2017/https://www.codeproject.com/Articles/1029838/Build-Your-Own-Database",
+      "domain": "web.archive.org",
+      "is_video": false,
+      "line": 147
+    },
+    {
+      "id": "ef02fd3d97",
+      "category": "Database",
+      "category_slug": "build-your-own-database",
+      "title": "An Archaeology-Inspired Database",
+      "raw_language": "Clojure",
+      "languages": [
+        "Clojure"
+      ],
+      "url": "http://aosabook.org/en/500L/an-archaeology-inspired-database.html",
+      "domain": "aosabook.org",
+      "is_video": false,
+      "line": 148
+    },
+    {
+      "id": "278824fbd5",
+      "category": "Database",
+      "category_slug": "build-your-own-database",
+      "title": "Why you should build your own NoSQL Database",
+      "raw_language": "Crystal",
+      "languages": [
+        "Crystal"
+      ],
+      "url": "https://medium.com/@marceloboeira/why-you-should-build-your-own-nosql-database-9bbba42039f5",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 149
+    },
+    {
+      "id": "f30d885e43",
+      "category": "Database",
+      "category_slug": "build-your-own-database",
+      "title": "Build Your Own Database from Scratch: From B+Tree To SQL in 3000 Lines",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://build-your-own.org/database/",
+      "domain": "build-your-own.org",
+      "is_video": false,
+      "line": 150
+    },
+    {
+      "id": "e03c065692",
+      "category": "Database",
+      "category_slug": "build-your-own-database",
+      "title": "Code a database in 45 steps: a series of test-driven small coding puzzles",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://trialofcode.org/database/",
+      "domain": "trialofcode.org",
+      "is_video": false,
+      "line": 151
+    },
+    {
+      "id": "cf454ff17a",
+      "category": "Database",
+      "category_slug": "build-your-own-database",
+      "title": "Build Your Own Redis from Scratch",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://www.build-redis-from-scratch.dev/",
+      "domain": "build-redis-from-scratch.dev",
+      "is_video": false,
+      "line": 152
+    },
+    {
+      "id": "f8aa6df325",
+      "category": "Database",
+      "category_slug": "build-your-own-database",
+      "title": "Dagoba: an in-memory graph database",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "http://aosabook.org/en/500L/dagoba-an-in-memory-graph-database.html",
+      "domain": "aosabook.org",
+      "is_video": false,
+      "line": 153
+    },
+    {
+      "id": "d0cb276605",
+      "category": "Database",
+      "category_slug": "build-your-own-database",
+      "title": "DBDB: Dog Bed Database",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://aosabook.org/en/500L/dbdb-dog-bed-database.html",
+      "domain": "aosabook.org",
+      "is_video": false,
+      "line": 154
+    },
+    {
+      "id": "facb723bc8",
+      "category": "Database",
+      "category_slug": "build-your-own-database",
+      "title": "Write your own miniature Redis with Python",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://charlesleifer.com/blog/building-a-simple-redis-server-with-python/",
+      "domain": "charlesleifer.com",
+      "is_video": false,
+      "line": 155
+    },
+    {
+      "id": "d731b129aa",
+      "category": "Database",
+      "category_slug": "build-your-own-database",
+      "title": "Build your own fast, persistent KV store in Ruby",
+      "raw_language": "Ruby",
+      "languages": [
+        "Ruby"
+      ],
+      "url": "https://dineshgowda.com/posts/build-your-own-persistent-kv-store/",
+      "domain": "dineshgowda.com",
+      "is_video": false,
+      "line": 156
+    },
+    {
+      "id": "b57b90b2a2",
+      "category": "Database",
+      "category_slug": "build-your-own-database",
+      "title": "Mini-LSM: Build a Database Storage Engine in Rust",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://skyzh.github.io/mini-lsm/",
+      "domain": "skyzh.github.io",
+      "is_video": false,
+      "line": 157
+    },
+    {
+      "id": "6eda6b3949",
+      "category": "Database",
+      "category_slug": "build-your-own-database",
+      "title": "Build your own Redis client and server",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://tokio.rs/tokio/tutorial/setup",
+      "domain": "tokio.rs",
+      "is_video": false,
+      "line": 158
+    },
+    {
+      "id": "8b826cf8fa",
+      "category": "Database",
+      "category_slug": "build-your-own-database",
+      "title": "Vector Database from Scratch",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://skyzh.github.io/vector-db-from-scratch/",
+      "domain": "skyzh.github.io",
+      "is_video": false,
+      "line": 159
+    },
+    {
+      "id": "92d90e8002",
+      "category": "Database",
+      "category_slug": "build-your-own-database",
+      "title": "A Practical Guide to Building a Cost-Based Query Planner",
+      "raw_language": "Scala",
+      "languages": [
+        "Scala"
+      ],
+      "url": "https://github.com/tuannh982/query-planner-guide",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 160
+    },
+    {
+      "id": "f4bc271015",
+      "category": "Distributed Systems",
+      "category_slug": "build-your-own-distributed-systems",
+      "title": "Building Your Own Kafka-like System From Scratch: A Step-by-Step Guide",
+      "raw_language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "url": "https://github.com/buildthingsuseful/build-your-own-kafka",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 164
+    },
+    {
+      "id": "7cdf1fce18",
+      "category": "Docker",
+      "category_slug": "build-your-own-docker",
+      "title": "Linux containers in 500 lines of code",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://blog.lizzie.io/linux-containers-in-500-loc.html",
+      "domain": "blog.lizzie.io",
+      "is_video": false,
+      "line": 168
+    },
+    {
+      "id": "8cd0a96eee",
+      "category": "Docker",
+      "category_slug": "build-your-own-docker",
+      "title": "Build Your Own Container Using Less than 100 Lines of Go",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://www.infoq.com/articles/build-a-container-golang",
+      "domain": "infoq.com",
+      "is_video": false,
+      "line": 169
+    },
+    {
+      "id": "5d9d684e7d",
+      "category": "Docker",
+      "category_slug": "build-your-own-docker",
+      "title": "Building a container from scratch in Go",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://www.youtube.com/watch?v=8fi7uSYlOdc",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 170
+    },
+    {
+      "id": "39dd0022c7",
+      "category": "Docker",
+      "category_slug": "build-your-own-docker",
+      "title": "A workshop on Linux containers: Rebuild Docker from Scratch",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://github.com/Fewbytes/rubber-docker",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 171
+    },
+    {
+      "id": "33e4bd2890",
+      "category": "Docker",
+      "category_slug": "build-your-own-docker",
+      "title": "A proof-of-concept imitation of Docker, written in 100% Python",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://github.com/tonybaloney/mocker",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 172
+    },
+    {
+      "id": "fd29ef49db",
+      "category": "Docker",
+      "category_slug": "build-your-own-docker",
+      "title": "Docker implemented in around 100 lines of bash",
+      "raw_language": "Shell",
+      "languages": [
+        "Shell"
+      ],
+      "url": "https://github.com/p8952/bocker",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 173
+    },
+    {
+      "id": "00d33d5d1a",
+      "category": "Emulator / Virtual Machine",
+      "category_slug": "build-your-own-emulator--virtual-machine",
+      "title": "Home-grown bytecode interpreters",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://medium.com/bumble-tech/home-grown-bytecode-interpreters-51e12d59b25c",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 177
+    },
+    {
+      "id": "5d2c92bec3",
+      "category": "Emulator / Virtual Machine",
+      "category_slug": "build-your-own-emulator--virtual-machine",
+      "title": "Virtual machine in C",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "http://web.archive.org/web/20200121100942/https://blog.felixangell.com/virtual-machine-in-c/",
+      "domain": "web.archive.org",
+      "is_video": false,
+      "line": 178
+    },
+    {
+      "id": "82aa63bb34",
+      "category": "Emulator / Virtual Machine",
+      "category_slug": "build-your-own-emulator--virtual-machine",
+      "title": "Write your Own Virtual Machine",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://justinmeiners.github.io/lc3-vm/",
+      "domain": "justinmeiners.github.io",
+      "is_video": false,
+      "line": 179
+    },
+    {
+      "id": "bf3a955570",
+      "category": "Emulator / Virtual Machine",
+      "category_slug": "build-your-own-emulator--virtual-machine",
+      "title": "Writing a Game Boy emulator, Cinoop",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://cturt.github.io/cinoop.html",
+      "domain": "cturt.github.io",
+      "is_video": false,
+      "line": 180
+    },
+    {
+      "id": "ec75cdb32c",
+      "category": "Emulator / Virtual Machine",
+      "category_slug": "build-your-own-emulator--virtual-machine",
+      "title": "How to write an emulator (CHIP-8 interpreter)",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://multigesture.net/articles/how-to-write-an-emulator-chip-8-interpreter/",
+      "domain": "multigesture.net",
+      "is_video": false,
+      "line": 181
+    },
+    {
+      "id": "22a4c98d2e",
+      "category": "Emulator / Virtual Machine",
+      "category_slug": "build-your-own-emulator--virtual-machine",
+      "title": "Emulation tutorial (CHIP-8 interpreter)",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "http://www.codeslinger.co.uk/pages/projects/chip8.html",
+      "domain": "codeslinger.co.uk",
+      "is_video": false,
+      "line": 182
+    },
+    {
+      "id": "1ef580e4ab",
+      "category": "Emulator / Virtual Machine",
+      "category_slug": "build-your-own-emulator--virtual-machine",
+      "title": "Emulation tutorial (GameBoy emulator)",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "http://www.codeslinger.co.uk/pages/projects/gameboy.html",
+      "domain": "codeslinger.co.uk",
+      "is_video": false,
+      "line": 183
+    },
+    {
+      "id": "c214a78c51",
+      "category": "Emulator / Virtual Machine",
+      "category_slug": "build-your-own-emulator--virtual-machine",
+      "title": "Emulation tutorial (Master System emulator)",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "http://www.codeslinger.co.uk/pages/projects/mastersystem/memory.html",
+      "domain": "codeslinger.co.uk",
+      "is_video": false,
+      "line": 184
+    },
+    {
+      "id": "23c85cac7d",
+      "category": "Emulator / Virtual Machine",
+      "category_slug": "build-your-own-emulator--virtual-machine",
+      "title": "NES Emulator From Scratch",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://www.youtube.com/playlist?list=PLrOv9FMX8xJHqMvSGB_9G9nZZ_4IgteYf",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 185
+    },
+    {
+      "id": "467549da34",
+      "category": "Emulator / Virtual Machine",
+      "category_slug": "build-your-own-emulator--virtual-machine",
+      "title": "CHIP-8 in Common Lisp",
+      "raw_language": "Common Lisp",
+      "languages": [
+        "Common Lisp"
+      ],
+      "url": "http://stevelosh.com/blog/2016/12/chip8-cpu/",
+      "domain": "stevelosh.com",
+      "is_video": false,
+      "line": 186
+    },
+    {
+      "id": "922f49e5f7",
+      "category": "Emulator / Virtual Machine",
+      "category_slug": "build-your-own-emulator--virtual-machine",
+      "title": "GameBoy Emulation in JavaScript",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "http://imrannazar.com/GameBoy-Emulation-in-JavaScript",
+      "domain": "imrannazar.com",
+      "is_video": false,
+      "line": 187
+    },
+    {
+      "id": "551838893f",
+      "category": "Emulator / Virtual Machine",
+      "category_slug": "build-your-own-emulator--virtual-machine",
+      "title": "Emulation Basics: Write your own Chip 8 Emulator/Interpreter",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://omokute.blogspot.com.br/2012/06/emulation-basics-write-your-own-chip-8.html",
+      "domain": "omokute.blogspot.com.br",
+      "is_video": false,
+      "line": 188
+    },
+    {
+      "id": "cc3962632f",
+      "category": "Emulator / Virtual Machine",
+      "category_slug": "build-your-own-emulator--virtual-machine",
+      "title": "0dmg: Learning Rust by building a partial Game Boy emulator",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://jeremybanks.github.io/0dmg/",
+      "domain": "jeremybanks.github.io",
+      "is_video": false,
+      "line": 189
+    },
+    {
+      "id": "c10412466e",
+      "category": "Front-end Framework / Library",
+      "category_slug": "build-your-own-front-end-framework--library",
+      "title": "WTF is JSX (Let's Build a JSX Renderer)",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://jasonformat.com/wtf-is-jsx/",
+      "domain": "jasonformat.com",
+      "is_video": false,
+      "line": 193
+    },
+    {
+      "id": "73f2a1545b",
+      "category": "Front-end Framework / Library",
+      "category_slug": "build-your-own-front-end-framework--library",
+      "title": "A DIY guide to build your own React",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/pomber/didact",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 194
+    },
+    {
+      "id": "abf5cdf270",
+      "category": "Front-end Framework / Library",
+      "category_slug": "build-your-own-front-end-framework--library",
+      "title": "Building React From Scratch",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://www.youtube.com/watch?v=_MAD4Oly9yg",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 195
+    },
+    {
+      "id": "5b549d8d1c",
+      "category": "Front-end Framework / Library",
+      "category_slug": "build-your-own-front-end-framework--library",
+      "title": "Gooact: React in 160 lines of JavaScript",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://medium.com/@sweetpalma/gooact-react-in-160-lines-of-javascript-44e0742ad60f",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 196
+    },
+    {
+      "id": "a584e2d4d4",
+      "category": "Front-end Framework / Library",
+      "category_slug": "build-your-own-front-end-framework--library",
+      "title": "Learn how React Reconciler package works by building your own lightweight React DOM",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://hackernoon.com/learn-you-some-custom-react-renderers-aed7164a4199",
+      "domain": "hackernoon.com",
+      "is_video": false,
+      "line": 197
+    },
+    {
+      "id": "463763b3d8",
+      "category": "Front-end Framework / Library",
+      "category_slug": "build-your-own-front-end-framework--library",
+      "title": "Build Yourself a Redux",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://zapier.com/engineering/how-to-build-redux/",
+      "domain": "zapier.com",
+      "is_video": false,
+      "line": 198
+    },
+    {
+      "id": "f5bd15a012",
+      "category": "Front-end Framework / Library",
+      "category_slug": "build-your-own-front-end-framework--library",
+      "title": "Let’s Write Redux!",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://www.jamasoftware.com/blog/lets-write-redux/",
+      "domain": "jamasoftware.com",
+      "is_video": false,
+      "line": 199
+    },
+    {
+      "id": "8b4d661a68",
+      "category": "Front-end Framework / Library",
+      "category_slug": "build-your-own-front-end-framework--library",
+      "title": "Redux: Implementing Store from Scratch",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://egghead.io/lessons/react-redux-implementing-store-from-scratch",
+      "domain": "egghead.io",
+      "is_video": true,
+      "line": 200
+    },
+    {
+      "id": "a678ebefd2",
+      "category": "Front-end Framework / Library",
+      "category_slug": "build-your-own-front-end-framework--library",
+      "title": "Build Your own Simplified AngularJS in 200 Lines of JavaScript",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://blog.mgechev.com/2015/03/09/build-learn-your-own-light-lightweight-angularjs/",
+      "domain": "blog.mgechev.com",
+      "is_video": false,
+      "line": 201
+    },
+    {
+      "id": "f0f78c7ad5",
+      "category": "Front-end Framework / Library",
+      "category_slug": "build-your-own-front-end-framework--library",
+      "title": "Make Your Own AngularJS",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "http://teropa.info/blog/2013/11/03/make-your-own-angular-part-1-scopes-and-digest.html",
+      "domain": "teropa.info",
+      "is_video": false,
+      "line": 202
+    },
+    {
+      "id": "912c9c0ed1",
+      "category": "Front-end Framework / Library",
+      "category_slug": "build-your-own-front-end-framework--library",
+      "title": "How to write your own Virtual DOM",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://medium.com/@deathmood/how-to-write-your-own-virtual-dom-ee74acc13060",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 203
+    },
+    {
+      "id": "b3f3f1d055",
+      "category": "Front-end Framework / Library",
+      "category_slug": "build-your-own-front-end-framework--library",
+      "title": "Building a frontend framework, from scratch, with components (templating, state, VDOM)",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://mfrachet.github.io/create-frontend-framework/",
+      "domain": "mfrachet.github.io",
+      "is_video": false,
+      "line": 204
+    },
+    {
+      "id": "50627b7637",
+      "category": "Front-end Framework / Library",
+      "category_slug": "build-your-own-front-end-framework--library",
+      "title": "Build your own React",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://pomb.us/build-your-own-react/",
+      "domain": "pomb.us",
+      "is_video": false,
+      "line": 205
+    },
+    {
+      "id": "0b87b839e1",
+      "category": "Front-end Framework / Library",
+      "category_slug": "build-your-own-front-end-framework--library",
+      "title": "Building a Custom React Renderer",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://youtu.be/CGpMlWVcHok",
+      "domain": "youtu.be",
+      "is_video": true,
+      "line": 206
+    },
+    {
+      "id": "a6f6c9e006",
+      "category": "Front-end Framework / Library",
+      "category_slug": "build-your-own-front-end-framework--library",
+      "title": "Build your own Svelte",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://www.youtube.com/playlist?list=PLoKaNN3BjQX1OQmFzK9SJnFXEurm1-UxQ",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 207
+    },
+    {
+      "id": "89394366f5",
+      "category": "Front-end Framework / Library",
+      "category_slug": "build-your-own-front-end-framework--library",
+      "title": "chibivue",
+      "raw_language": "TypeScript",
+      "languages": [
+        "TypeScript"
+      ],
+      "url": "https://book.chibivue.land/",
+      "domain": "book.chibivue.land",
+      "is_video": false,
+      "line": 208
+    },
+    {
+      "id": "69e615304c",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Handmade Hero",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://handmadehero.org/",
+      "domain": "handmadehero.org",
+      "is_video": false,
+      "line": 212
+    },
+    {
+      "id": "a376dfb689",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "How to Program an NES game in C",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://nesdoug.com/",
+      "domain": "nesdoug.com",
+      "is_video": false,
+      "line": 213
+    },
+    {
+      "id": "9acd898809",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Chess Engine In C",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://www.youtube.com/playlist?list=PLZ1QII7yudbc-Ky058TEaOstZHVbT-2hg",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 214
+    },
+    {
+      "id": "cd61cf5395",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Let's Make: Dangerous Dave",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://www.youtube.com/playlist?list=PLSkJey49cOgTSj465v2KbLZ7LMn10bCF9",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 215
+    },
+    {
+      "id": "bf542864e4",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Learn Video Game Programming in C",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://www.youtube.com/playlist?list=PLT6WFYYZE6uLMcPGS3qfpYm7T_gViYMMt",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 216
+    },
+    {
+      "id": "265155dc11",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Coding A Sudoku Solver in C",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://www.youtube.com/playlist?list=PLkTXsX7igf8edTYU92nU-f5Ntzuf-RKvW",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 217
+    },
+    {
+      "id": "9a30ea257e",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Coding a Rogue/Nethack RPG in C",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://www.youtube.com/playlist?list=PLkTXsX7igf8erbWGYT4iSAhpnJLJ0Nk5G",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 218
+    },
+    {
+      "id": "acad49fd91",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "On Tetris and Reimplementation",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://brennan.io/2015/06/12/tetris-reimplementation/",
+      "domain": "brennan.io",
+      "is_video": false,
+      "line": 219
+    },
+    {
+      "id": "a7e328883c",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Breakout",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://learnopengl.com/In-Practice/2D-Game/Breakout",
+      "domain": "learnopengl.com",
+      "is_video": false,
+      "line": 220
+    },
+    {
+      "id": "421ef4326c",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Beginning Game Programming v2.0",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "http://lazyfoo.net/tutorials/SDL/",
+      "domain": "lazyfoo.net",
+      "is_video": false,
+      "line": 221
+    },
+    {
+      "id": "cf5df88781",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Tetris tutorial in C++ platform independent focused in game logic for beginners",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "http://javilop.com/gamedev/tetris-tutorial-in-c-platform-independent-focused-in-game-logic-for-beginners/",
+      "domain": "javilop.com",
+      "is_video": false,
+      "line": 222
+    },
+    {
+      "id": "3b46451d21",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Remaking Cavestory in C++",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://www.youtube.com/watch?v=ETvApbD5xRo&list=PLNOBk_id22bw6LXhrGfhVwqQIa-M2MsLa",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 223
+    },
+    {
+      "id": "0483b8cdfc",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Reconstructing Cave Story",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://www.youtube.com/playlist?list=PL006xsVEsbKjSKBmLu1clo85yLrwjY67X",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 224
+    },
+    {
+      "id": "fbd70087ca",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Space Invaders from Scratch",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "http://nicktasios.nl/posts/space-invaders-from-scratch-part-1.html",
+      "domain": "nicktasios.nl",
+      "is_video": false,
+      "line": 225
+    },
+    {
+      "id": "231cecea85",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Learn C# by Building a Simple RPG",
+      "raw_language": "C#",
+      "languages": [
+        "C#"
+      ],
+      "url": "http://scottlilly.com/learn-c-by-building-a-simple-rpg-index/",
+      "domain": "scottlilly.com",
+      "is_video": false,
+      "line": 226
+    },
+    {
+      "id": "322bad0f35",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Creating a Roguelike Game in C#",
+      "raw_language": "C#",
+      "languages": [
+        "C#"
+      ],
+      "url": "https://roguesharp.wordpress.com/",
+      "domain": "roguesharp.wordpress.com",
+      "is_video": false,
+      "line": 227
+    },
+    {
+      "id": "a4f1a3330a",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Build a C#/WPF RPG",
+      "raw_language": "C#",
+      "languages": [
+        "C#"
+      ],
+      "url": "https://scottlilly.com/build-a-cwpf-rpg/",
+      "domain": "scottlilly.com",
+      "is_video": false,
+      "line": 228
+    },
+    {
+      "id": "d127c7e387",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Games With Go",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://www.youtube.com/playlist?list=PLDZujg-VgQlZUy1iCqBbe5faZLMkA3g2x",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 229
+    },
+    {
+      "id": "916d865954",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "How to Make a 2D Game in Java",
+      "raw_language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "url": "https://www.youtube.com/watch?v=om59cwR7psI&list=PL_QPQmz5C6WUF-pOQDsbsKbaBZqXj4qSq",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 230
+    },
+    {
+      "id": "dbacc571d8",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Code a 2D Game Engine using Java - Full Course for Beginners",
+      "raw_language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "url": "https://www.youtube.com/watch?v=025QFeZfeyM",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 231
+    },
+    {
+      "id": "fe0c935c93",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "3D Game Development with LWJGL 3",
+      "raw_language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "url": "https://ahbejarano.gitbook.io/lwjglgamedev/",
+      "domain": "ahbejarano.gitbook.io",
+      "is_video": false,
+      "line": 232
+    },
+    {
+      "id": "cd9c24585f",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "2D breakout game using Phaser",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://developer.mozilla.org/en-US/docs/Games/Tutorials/2D_breakout_game_Phaser",
+      "domain": "developer.mozilla.org",
+      "is_video": false,
+      "line": 233
+    },
+    {
+      "id": "6c909fdd36",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "How to Make Flappy Bird in HTML5 With Phaser",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "http://www.lessmilk.com/tutorial/flappy-bird-phaser-1",
+      "domain": "lessmilk.com",
+      "is_video": false,
+      "line": 234
+    },
+    {
+      "id": "d1b450190f",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Developing Games with React, Redux, and SVG",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://auth0.com/blog/developing-games-with-react-redux-and-svg-part-1/",
+      "domain": "auth0.com",
+      "is_video": false,
+      "line": 235
+    },
+    {
+      "id": "3bd3050acf",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Build your own 8-Ball Pool game from scratch",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://www.youtube.com/watch?v=aXwCrtAo4Wc",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 236
+    },
+    {
+      "id": "9b67f7bdc2",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "How to Make Your First Roguelike",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://gamedevelopment.tutsplus.com/tutorials/how-to-make-your-first-roguelike--gamedev-13677",
+      "domain": "gamedevelopment.tutsplus.com",
+      "is_video": false,
+      "line": 237
+    },
+    {
+      "id": "0d71443819",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Think like a programmer: How to build Snake using only JavaScript, HTML & CSS",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://medium.freecodecamp.org/think-like-a-programmer-how-to-build-snake-using-only-javascript-html-and-css-7b1479c3339e",
+      "domain": "medium.freecodecamp.org",
+      "is_video": false,
+      "line": 238
+    },
+    {
+      "id": "2c1642bf61",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "BYTEPATH",
+      "raw_language": "Lua",
+      "languages": [
+        "Lua"
+      ],
+      "url": "https://github.com/SSYGEN/blog/issues/30",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 239
+    },
+    {
+      "id": "a07b24ecc1",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Developing Games With PyGame",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://pythonprogramming.net/pygame-python-3-part-1-intro/",
+      "domain": "pythonprogramming.net",
+      "is_video": false,
+      "line": 240
+    },
+    {
+      "id": "d4062efb8a",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Making Games with Python & Pygame",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://inventwithpython.com/makinggames.pdf",
+      "domain": "inventwithpython.com",
+      "is_video": false,
+      "line": 241
+    },
+    {
+      "id": "18953cd07c",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Roguelike Tutorial Revised",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://rogueliketutorials.com/",
+      "domain": "rogueliketutorials.com",
+      "is_video": false,
+      "line": 242
+    },
+    {
+      "id": "c030146aab",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Developing Games With Ruby",
+      "raw_language": "Ruby",
+      "languages": [
+        "Ruby"
+      ],
+      "url": "https://leanpub.com/developing-games-with-ruby/read",
+      "domain": "leanpub.com",
+      "is_video": false,
+      "line": 243
+    },
+    {
+      "id": "c98626c35d",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Ruby Snake",
+      "raw_language": "Ruby",
+      "languages": [
+        "Ruby"
+      ],
+      "url": "https://www.diatomenterprises.com/gamedev-on-ruby-why-not/",
+      "domain": "diatomenterprises.com",
+      "is_video": false,
+      "line": 244
+    },
+    {
+      "id": "2d8fac1c08",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Adventures in Rust: A Basic 2D Game",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://a5huynh.github.io/posts/2018/adventures-in-rust/",
+      "domain": "a5huynh.github.io",
+      "is_video": false,
+      "line": 245
+    },
+    {
+      "id": "9e9a938073",
+      "category": "Game",
+      "category_slug": "build-your-own-game",
+      "title": "Roguelike Tutorial in Rust + tcod",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://tomassedovic.github.io/roguelike-tutorial/",
+      "domain": "tomassedovic.github.io",
+      "is_video": false,
+      "line": 246
+    },
+    {
+      "id": "65b98ea783",
+      "category": "Git",
+      "category_slug": "build-your-own-git",
+      "title": "Reimplementing “git clone” in Haskell from the bottom up",
+      "raw_language": "Haskell",
+      "languages": [
+        "Haskell"
+      ],
+      "url": "http://stefan.saasen.me/articles/git-clone-in-haskell-from-the-bottom-up/",
+      "domain": "stefan.saasen.me",
+      "is_video": false,
+      "line": 250
+    },
+    {
+      "id": "7547398f75",
+      "category": "Git",
+      "category_slug": "build-your-own-git",
+      "title": "Gitlet",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "http://gitlet.maryrosecook.com/docs/gitlet.html",
+      "domain": "gitlet.maryrosecook.com",
+      "is_video": false,
+      "line": 251
+    },
+    {
+      "id": "eb797a54c0",
+      "category": "Git",
+      "category_slug": "build-your-own-git",
+      "title": "Build GIT - Learn GIT",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://kushagra.dev/blog/build-git-learn-git/",
+      "domain": "kushagra.dev",
+      "is_video": false,
+      "line": 252
+    },
+    {
+      "id": "09409d9f1c",
+      "category": "Git",
+      "category_slug": "build-your-own-git",
+      "title": "Build And Learn Git With PHP",
+      "raw_language": "PHP",
+      "languages": [
+        "PHP"
+      ],
+      "url": "https://omar-ahmed-elshiekh.github.io/git-php-doc-website/",
+      "domain": "omar-ahmed-elshiekh.github.io",
+      "is_video": false,
+      "line": 253
+    },
+    {
+      "id": "6956089100",
+      "category": "Git",
+      "category_slug": "build-your-own-git",
+      "title": "Just enough of a Git client to create a repo, commit, and push itself to GitHub",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://benhoyt.com/writings/pygit/",
+      "domain": "benhoyt.com",
+      "is_video": false,
+      "line": 254
+    },
+    {
+      "id": "971ff4bfa7",
+      "category": "Git",
+      "category_slug": "build-your-own-git",
+      "title": "Write yourself a Git!",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://wyag.thb.lt/",
+      "domain": "wyag.thb.lt",
+      "is_video": false,
+      "line": 255
+    },
+    {
+      "id": "f2c67d846d",
+      "category": "Git",
+      "category_slug": "build-your-own-git",
+      "title": "ugit: Learn Git Internals by Building Git Yourself",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://www.leshenko.net/p/ugit/",
+      "domain": "leshenko.net",
+      "is_video": false,
+      "line": 256
+    },
+    {
+      "id": "50b75f469e",
+      "category": "Git",
+      "category_slug": "build-your-own-git",
+      "title": "Rebuilding Git in Ruby",
+      "raw_language": "Ruby",
+      "languages": [
+        "Ruby"
+      ],
+      "url": "https://robots.thoughtbot.com/rebuilding-git-in-ruby",
+      "domain": "robots.thoughtbot.com",
+      "is_video": false,
+      "line": 257
+    },
+    {
+      "id": "b7db7e09b9",
+      "category": "Memory Allocator",
+      "category_slug": "build-your-own-memory-allocator",
+      "title": "Malloc is not magic -- Implementing your own memory allocator",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://medium.com/p/e0354e914402",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 261
+    },
+    {
+      "id": "901f2e7ada",
+      "category": "Memory Allocator",
+      "category_slug": "build-your-own-memory-allocator",
+      "title": "Malloc tutorial",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://danluu.com/malloc-tutorial/",
+      "domain": "danluu.com",
+      "is_video": false,
+      "line": 262
+    },
+    {
+      "id": "ac9a8c4b1a",
+      "category": "Network Stack",
+      "category_slug": "build-your-own-network-stack",
+      "title": "Beej's Guide to Network Programming",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "http://beej.us/guide/bgnet/",
+      "domain": "beej.us",
+      "is_video": false,
+      "line": 266
+    },
+    {
+      "id": "515c7994be",
+      "category": "Network Stack",
+      "category_slug": "build-your-own-network-stack",
+      "title": "Let's code a TCP/IP stack",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "http://www.saminiir.com/lets-code-tcp-ip-stack-1-ethernet-arp/",
+      "domain": "saminiir.com",
+      "is_video": false,
+      "line": 267
+    },
+    {
+      "id": "dfcc0a13e5",
+      "category": "Network Stack",
+      "category_slug": "build-your-own-network-stack",
+      "title": "Build your own VPN/Virtual Switch",
+      "raw_language": "C / Python",
+      "languages": [
+        "C",
+        "Python"
+      ],
+      "url": "https://github.com/peiyuanix/build-your-own-zerotier",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 268
+    },
+    {
+      "id": "f7484125c7",
+      "category": "Network Stack",
+      "category_slug": "build-your-own-network-stack",
+      "title": "How to build a network stack in Ruby",
+      "raw_language": "Ruby",
+      "languages": [
+        "Ruby"
+      ],
+      "url": "https://medium.com/geckoboard-under-the-hood/how-to-build-a-network-stack-in-ruby-f73aeb1b661b",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 269
+    },
+    {
+      "id": "ad0931134a",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "Neural Network OCR",
+      "raw_language": "C#",
+      "languages": [
+        "C#"
+      ],
+      "url": "https://web.archive.org/web/2012/http://www.codeproject.com/Articles/11285/Neural-Network-OCR",
+      "domain": "web.archive.org",
+      "is_video": false,
+      "line": 273
+    },
+    {
+      "id": "affb84b8cb",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "Building Neural Networks in F#: Part 1",
+      "raw_language": "F#",
+      "languages": [
+        "F#"
+      ],
+      "url": "https://medium.com/data-science/building-neural-networks-in-f-part-1-a2832ae972e6",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 274
+    },
+    {
+      "id": "ba4b477320",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "Building Neural Networks in F#: Part 2",
+      "raw_language": "F#",
+      "languages": [
+        "F#"
+      ],
+      "url": "https://medium.com/data-science/building-neural-networks-in-f-part-2-training-evaluation-5e3a68889da6",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 275
+    },
+    {
+      "id": "7a373838c4",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "Build a multilayer perceptron with Golang",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://made2591.github.io/posts/neuralnetwork",
+      "domain": "made2591.github.io",
+      "is_video": false,
+      "line": 276
+    },
+    {
+      "id": "c9e9303ca4",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "How to build a simple artificial neural network with Go",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://sausheong.github.io/posts/how-to-build-a-simple-artificial-neural-network-with-go/",
+      "domain": "sausheong.github.io",
+      "is_video": false,
+      "line": 277
+    },
+    {
+      "id": "2f092550c2",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "Building a Neural Net from Scratch in Go",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://datadan.io/blog/neural-net-with-go",
+      "domain": "datadan.io",
+      "is_video": false,
+      "line": 278
+    },
+    {
+      "id": "3ddf8326ee",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "Practical Dependent Types in Haskell: Type-Safe Neural Networks (Part 1)",
+      "raw_language": "Haskell",
+      "languages": [
+        "Haskell"
+      ],
+      "url": "https://blog.jle.im/entry/practical-dependent-types-in-haskell-1.html",
+      "domain": "blog.jle.im",
+      "is_video": false,
+      "line": 279
+    },
+    {
+      "id": "b38c3bb56f",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "Neural Networks - The Nature of Code",
+      "raw_language": "JavaScript / Java",
+      "languages": [
+        "JavaScript",
+        "Java"
+      ],
+      "url": "https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aCibgK1PTWWu9by6XFdCfh",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 280
+    },
+    {
+      "id": "44c8be5be9",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "Neural networks from scratch for JavaScript linguists (Part1 — The Perceptron)",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://hackernoon.com/neural-networks-from-scratch-for-javascript-linguists-part1-the-perceptron-632a4d1fbad2",
+      "domain": "hackernoon.com",
+      "is_video": false,
+      "line": 281
+    },
+    {
+      "id": "ef7a9bc797",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "A Neural Network in 11 lines of Python",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://iamtrask.github.io/2015/07/12/basic-python-network/",
+      "domain": "iamtrask.github.io",
+      "is_video": false,
+      "line": 282
+    },
+    {
+      "id": "fcd4baa101",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "Build Deep Learning From Scratch (reimplement PyTorch internals across 34 stages)",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://github.com/roiamiel1/Build-Deep-Learning-From-Scratch",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 283
+    },
+    {
+      "id": "19f31e1420",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "Implement a Neural Network from Scratch",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://victorzhou.com/blog/intro-to-neural-networks/",
+      "domain": "victorzhou.com",
+      "is_video": false,
+      "line": 284
+    },
+    {
+      "id": "3e3c23a00f",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "Optical Character Recognition (OCR)",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://aosabook.org/en/500L/optical-character-recognition-ocr.html",
+      "domain": "aosabook.org",
+      "is_video": false,
+      "line": 285
+    },
+    {
+      "id": "05278e03f5",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "Traffic signs classification with a convolutional network",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://navoshta.com/traffic-signs-classification/",
+      "domain": "navoshta.com",
+      "is_video": false,
+      "line": 286
+    },
+    {
+      "id": "9ead10918c",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "Generate Music using LSTM Neural Network in Keras",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://towardsdatascience.com/how-to-generate-music-using-a-lstm-neural-network-in-keras-68786834d4c5",
+      "domain": "towardsdatascience.com",
+      "is_video": false,
+      "line": 287
+    },
+    {
+      "id": "51098b787f",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "An Introduction to Convolutional Neural Networks",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://victorzhou.com/blog/intro-to-cnns-part-1/",
+      "domain": "victorzhou.com",
+      "is_video": false,
+      "line": 288
+    },
+    {
+      "id": "3f144b4792",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "Neural Networks: Zero to Hero",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 289
+    },
+    {
+      "id": "d2f49d42c1",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "Neural Networks and Deep Learning",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://neuralnetworksanddeeplearning.com/",
+      "domain": "neuralnetworksanddeeplearning.com",
+      "is_video": false,
+      "line": 290
+    },
+    {
+      "id": "1c8a0cd383",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "SlowTorch: Implementation of PyTorch from the ground up in 100% pure Python",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://github.com/xames3/slowtorch",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 291
+    },
+    {
+      "id": "14acb10a03",
+      "category": "Neural Network",
+      "category_slug": "build-your-own-neural-network",
+      "title": "Deep Learning from First Principles",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://ai.palashkantikundu.in",
+      "domain": "ai.palashkantikundu.in",
+      "is_video": false,
+      "line": 292
+    },
+    {
+      "id": "9e4bbb0397",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "Writing a Tiny x86 Bootloader",
+      "raw_language": "Assembly",
+      "languages": [
+        "Assembly"
+      ],
+      "url": "http://joebergeron.io/posts/post_two.html",
+      "domain": "joebergeron.io",
+      "is_video": false,
+      "line": 296
+    },
+    {
+      "id": "0bc30c18a1",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "Baking Pi – Operating Systems Development",
+      "raw_language": "Assembly",
+      "languages": [
+        "Assembly"
+      ],
+      "url": "http://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/os/index.html",
+      "domain": "cl.cam.ac.uk",
+      "is_video": false,
+      "line": 297
+    },
+    {
+      "id": "1270ac9256",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "[Part 1] Simple Bootloader for Linux",
+      "raw_language": "Assembly",
+      "languages": [
+        "Assembly"
+      ],
+      "url": "https://medium.com/@7amza.dridi/part-1-simple-bootloader-for-linux-6fec2ba20346",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 298
+    },
+    {
+      "id": "a7c153fd34",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "Building a software and hardware stack for a simple computer from scratch",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZjwvMcP3Nf0&list=PLU94OURih-CiP4WxKSMt3UcwMSDM3aTtX",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 299
+    },
+    {
+      "id": "6983389d79",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "Operating Systems: From 0 to 1",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://tuhdo.github.io/os01/",
+      "domain": "tuhdo.github.io",
+      "is_video": false,
+      "line": 300
+    },
+    {
+      "id": "c793310d5f",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "The little book about OS development",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://littleosbook.github.io/",
+      "domain": "littleosbook.github.io",
+      "is_video": false,
+      "line": 301
+    },
+    {
+      "id": "69275fecbd",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "Roll your own toy UNIX-clone OS",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://web.archive.org/web/2020/https://jamesmolloy.co.uk/tutorial_html/",
+      "domain": "web.archive.org",
+      "is_video": false,
+      "line": 302
+    },
+    {
+      "id": "d205cbc537",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "Kernel 101 – Let’s write a Kernel",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://arjunsreedharan.org/post/82710718100/kernel-101-lets-write-a-kernel",
+      "domain": "arjunsreedharan.org",
+      "is_video": false,
+      "line": 303
+    },
+    {
+      "id": "3b89848b52",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "Kernel 201 – Let’s write a Kernel with keyboard and screen support",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://arjunsreedharan.org/post/99370248137/kernel-201-lets-write-a-kernel-with-keyboard",
+      "domain": "arjunsreedharan.org",
+      "is_video": false,
+      "line": 304
+    },
+    {
+      "id": "a234193cd3",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "Build a minimal multi-tasking kernel for ARM from scratch",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://github.com/jserv/mini-arm-os",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 305
+    },
+    {
+      "id": "ee190b9e02",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "How to create an OS from scratch",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://github.com/cfenollosa/os-tutorial",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 306
+    },
+    {
+      "id": "d0a877f258",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "Hack the virtual memory",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://blog.holbertonschool.com/hack-the-virtual-memory-c-strings-proc/",
+      "domain": "blog.holbertonschool.com",
+      "is_video": false,
+      "line": 307
+    },
+    {
+      "id": "d42adcec5d",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "Learning operating system development using Linux kernel and Raspberry Pi",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://github.com/s-matyukevich/raspberry-pi-os",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 308
+    },
+    {
+      "id": "b543132436",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "Operating systems development for Dummies",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://medium.com/@lduck11007/operating-systems-development-for-dummies-3d4d786e8ac",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 309
+    },
+    {
+      "id": "36bad56efd",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "Operating System in 1,000 Lines",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://operating-system-in-1000-lines.vercel.app/en/",
+      "domain": "operating-system-in-1000-lines.vercel.app",
+      "is_video": false,
+      "line": 310
+    },
+    {
+      "id": "5cb389d745",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "Write your own Operating System",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://www.youtube.com/playlist?list=PLHh55M_Kq4OApWScZyPl5HhgsTJS9MZ6M",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 311
+    },
+    {
+      "id": "e3d73e0799",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "Writing a Bootloader",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "http://3zanders.co.uk/2017/10/13/writing-a-bootloader/",
+      "domain": "3zanders.co.uk",
+      "is_video": false,
+      "line": 312
+    },
+    {
+      "id": "2bd9f58c44",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "Writing an OS in Rust",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://os.phil-opp.com/",
+      "domain": "os.phil-opp.com",
+      "is_video": false,
+      "line": 313
+    },
+    {
+      "id": "c375c4d54a",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "Add RISC-V Rust Operating System Tutorial",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://osblog.stephenmarz.com/",
+      "domain": "osblog.stephenmarz.com",
+      "is_video": false,
+      "line": 314
+    },
+    {
+      "id": "15a254f6f7",
+      "category": "Operating System",
+      "category_slug": "build-your-own-operating-system",
+      "title": "Linux from scratch",
+      "raw_language": "(any)",
+      "languages": [
+        "Language Agnostic"
+      ],
+      "url": "https://linuxfromscratch.org/lfs",
+      "domain": "linuxfromscratch.org",
+      "is_video": false,
+      "line": 315
+    },
+    {
+      "id": "4728378451",
+      "category": "Physics Engine",
+      "category_slug": "build-your-own-physics-engine",
+      "title": "Video Game Physics Tutorial",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://www.toptal.com/game/video-game-physics-part-i-an-introduction-to-rigid-body-dynamics",
+      "domain": "toptal.com",
+      "is_video": false,
+      "line": 319
+    },
+    {
+      "id": "3f8010e51d",
+      "category": "Physics Engine",
+      "category_slug": "build-your-own-physics-engine",
+      "title": "Game physics series by Allen Chou",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "http://allenchou.net/game-physics-series/",
+      "domain": "allenchou.net",
+      "is_video": false,
+      "line": 320
+    },
+    {
+      "id": "8d53d6eab0",
+      "category": "Physics Engine",
+      "category_slug": "build-your-own-physics-engine",
+      "title": "How to Create a Custom Physics Engine",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://gamedevelopment.tutsplus.com/series/how-to-create-a-custom-physics-engine--gamedev-12715",
+      "domain": "gamedevelopment.tutsplus.com",
+      "is_video": false,
+      "line": 321
+    },
+    {
+      "id": "2f63887a25",
+      "category": "Physics Engine",
+      "category_slug": "build-your-own-physics-engine",
+      "title": "3D Physics Engine Tutorial",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://www.youtube.com/playlist?list=PLEETnX-uPtBXm1KEr_2zQ6K_0hoGH6JJ0",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 322
+    },
+    {
+      "id": "36b272e7df",
+      "category": "Physics Engine",
+      "category_slug": "build-your-own-physics-engine",
+      "title": "Let's Make a Physics Engine",
+      "raw_language": "C#",
+      "languages": [
+        "C#"
+      ],
+      "url": "https://www.youtube.com/playlist?list=PLSlpr6o9vURwq3oxVZSimY8iC-cdd3kIs",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 323
+    },
+    {
+      "id": "57a802ea40",
+      "category": "Physics Engine",
+      "category_slug": "build-your-own-physics-engine",
+      "title": "How Physics Engines Work",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "http://buildnewgames.com/gamephysics/",
+      "domain": "buildnewgames.com",
+      "is_video": false,
+      "line": 324
+    },
+    {
+      "id": "e815a21d06",
+      "category": "Physics Engine",
+      "category_slug": "build-your-own-physics-engine",
+      "title": "Broad Phase Collision Detection Using Spatial Partitioning",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "http://buildnewgames.com/broad-phase-collision-detection/",
+      "domain": "buildnewgames.com",
+      "is_video": false,
+      "line": 325
+    },
+    {
+      "id": "42dc47946c",
+      "category": "Physics Engine",
+      "category_slug": "build-your-own-physics-engine",
+      "title": "Build a simple 2D physics engine for JavaScript games",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://developer.ibm.com/tutorials/wa-build2dphysicsengine/?mhsrc=ibmsearch_a&mhq=2dphysic",
+      "domain": "developer.ibm.com",
+      "is_video": false,
+      "line": 326
+    },
+    {
+      "id": "9ecda8e716",
+      "category": "Processor",
+      "category_slug": "build-your-own-processor",
+      "title": "From Blinker to RISC-V",
+      "raw_language": "Verilog",
+      "languages": [
+        "Verilog"
+      ],
+      "url": "https://github.com/BrunoLevy/learn-fpga/tree/master/FemtoRV/TUTORIALS/FROM_BLINKER_TO_RISCV",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 330
+    },
+    {
+      "id": "098e23d4f3",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "mal - Make a Lisp",
+      "raw_language": "(any)",
+      "languages": [
+        "Language Agnostic"
+      ],
+      "url": "https://github.com/kanaka/mal#mal---make-a-lisp",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 334
+    },
+    {
+      "id": "d708aac813",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Jonesforth",
+      "raw_language": "Assembly",
+      "languages": [
+        "Assembly"
+      ],
+      "url": "https://github.com/nornagon/jonesforth/blob/master/jonesforth.S",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 335
+    },
+    {
+      "id": "329e7cb309",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Baby's First Garbage Collector",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "http://journal.stuffwithstuff.com/2013/12/08/babys-first-garbage-collector/",
+      "domain": "journal.stuffwithstuff.com",
+      "is_video": false,
+      "line": 336
+    },
+    {
+      "id": "e335b7b433",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Build Your Own Lisp: Learn C and build your own programming language in 1000 lines of code",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "http://www.buildyourownlisp.com/",
+      "domain": "buildyourownlisp.com",
+      "is_video": false,
+      "line": 337
+    },
+    {
+      "id": "8a1df5f411",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Writing a Simple Garbage Collector in C",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "http://maplant.com/gc.html",
+      "domain": "maplant.com",
+      "is_video": false,
+      "line": 338
+    },
+    {
+      "id": "53a3a09741",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "C interpreter that interprets itself.",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://github.com/lotabout/write-a-C-interpreter",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 339
+    },
+    {
+      "id": "04df93efaf",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "A C & x86 version of the \"Let's Build a Compiler\" by Jack Crenshaw",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://github.com/lotabout/Let-s-build-a-compiler",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 340
+    },
+    {
+      "id": "3f9b527566",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Crafting Interpreters: A Bytecode Virtual Machine",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "http://craftinginterpreters.com/a-bytecode-virtual-machine.html",
+      "domain": "craftinginterpreters.com",
+      "is_video": false,
+      "line": 341
+    },
+    {
+      "id": "55f2b61fc0",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "A journey explaining how to build a compiler from scratch",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://github.com/DoctorWkt/acwj",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 342
+    },
+    {
+      "id": "322172c53a",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "_Compiling a Lisp_ (Lisp compiler to x86-64 machine code)",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://bernsteinbear.com/blog/compiling-a-lisp-0/",
+      "domain": "bernsteinbear.com",
+      "is_video": false,
+      "line": 343
+    },
+    {
+      "id": "7c24c1680c",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Writing Your Own Toy Compiler Using Flex",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://gnuu.org/2009/09/18/writing-your-own-toy-compiler/",
+      "domain": "gnuu.org",
+      "is_video": false,
+      "line": 344
+    },
+    {
+      "id": "7343bbe840",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "How to Create a Compiler",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://www.youtube.com/watch?v=eF9qWbuQLuw",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 345
+    },
+    {
+      "id": "d47ac951c3",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Kaleidoscope: Implementing a Language with LLVM",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://llvm.org/docs/tutorial/MyFirstLanguageFrontend/index.html",
+      "domain": "llvm.org",
+      "is_video": false,
+      "line": 346
+    },
+    {
+      "id": "d6a95ad2a5",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "How I wrote my own \"proper\" programming language in OCaml and C++",
+      "raw_language": "C++ & OCaml",
+      "languages": [
+        "C++",
+        "OCaml"
+      ],
+      "url": "https://mukulrathi.com/create-your-own-programming-language/intro-to-compiler/",
+      "domain": "mukulrathi.com",
+      "is_video": false,
+      "line": 347
+    },
+    {
+      "id": "8cfb48f4ef",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Understanding Parser Combinators",
+      "raw_language": "F#",
+      "languages": [
+        "F#"
+      ],
+      "url": "https://fsharpforfunandprofit.com/posts/understanding-parser-combinators/",
+      "domain": "fsharpforfunandprofit.com",
+      "is_video": false,
+      "line": 348
+    },
+    {
+      "id": "76922fce5d",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Demystifying compilers by writing your own",
+      "raw_language": "Elixir",
+      "languages": [
+        "Elixir"
+      ],
+      "url": "https://www.youtube.com/watch?v=zMJYoYwOCd4",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 349
+    },
+    {
+      "id": "2dc8884639",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "The Super Tiny Compiler",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://github.com/hazbo/the-super-tiny-compiler",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 350
+    },
+    {
+      "id": "b3ed8c6324",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Lexical Scanning in Go",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://www.youtube.com/watch?v=HxaD_trXwRE",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 351
+    },
+    {
+      "id": "66963c2fbb",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Let's Build a Compiler",
+      "raw_language": "Haskell",
+      "languages": [
+        "Haskell"
+      ],
+      "url": "https://g-ford.github.io/cradle/",
+      "domain": "g-ford.github.io",
+      "is_video": false,
+      "line": 352
+    },
+    {
+      "id": "9c07aaaab0",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Write You a Haskell",
+      "raw_language": "Haskell",
+      "languages": [
+        "Haskell"
+      ],
+      "url": "https://web.archive.org/web/2020/https://dev.stephendiehl.com/fun/",
+      "domain": "web.archive.org",
+      "is_video": false,
+      "line": 353
+    },
+    {
+      "id": "66d256c60e",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Write Yourself a Scheme in 48 Hours",
+      "raw_language": "Haskell",
+      "languages": [
+        "Haskell"
+      ],
+      "url": "https://en.wikibooks.org/wiki/Write_Yourself_a_Scheme_in_48_Hours",
+      "domain": "en.wikibooks.org",
+      "is_video": false,
+      "line": 354
+    },
+    {
+      "id": "030193168f",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Write You A Scheme",
+      "raw_language": "Haskell",
+      "languages": [
+        "Haskell"
+      ],
+      "url": "https://www.wespiser.com/writings/wyas/home.html",
+      "domain": "wespiser.com",
+      "is_video": false,
+      "line": 355
+    },
+    {
+      "id": "a423619d6e",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Crafting Interpreters: A Tree-Walk Interpreter",
+      "raw_language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "url": "http://craftinginterpreters.com/a-tree-walk-interpreter.html",
+      "domain": "craftinginterpreters.com",
+      "is_video": false,
+      "line": 356
+    },
+    {
+      "id": "2d669e7042",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Creating JVM Language",
+      "raw_language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "url": "http://jakubdziworski.github.io/categories.html#Enkel-ref",
+      "domain": "jakubdziworski.github.io",
+      "is_video": false,
+      "line": 357
+    },
+    {
+      "id": "62f0e1c8ba",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "The Super Tiny Compiler",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/jamiebuilds/the-super-tiny-compiler",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 358
+    },
+    {
+      "id": "3e199360c0",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "The Super Tiny Interpreter",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/keyz/the-super-tiny-interpreter",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 359
+    },
+    {
+      "id": "ba3943642b",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Little Lisp interpreter",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://maryrosecook.com/blog/post/little-lisp-interpreter",
+      "domain": "maryrosecook.com",
+      "is_video": false,
+      "line": 360
+    },
+    {
+      "id": "b403309b01",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "How to implement a programming language in JavaScript",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "http://lisperator.net/pltut/",
+      "domain": "lisperator.net",
+      "is_video": false,
+      "line": 361
+    },
+    {
+      "id": "20106e3980",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Let’s go write a Lisp",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://idiocy.org/lets-go-write-a-lisp/part-1.html",
+      "domain": "idiocy.org",
+      "is_video": false,
+      "line": 362
+    },
+    {
+      "id": "d87effa9d4",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Writing a C Compiler",
+      "raw_language": "OCaml",
+      "languages": [
+        "OCaml"
+      ],
+      "url": "https://norasandler.com/2017/11/29/Write-a-Compiler.html",
+      "domain": "norasandler.com",
+      "is_video": false,
+      "line": 363
+    },
+    {
+      "id": "68e7de1c99",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Writing a Lisp, the series",
+      "raw_language": "OCaml",
+      "languages": [
+        "OCaml"
+      ],
+      "url": "https://bernsteinbear.com/blog/lisp/",
+      "domain": "bernsteinbear.com",
+      "is_video": false,
+      "line": 364
+    },
+    {
+      "id": "4ed6bab16a",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Let's Build a Compiler",
+      "raw_language": "Pascal",
+      "languages": [
+        "Pascal"
+      ],
+      "url": "https://compilers.iecc.com/crenshaw/",
+      "domain": "compilers.iecc.com",
+      "is_video": false,
+      "line": 365
+    },
+    {
+      "id": "e218d4161a",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "A Python Interpreter Written in Python",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://aosabook.org/en/500L/a-python-interpreter-written-in-python.html",
+      "domain": "aosabook.org",
+      "is_video": false,
+      "line": 366
+    },
+    {
+      "id": "9e9ecc5df4",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "lisp.py: Make your own Lisp interpreter",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://khamidou.com/compilers/lisp.py/",
+      "domain": "khamidou.com",
+      "is_video": false,
+      "line": 367
+    },
+    {
+      "id": "508897c7b3",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "How to Write a Lisp Interpreter in Python",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://norvig.com/lispy.html",
+      "domain": "norvig.com",
+      "is_video": false,
+      "line": 368
+    },
+    {
+      "id": "910361c810",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Let’s Build A Simple Interpreter",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://ruslanspivak.com/lsbasi-part1/",
+      "domain": "ruslanspivak.com",
+      "is_video": false,
+      "line": 369
+    },
+    {
+      "id": "96300cb29a",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Make Your Own Simple Interpreted Programming Language",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://www.youtube.com/watch?v=dj9CBS3ikGA&list=PLZQftyCk7_SdoVexSmwy_tBgs7P0b97yD&index=1",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 370
+    },
+    {
+      "id": "5ef7c2fd36",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "From Source Code To Machine Code: Build Your Own Compiler From Scratch",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://build-your-own.org/compiler/",
+      "domain": "build-your-own.org",
+      "is_video": false,
+      "line": 371
+    },
+    {
+      "id": "701b82dd3d",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Beautiful Racket: How to make your own programming languages with Racket",
+      "raw_language": "Racket",
+      "languages": [
+        "Racket"
+      ],
+      "url": "https://beautifulracket.com/",
+      "domain": "beautifulracket.com",
+      "is_video": false,
+      "line": 372
+    },
+    {
+      "id": "8d3067d5c6",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "A Compiler From Scratch",
+      "raw_language": "Ruby",
+      "languages": [
+        "Ruby"
+      ],
+      "url": "https://www.destroyallsoftware.com/screencasts/catalog/a-compiler-from-scratch",
+      "domain": "destroyallsoftware.com",
+      "is_video": false,
+      "line": 373
+    },
+    {
+      "id": "11c70d4899",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Markdown compiler from scratch in Ruby",
+      "raw_language": "Ruby",
+      "languages": [
+        "Ruby"
+      ],
+      "url": "https://blog.beezwax.net/2017/07/07/writing-a-markdown-compiler/",
+      "domain": "blog.beezwax.net",
+      "is_video": false,
+      "line": 374
+    },
+    {
+      "id": "3889509c2d",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Learning Parser Combinators With Rust",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://bodil.lol/parser-combinators/",
+      "domain": "bodil.lol",
+      "is_video": false,
+      "line": 375
+    },
+    {
+      "id": "2057bb6b51",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Building a LISP from scratch with Swift",
+      "raw_language": "Swift",
+      "languages": [
+        "Swift"
+      ],
+      "url": "https://www.uraimo.com/2017/02/05/building-a-lisp-from-scratch-with-swift/",
+      "domain": "uraimo.com",
+      "is_video": false,
+      "line": 376
+    },
+    {
+      "id": "a4ef517172",
+      "category": "Programming Language",
+      "category_slug": "build-your-own-programming-language",
+      "title": "Build your own WebAssembly Compiler",
+      "raw_language": "TypeScript",
+      "languages": [
+        "TypeScript"
+      ],
+      "url": "https://blog.scottlogic.com/2019/05/17/webassembly-compiler.html",
+      "domain": "blog.scottlogic.com",
+      "is_video": false,
+      "line": 377
+    },
+    {
+      "id": "86d8c968e1",
+      "category": "Regex Engine",
+      "category_slug": "build-your-own-regex-engine",
+      "title": "A Regular Expression Matcher",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://www.cs.princeton.edu/courses/archive/spr09/cos333/beautiful.html",
+      "domain": "cs.princeton.edu",
+      "is_video": false,
+      "line": 381
+    },
+    {
+      "id": "f8361d594f",
+      "category": "Regex Engine",
+      "category_slug": "build-your-own-regex-engine",
+      "title": "Regular Expression Matching Can Be Simple And Fast",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://swtch.com/~rsc/regexp/regexp1.html",
+      "domain": "swtch.com",
+      "is_video": false,
+      "line": 382
+    },
+    {
+      "id": "c2ab05b244",
+      "category": "Regex Engine",
+      "category_slug": "build-your-own-regex-engine",
+      "title": "How to build a regex engine from scratch",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://rhaeguard.github.io/posts/regex",
+      "domain": "rhaeguard.github.io",
+      "is_video": false,
+      "line": 383
+    },
+    {
+      "id": "66f248f912",
+      "category": "Regex Engine",
+      "category_slug": "build-your-own-regex-engine",
+      "title": "Build a Regex Engine in Less than 40 Lines of Code",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://nickdrane.com/build-your-own-regex/",
+      "domain": "nickdrane.com",
+      "is_video": false,
+      "line": 384
+    },
+    {
+      "id": "593176af4d",
+      "category": "Regex Engine",
+      "category_slug": "build-your-own-regex-engine",
+      "title": "How to implement regular expressions in functional javascript using derivatives",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "http://dpk.io/dregs/toydregs",
+      "domain": "dpk.io",
+      "is_video": false,
+      "line": 385
+    },
+    {
+      "id": "d35e04ad84",
+      "category": "Regex Engine",
+      "category_slug": "build-your-own-regex-engine",
+      "title": "Implementing a Regular Expression Engine",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://deniskyashif.com/2019/02/17/implementing-a-regular-expression-engine/",
+      "domain": "deniskyashif.com",
+      "is_video": false,
+      "line": 386
+    },
+    {
+      "id": "644ad477a3",
+      "category": "Regex Engine",
+      "category_slug": "build-your-own-regex-engine",
+      "title": "How Regexes Work",
+      "raw_language": "Perl",
+      "languages": [
+        "Perl"
+      ],
+      "url": "https://perl.plover.com/Regex/article.html",
+      "domain": "perl.plover.com",
+      "is_video": false,
+      "line": 387
+    },
+    {
+      "id": "db8c1f7f7f",
+      "category": "Regex Engine",
+      "category_slug": "build-your-own-regex-engine",
+      "title": "Build Your Own Regular Expression Engines: Backtracking, NFA, DFA",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://build-your-own.org/b2a/r0_intro",
+      "domain": "build-your-own.org",
+      "is_video": false,
+      "line": 388
+    },
+    {
+      "id": "211648342d",
+      "category": "Regex Engine",
+      "category_slug": "build-your-own-regex-engine",
+      "title": "No Magic: Regular Expressions",
+      "raw_language": "Scala",
+      "languages": [
+        "Scala"
+      ],
+      "url": "https://rcoh.svbtle.com/no-magic-regular-expressions",
+      "domain": "rcoh.svbtle.com",
+      "is_video": false,
+      "line": 389
+    },
+    {
+      "id": "5dcb1a2859",
+      "category": "Search Engine",
+      "category_slug": "build-your-own-search-engine",
+      "title": "How we built the real demo for our fake CSS API client",
+      "raw_language": "CSS",
+      "languages": [
+        "HTML/CSS"
+      ],
+      "url": "https://www.algolia.com/blog/engineering/real-demo-fake-css-api-client",
+      "domain": "algolia.com",
+      "is_video": false,
+      "line": 393
+    },
+    {
+      "id": "bd21094ff5",
+      "category": "Search Engine",
+      "category_slug": "build-your-own-search-engine",
+      "title": "Build your own Search Engine from Scratch in Java",
+      "raw_language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "url": "https://www.0xkishan.com/blogs/build-your-own-search-engine-from-scratch-in-java/",
+      "domain": "0xkishan.com",
+      "is_video": false,
+      "line": 394
+    },
+    {
+      "id": "840342fb02",
+      "category": "Search Engine",
+      "category_slug": "build-your-own-search-engine",
+      "title": "Building a search engine using Redis and redis-py",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://www.dr-josiah.com/2010/07/building-search-engine-using-redis-and.html",
+      "domain": "dr-josiah.com",
+      "is_video": false,
+      "line": 395
+    },
+    {
+      "id": "c43a03864a",
+      "category": "Search Engine",
+      "category_slug": "build-your-own-search-engine",
+      "title": "Building a Vector Space Indexing Engine in Python",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://boyter.org/2010/08/build-vector-space-search-engine-python/",
+      "domain": "boyter.org",
+      "is_video": false,
+      "line": 396
+    },
+    {
+      "id": "f3ab286801",
+      "category": "Search Engine",
+      "category_slug": "build-your-own-search-engine",
+      "title": "Building A Python-Based Search Engine",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://www.youtube.com/watch?v=cY7pE7vX6MU",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 397
+    },
+    {
+      "id": "2633fff600",
+      "category": "Search Engine",
+      "category_slug": "build-your-own-search-engine",
+      "title": "Making text search learn from feedback",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://medium.com/filament-ai/making-text-search-learn-from-feedback-4fe210fd87b0",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 398
+    },
+    {
+      "id": "678a76e47b",
+      "category": "Search Engine",
+      "category_slug": "build-your-own-search-engine",
+      "title": "Finding Important Words in Text Using TF-IDF",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://stevenloria.com/tf-idf/",
+      "domain": "stevenloria.com",
+      "is_video": false,
+      "line": 399
+    },
+    {
+      "id": "2ec15a3d95",
+      "category": "Shell",
+      "category_slug": "build-your-own-shell",
+      "title": "Tutorial - Write a Shell in C",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://brennan.io/2015/01/16/write-a-shell-in-c/",
+      "domain": "brennan.io",
+      "is_video": false,
+      "line": 403
+    },
+    {
+      "id": "e3e412e048",
+      "category": "Shell",
+      "category_slug": "build-your-own-shell",
+      "title": "Let's build a shell!",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://github.com/kamalmarhubi/shell-workshop",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 404
+    },
+    {
+      "id": "ff33c751cf",
+      "category": "Shell",
+      "category_slug": "build-your-own-shell",
+      "title": "Writing a UNIX Shell",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://indradhanush.github.io/blog/writing-a-unix-shell-part-1/",
+      "domain": "indradhanush.github.io",
+      "is_video": false,
+      "line": 405
+    },
+    {
+      "id": "40484813d1",
+      "category": "Shell",
+      "category_slug": "build-your-own-shell",
+      "title": "Build Your Own Shell",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://github.com/tokenrove/build-your-own-shell",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 406
+    },
+    {
+      "id": "cdf8fc8a57",
+      "category": "Shell",
+      "category_slug": "build-your-own-shell",
+      "title": "Write a shell in C",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://danishpraka.sh/posts/write-a-shell/",
+      "domain": "danishpraka.sh",
+      "is_video": false,
+      "line": 407
+    },
+    {
+      "id": "a85283088b",
+      "category": "Shell",
+      "category_slug": "build-your-own-shell",
+      "title": "Building a Cross-Platform Shell in C++: What fork() Does That \\_spawnvp() Can’t",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://medium.com/@wasif.bscs24seecs/building-a-cross-platform-shell-in-c-what-fork-does-that-spawnvp-cant-02913b59d9c7",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 408
+    },
+    {
+      "id": "3b3b8e1b7e",
+      "category": "Shell",
+      "category_slug": "build-your-own-shell",
+      "title": "Writing a simple shell in Go",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://sj14.gitlab.io/post/2018-07-01-go-unix-shell/",
+      "domain": "sj14.gitlab.io",
+      "is_video": false,
+      "line": 409
+    },
+    {
+      "id": "eb206f6987",
+      "category": "Shell",
+      "category_slug": "build-your-own-shell",
+      "title": "Build Your Own Shell using Rust",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://www.joshmcguigan.com/blog/build-your-own-shell-rust/",
+      "domain": "joshmcguigan.com",
+      "is_video": false,
+      "line": 410
+    },
+    {
+      "id": "d0453080f5",
+      "category": "Template Engine",
+      "category_slug": "build-your-own-template-engine",
+      "title": "JavaScript template engine in just 20 lines",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "http://krasimirtsonev.com/blog/article/Javascript-template-engine-in-just-20-line",
+      "domain": "krasimirtsonev.com",
+      "is_video": false,
+      "line": 414
+    },
+    {
+      "id": "8ae1470ba1",
+      "category": "Template Engine",
+      "category_slug": "build-your-own-template-engine",
+      "title": "Understanding JavaScript Micro-Templating",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://medium.com/wdstack/understanding-javascript-micro-templating-f37a37b3b40e",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 415
+    },
+    {
+      "id": "a8fae6727a",
+      "category": "Template Engine",
+      "category_slug": "build-your-own-template-engine",
+      "title": "Approach: Building a toy template engine in Python",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://alexmic.net/building-a-template-engine/",
+      "domain": "alexmic.net",
+      "is_video": false,
+      "line": 416
+    },
+    {
+      "id": "d9cb482410",
+      "category": "Template Engine",
+      "category_slug": "build-your-own-template-engine",
+      "title": "A Template Engine",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://aosabook.org/en/500L/a-template-engine.html",
+      "domain": "aosabook.org",
+      "is_video": false,
+      "line": 417
+    },
+    {
+      "id": "277afe9b25",
+      "category": "Template Engine",
+      "category_slug": "build-your-own-template-engine",
+      "title": "How to write a template engine in less than 30 lines of code",
+      "raw_language": "Ruby",
+      "languages": [
+        "Ruby"
+      ],
+      "url": "http://bits.citrusbyte.com/how-to-write-a-template-library/",
+      "domain": "bits.citrusbyte.com",
+      "is_video": false,
+      "line": 418
+    },
+    {
+      "id": "43f27da73d",
+      "category": "Text Editor",
+      "category_slug": "build-your-own-text-editor",
+      "title": "Build Your Own Text Editor",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://viewsourcecode.org/snaptoken/kilo/",
+      "domain": "viewsourcecode.org",
+      "is_video": false,
+      "line": 422
+    },
+    {
+      "id": "5ccc11994c",
+      "category": "Text Editor",
+      "category_slug": "build-your-own-text-editor",
+      "title": "Designing a Simple Text Editor",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "http://www.fltk.org/doc-1.1/editor.html",
+      "domain": "fltk.org",
+      "is_video": false,
+      "line": 423
+    },
+    {
+      "id": "d8ab7dddd6",
+      "category": "Text Editor",
+      "category_slug": "build-your-own-text-editor",
+      "title": "Python Tutorial: Make Your Own Text Editor",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://www.youtube.com/watch?v=xqDonHEYPgA",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 424
+    },
+    {
+      "id": "5d7ab81dd1",
+      "category": "Text Editor",
+      "category_slug": "build-your-own-text-editor",
+      "title": "Create a Simple Python Text Editor!",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://www.instructables.com/id/Create-a-Simple-Python-Text-Editor/",
+      "domain": "instructables.com",
+      "is_video": false,
+      "line": 425
+    },
+    {
+      "id": "e2681f75e7",
+      "category": "Text Editor",
+      "category_slug": "build-your-own-text-editor",
+      "title": "Build a Collaborative Text Editor Using Rails",
+      "raw_language": "Ruby",
+      "languages": [
+        "Ruby"
+      ],
+      "url": "https://blog.aha.io/text-editor/",
+      "domain": "blog.aha.io",
+      "is_video": false,
+      "line": 426
+    },
+    {
+      "id": "43f9a1eaea",
+      "category": "Text Editor",
+      "category_slug": "build-your-own-text-editor",
+      "title": "Hecto: Build your own text editor in Rust",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://philippflenker.com/hecto/",
+      "domain": "philippflenker.com",
+      "is_video": false,
+      "line": 427
+    },
+    {
+      "id": "a088830a87",
+      "category": "Visual Recognition System",
+      "category_slug": "build-your-own-visual-recognition-system",
+      "title": "Developing a License Plate Recognition System with Machine Learning in Python",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://medium.com/devcenter/developing-a-license-plate-recognition-system-with-machine-learning-in-python-787833569ccd",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 431
+    },
+    {
+      "id": "db1ffe380c",
+      "category": "Visual Recognition System",
+      "category_slug": "build-your-own-visual-recognition-system",
+      "title": "Building a Facial Recognition Pipeline with Deep Learning in Tensorflow",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://hackernoon.com/building-a-facial-recognition-pipeline-with-deep-learning-in-tensorflow-66e7645015b8",
+      "domain": "hackernoon.com",
+      "is_video": false,
+      "line": 432
+    },
+    {
+      "id": "8149824b6a",
+      "category": "Voxel Engine",
+      "category_slug": "build-your-own-voxel-engine",
+      "title": "Let's Make a Voxel Engine",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://sites.google.com/site/letsmakeavoxelengine/home",
+      "domain": "sites.google.com",
+      "is_video": false,
+      "line": 436
+    },
+    {
+      "id": "383fe6a44c",
+      "category": "Web Browser",
+      "category_slug": "build-your-own-web-browser",
+      "title": "Let's build a browser engine",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://limpet.net/mbrubeck/2014/08/08/toy-layout-engine-1.html",
+      "domain": "limpet.net",
+      "is_video": false,
+      "line": 440
+    },
+    {
+      "id": "2091b16a7e",
+      "category": "Web Browser",
+      "category_slug": "build-your-own-web-browser",
+      "title": "Browser Engineering",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://browser.engineering",
+      "domain": "browser.engineering",
+      "is_video": false,
+      "line": 441
+    },
+    {
+      "id": "e4703a5ea8",
+      "category": "Web Server",
+      "category_slug": "build-your-own-web-server",
+      "title": "Writing a Web Server from Scratch",
+      "raw_language": "C#",
+      "languages": [
+        "C#"
+      ],
+      "url": "https://web.archive.org/web/2017/https://www.codeproject.com/Articles/859108/Writing-a-Web-Server-from-Scratch",
+      "domain": "web.archive.org",
+      "is_video": false,
+      "line": 445
+    },
+    {
+      "id": "d908d9e04a",
+      "category": "Web Server",
+      "category_slug": "build-your-own-web-server",
+      "title": "Build Your Own Web Server From Scratch In JavaScript",
+      "raw_language": "Node.js",
+      "languages": [
+        "Node.js"
+      ],
+      "url": "https://build-your-own.org/webserver/",
+      "domain": "build-your-own.org",
+      "is_video": false,
+      "line": 446
+    },
+    {
+      "id": "fbfb5591be",
+      "category": "Web Server",
+      "category_slug": "build-your-own-web-server",
+      "title": "Let's code a web server from scratch with NodeJS Streams",
+      "raw_language": "Node.js",
+      "languages": [
+        "Node.js"
+      ],
+      "url": "https://www.codementor.io/@ziad-saab/let-s-code-a-web-server-from-scratch-with-nodejs-streams-h4uc9utji",
+      "domain": "codementor.io",
+      "is_video": false,
+      "line": 447
+    },
+    {
+      "id": "95eb2d0668",
+      "category": "Web Server",
+      "category_slug": "build-your-own-web-server",
+      "title": "lets-build-express",
+      "raw_language": "Node.js",
+      "languages": [
+        "Node.js"
+      ],
+      "url": "https://github.com/antsmartian/lets-build-express",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 448
+    },
+    {
+      "id": "cddc85a4ac",
+      "category": "Web Server",
+      "category_slug": "build-your-own-web-server",
+      "title": "Writing a webserver in pure PHP",
+      "raw_language": "PHP",
+      "languages": [
+        "PHP"
+      ],
+      "url": "http://station.clancats.com/writing-a-webserver-in-pure-php/",
+      "domain": "station.clancats.com",
+      "is_video": false,
+      "line": 449
+    },
+    {
+      "id": "e1d51fea11",
+      "category": "Web Server",
+      "category_slug": "build-your-own-web-server",
+      "title": "A Simple Web Server",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://aosabook.org/en/500L/a-simple-web-server.html",
+      "domain": "aosabook.org",
+      "is_video": false,
+      "line": 450
+    },
+    {
+      "id": "beb34b89e2",
+      "category": "Web Server",
+      "category_slug": "build-your-own-web-server",
+      "title": "Let’s Build A Web Server.",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://ruslanspivak.com/lsbaws-part1/",
+      "domain": "ruslanspivak.com",
+      "is_video": false,
+      "line": 451
+    },
+    {
+      "id": "d84bb77071",
+      "category": "Web Server",
+      "category_slug": "build-your-own-web-server",
+      "title": "Web application from scratch",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://defn.io/2018/02/25/web-app-from-scratch-01/",
+      "domain": "defn.io",
+      "is_video": false,
+      "line": 452
+    },
+    {
+      "id": "f9940e0ee7",
+      "category": "Web Server",
+      "category_slug": "build-your-own-web-server",
+      "title": "Building a basic HTTP Server from scratch in Python",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://joaoventura.net/blog/2017/python-webserver/",
+      "domain": "joaoventura.net",
+      "is_video": false,
+      "line": 453
+    },
+    {
+      "id": "5886caa654",
+      "category": "Web Server",
+      "category_slug": "build-your-own-web-server",
+      "title": "Implementing a RESTful Web API with Python & Flask",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://blog.luisrei.com/articles/flaskrest.html",
+      "domain": "blog.luisrei.com",
+      "is_video": false,
+      "line": 454
+    },
+    {
+      "id": "79d4d37a60",
+      "category": "Web Server",
+      "category_slug": "build-your-own-web-server",
+      "title": "Building a simple websockets server from scratch in Ruby",
+      "raw_language": "Ruby",
+      "languages": [
+        "Ruby"
+      ],
+      "url": "http://blog.honeybadger.io/building-a-simple-websockets-server-from-scratch-in-ruby/",
+      "domain": "blog.honeybadger.io",
+      "is_video": false,
+      "line": 455
+    },
+    {
+      "id": "67a85f5e54",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "From NAND to Tetris: Building a Modern Computer From First Principles",
+      "raw_language": "(any)",
+      "languages": [
+        "Language Agnostic"
+      ],
+      "url": "http://nand2tetris.org/",
+      "domain": "nand2tetris.org",
+      "is_video": false,
+      "line": 459
+    },
+    {
+      "id": "a09a1547e6",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "build-your-own-x-vibe-coding: BYOX-style tutorials adapted for vibe coding",
+      "raw_language": "(any)",
+      "languages": [
+        "Language Agnostic"
+      ],
+      "url": "https://github.com/inFaaa/build-your-own-x-vibe-coding",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 460
+    },
+    {
+      "id": "b2b8743d2a",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "The Same-Origin Policy",
+      "raw_language": "Alloy",
+      "languages": [
+        "Alloy"
+      ],
+      "url": "http://aosabook.org/en/500L/the-same-origin-policy.html",
+      "domain": "aosabook.org",
+      "is_video": false,
+      "line": 461
+    },
+    {
+      "id": "5e7e50edf6",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "How to Write a Video Player in Less Than 1000 Lines",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "http://dranger.com/ffmpeg/ffmpeg.html",
+      "domain": "dranger.com",
+      "is_video": false,
+      "line": 462
+    },
+    {
+      "id": "ca9012c6a2",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Learn how to write a hash table in C",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://github.com/jamesroutley/write-a-hash-table",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 463
+    },
+    {
+      "id": "8fe2d02e2f",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "The very basics of a terminal emulator",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://www.uninformativ.de/blog/postings/2018-02-24/0/POSTING-en.html",
+      "domain": "uninformativ.de",
+      "is_video": false,
+      "line": 464
+    },
+    {
+      "id": "c7e9c35c54",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Write a System Call",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://brennan.io/2016/11/14/kernel-dev-ep3/",
+      "domain": "brennan.io",
+      "is_video": false,
+      "line": 465
+    },
+    {
+      "id": "bb5087a2e2",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Sol - An MQTT broker from scratch",
+      "raw_language": "C",
+      "languages": [
+        "C"
+      ],
+      "url": "https://codepr.github.io/posts/sol-mqtt-broker",
+      "domain": "codepr.github.io",
+      "is_video": false,
+      "line": 466
+    },
+    {
+      "id": "df5013be53",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Build your own VR headset for $200",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://github.com/relativty/Relativty",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 467
+    },
+    {
+      "id": "d05e10d36a",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "How X Window Managers work and how to write one",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://jichu4n.com/posts/how-x-window-managers-work-and-how-to-write-one-part-i/",
+      "domain": "jichu4n.com",
+      "is_video": false,
+      "line": 468
+    },
+    {
+      "id": "668364c53d",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Writing a Linux Debugger",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://blog.tartanllama.xyz/writing-a-linux-debugger-setup/",
+      "domain": "blog.tartanllama.xyz",
+      "is_video": false,
+      "line": 469
+    },
+    {
+      "id": "24bf758df1",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "How a 64k intro is made",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "http://www.lofibucket.com/articles/64k_intro.html",
+      "domain": "lofibucket.com",
+      "is_video": false,
+      "line": 470
+    },
+    {
+      "id": "8a5ca5eb18",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Make your own Game Engine",
+      "raw_language": "C++",
+      "languages": [
+        "C++"
+      ],
+      "url": "https://www.youtube.com/playlist?list=PLlrATfBNZ98dC-V-N3m0Go4deliWHPFwT",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 471
+    },
+    {
+      "id": "a52c7524a6",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "C# Networking: Create a TCP chater server, TCP games, UDP Pong and more",
+      "raw_language": "C#",
+      "languages": [
+        "C#"
+      ],
+      "url": "https://16bpp.net/tutorials/csharp-networking",
+      "domain": "16bpp.net",
+      "is_video": false,
+      "line": 472
+    },
+    {
+      "id": "693e6d58ca",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Loading and rendering 3D skeletal animations from scratch in C# and GLSL",
+      "raw_language": "C#",
+      "languages": [
+        "C#"
+      ],
+      "url": "https://www.seanjoflynn.com/research/skeletal-animation.html",
+      "domain": "seanjoflynn.com",
+      "is_video": false,
+      "line": 473
+    },
+    {
+      "id": "ee81885e48",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Building a spell-checker",
+      "raw_language": "Clojure",
+      "languages": [
+        "Clojure"
+      ],
+      "url": "https://bernhardwenzel.com/articles/clojure-spellchecker/",
+      "domain": "bernhardwenzel.com",
+      "is_video": false,
+      "line": 474
+    },
+    {
+      "id": "20804f04a8",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Build A Simple Terminal Emulator In 100 Lines of Golang",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://ishuah.com/2021/03/10/build-a-terminal-emulator-in-100-lines-of-go/",
+      "domain": "ishuah.com",
+      "is_video": false,
+      "line": 475
+    },
+    {
+      "id": "4a0cedde92",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Let's Create a Simple Load Balancer",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://kasvith.me/posts/lets-create-a-simple-lb-go/",
+      "domain": "kasvith.me",
+      "is_video": false,
+      "line": 476
+    },
+    {
+      "id": "e3e81962bc",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Video Encoding from Scratch",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://github.com/kevmo314/codec-from-scratch",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 477
+    },
+    {
+      "id": "c43afd43ff",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Building an HTTP Server From Scratch using TCP",
+      "raw_language": "Go",
+      "languages": [
+        "Go"
+      ],
+      "url": "https://medium.com/@devdhanadiya07/building-http-from-scratch-using-tcp-f21fbe46fd5b",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 478
+    },
+    {
+      "id": "ad55d56afb",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "How to Build an Android Reddit App",
+      "raw_language": "Java",
+      "languages": [
+        "Java"
+      ],
+      "url": "https://www.youtube.com/playlist?list=PLgCYzUzKIBE9HUJU-upNvl3TRVAo9W47y",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 479
+    },
+    {
+      "id": "5630dcfb61",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Build Your Own Module Bundler - Minipack",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/ronami/minipack",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 480
+    },
+    {
+      "id": "8036c39661",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Learn JavaScript Promises by Building a Promise from Scratch",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://levelup.gitconnected.com/understand-javascript-promises-by-building-a-promise-from-scratch-84c0fd855720",
+      "domain": "levelup.gitconnected.com",
+      "is_video": false,
+      "line": 481
+    },
+    {
+      "id": "4f607095b0",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Implementing promises from scratch (TDD way)",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://www.mauriciopoppe.com/notes/computer-science/computation/promises/",
+      "domain": "mauriciopoppe.com",
+      "is_video": false,
+      "line": 482
+    },
+    {
+      "id": "2af55ddc9c",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Implement your own — call(), apply() and bind() method in JavaScript",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://blog.usejournal.com/implement-your-own-call-apply-and-bind-method-in-javascript-42cc85dba1b",
+      "domain": "blog.usejournal.com",
+      "is_video": false,
+      "line": 483
+    },
+    {
+      "id": "f27d9f3c3d",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "JavaScript Algorithms and Data Structures",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://github.com/trekhleb/javascript-algorithms",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 484
+    },
+    {
+      "id": "81c7377a39",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Build a ride hailing app with React Native",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://pusher.com/tutorials/ride-hailing-react-native",
+      "domain": "pusher.com",
+      "is_video": false,
+      "line": 485
+    },
+    {
+      "id": "17fde12d69",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Build Your Own AdBlocker in (Literally) 10 Minutes",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://levelup.gitconnected.com/building-your-own-adblocker-in-literally-10-minutes-1eec093b04cd",
+      "domain": "levelup.gitconnected.com",
+      "is_video": false,
+      "line": 486
+    },
+    {
+      "id": "880bd03f9c",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Creating a WebSocket server using only the RFC doc (Part 1): Handshakes",
+      "raw_language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "url": "https://medium.com/@ahanshankar/creating-a-websocket-server-using-only-the-rfc-doc-part-1-handshakes-6cbbe16552e5",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 487
+    },
+    {
+      "id": "531c1a1070",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Build Your Own Cache",
+      "raw_language": "Kotlin",
+      "languages": [
+        "Kotlin"
+      ],
+      "url": "https://github.com/kezhenxu94/cache-lite",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 488
+    },
+    {
+      "id": "a913d2cfa0",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Building a CDN from Scratch to Learn about CDN",
+      "raw_language": "Lua",
+      "languages": [
+        "Lua"
+      ],
+      "url": "https://github.com/leandromoreira/cdn-up-and-running",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 489
+    },
+    {
+      "id": "57a376308c",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Writing a Redis Protocol Parser",
+      "raw_language": "Nim",
+      "languages": [
+        "Nim"
+      ],
+      "url": "https://xmonader.github.io/nimdays/day12_resp.html",
+      "domain": "xmonader.github.io",
+      "is_video": false,
+      "line": 490
+    },
+    {
+      "id": "596d0fbb86",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Writing a Build system",
+      "raw_language": "Nim",
+      "languages": [
+        "Nim"
+      ],
+      "url": "https://xmonader.github.io/nimdays/day11_buildsystem.html",
+      "domain": "xmonader.github.io",
+      "is_video": false,
+      "line": 491
+    },
+    {
+      "id": "9b363bec9d",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Writing a MiniTest Framework",
+      "raw_language": "Nim",
+      "languages": [
+        "Nim"
+      ],
+      "url": "https://xmonader.github.io/nimdays/day08_minitest.html",
+      "domain": "xmonader.github.io",
+      "is_video": false,
+      "line": 492
+    },
+    {
+      "id": "bbda50eefb",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Writing a DMIDecode Parser",
+      "raw_language": "Nim",
+      "languages": [
+        "Nim"
+      ],
+      "url": "https://xmonader.github.io/nimdays/day01_dmidecode.html",
+      "domain": "xmonader.github.io",
+      "is_video": false,
+      "line": 493
+    },
+    {
+      "id": "c7d31408ce",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Writing a INI Parser",
+      "raw_language": "Nim",
+      "languages": [
+        "Nim"
+      ],
+      "url": "https://xmonader.github.io/nimdays/day05_iniparser.html",
+      "domain": "xmonader.github.io",
+      "is_video": false,
+      "line": 494
+    },
+    {
+      "id": "23e9291ff3",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Writing a Link Checker",
+      "raw_language": "Nim",
+      "languages": [
+        "Nim"
+      ],
+      "url": "https://xmonader.github.io/nimdays/day04_asynclinkschecker.html",
+      "domain": "xmonader.github.io",
+      "is_video": false,
+      "line": 495
+    },
+    {
+      "id": "05ef436f08",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Writing a URL Shortening Service",
+      "raw_language": "Nim",
+      "languages": [
+        "Nim"
+      ],
+      "url": "https://xmonader.github.io/nimdays/day07_shorturl.html",
+      "domain": "xmonader.github.io",
+      "is_video": false,
+      "line": 496
+    },
+    {
+      "id": "7dc35947d0",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Build a static site generator in 40 lines with Node.js",
+      "raw_language": "Node.js",
+      "languages": [
+        "Node.js"
+      ],
+      "url": "https://www.webdevdrops.com/en/build-static-site-generator-nodejs-8969ebe34b22/",
+      "domain": "webdevdrops.com",
+      "is_video": false,
+      "line": 497
+    },
+    {
+      "id": "d802ba4268",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Building A Simple Single Sign On(SSO) Server And Solution From Scratch In Node.js.",
+      "raw_language": "Node.js",
+      "languages": [
+        "Node.js"
+      ],
+      "url": "https://codeburst.io/building-a-simple-single-sign-on-sso-server-and-solution-from-scratch-in-node-js-ea6ee5fdf340",
+      "domain": "codeburst.io",
+      "is_video": false,
+      "line": 498
+    },
+    {
+      "id": "3b87b691ce",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "How to create a real-world Node CLI app with Node",
+      "raw_language": "Node.js",
+      "languages": [
+        "Node.js"
+      ],
+      "url": "https://medium.freecodecamp.org/how-to-create-a-real-world-node-cli-app-with-node-391b727bbed3",
+      "domain": "medium.freecodecamp.org",
+      "is_video": false,
+      "line": 499
+    },
+    {
+      "id": "b67addf6b1",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Build a DNS Server in Node.js",
+      "raw_language": "Node.js",
+      "languages": [
+        "Node.js"
+      ],
+      "url": "https://engineerhead.github.io/dns-server/",
+      "domain": "engineerhead.github.io",
+      "is_video": false,
+      "line": 500
+    },
+    {
+      "id": "9b7201a212",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Build a Synchronization Engine with Node.js and Y.js",
+      "raw_language": "Node.js",
+      "languages": [
+        "Node.js"
+      ],
+      "url": "https://greenvitriol.com/posts/sync-engine-for-everyone",
+      "domain": "greenvitriol.com",
+      "is_video": false,
+      "line": 501
+    },
+    {
+      "id": "0c9708c01b",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Write your own MVC from scratch in PHP",
+      "raw_language": "PHP",
+      "languages": [
+        "PHP"
+      ],
+      "url": "https://chaitya62.github.io/2018/04/29/Writing-your-own-MVC-from-Scratch-in-PHP.html",
+      "domain": "chaitya62.github.io",
+      "is_video": false,
+      "line": 502
+    },
+    {
+      "id": "d89c2a39dd",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Make your own blog",
+      "raw_language": "PHP",
+      "languages": [
+        "PHP"
+      ],
+      "url": "https://web.archive.org/web/20260829062331/https://ilovephp.jondh.me.uk/en/tutorial/make-your-own-blog",
+      "domain": "web.archive.org",
+      "is_video": false,
+      "line": 503
+    },
+    {
+      "id": "eea523b4ba",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Modern PHP Without a Framework",
+      "raw_language": "PHP",
+      "languages": [
+        "PHP"
+      ],
+      "url": "https://kevinsmith.io/modern-php-without-a-framework",
+      "domain": "kevinsmith.io",
+      "is_video": false,
+      "line": 504
+    },
+    {
+      "id": "0cba94a101",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Code a Web Search Engine in PHP",
+      "raw_language": "PHP",
+      "languages": [
+        "PHP"
+      ],
+      "url": "https://boyter.org/2013/01/code-for-a-search-engine-in-php-part-1/",
+      "domain": "boyter.org",
+      "is_video": false,
+      "line": 505
+    },
+    {
+      "id": "ac65632fc1",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Build a Deep Learning Library",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://www.youtube.com/watch?v=o64FV-ez6Gw",
+      "domain": "youtube.com",
+      "is_video": true,
+      "line": 506
+    },
+    {
+      "id": "4a11bbaff2",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "How to Build a Kick-Ass Mobile Document Scanner in Just 5 Minutes",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://www.pyimagesearch.com/2014/09/01/build-kick-ass-mobile-document-scanner-just-5-minutes/",
+      "domain": "pyimagesearch.com",
+      "is_video": false,
+      "line": 507
+    },
+    {
+      "id": "a26579bac3",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Continuous Integration System",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://aosabook.org/en/500L/a-continuous-integration-system.html",
+      "domain": "aosabook.org",
+      "is_video": false,
+      "line": 508
+    },
+    {
+      "id": "667c0824cd",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Recommender Systems in Python: Beginner Tutorial",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://www.datacamp.com/community/tutorials/recommender-systems-python",
+      "domain": "datacamp.com",
+      "is_video": false,
+      "line": 509
+    },
+    {
+      "id": "89e9d5934f",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Write SMS-spam detector with Scikit-learn",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://medium.com/@kopilov.vlad/detect-sms-spam-in-kaggle-with-scikit-learn-5f6afa7a3ca2",
+      "domain": "medium.com",
+      "is_video": false,
+      "line": 510
+    },
+    {
+      "id": "ff8f45549e",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "A Simple Content-Based Recommendation Engine in Python",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "http://blog.untrod.com/2016/06/simple-similar-products-recommendation-engine-in-python.html",
+      "domain": "blog.untrod.com",
+      "is_video": false,
+      "line": 511
+    },
+    {
+      "id": "3d52cf2e03",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Stock Market Predictions with LSTM in Python",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://www.datacamp.com/community/tutorials/lstm-python-stock-market",
+      "domain": "datacamp.com",
+      "is_video": false,
+      "line": 512
+    },
+    {
+      "id": "db6330f727",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Building a simple Generative Adversarial Network (GAN) using Tensorflow",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://blog.paperspace.com/implementing-gans-in-tensorflow/",
+      "domain": "blog.paperspace.com",
+      "is_video": false,
+      "line": 513
+    },
+    {
+      "id": "5a899dd86c",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Learn ML Algorithms by coding: Decision Trees",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://lethalbrains.com/learn-ml-algorithms-by-coding-decision-trees-439ac503c9a4",
+      "domain": "lethalbrains.com",
+      "is_video": false,
+      "line": 514
+    },
+    {
+      "id": "b9be970e85",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "JSON Decoding Algorithm",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://github.com/cheery/json-algorithm",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 515
+    },
+    {
+      "id": "38431a6983",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Build your own Git plugin with python",
+      "raw_language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "url": "https://joshburns-xyz.vercel.app/posts/build-your-own-git-plugin",
+      "domain": "joshburns-xyz.vercel.app",
+      "is_video": false,
+      "line": 516
+    },
+    {
+      "id": "c342c43d84",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "A Pedometer in the Real World",
+      "raw_language": "Ruby",
+      "languages": [
+        "Ruby"
+      ],
+      "url": "http://aosabook.org/en/500L/a-pedometer-in-the-real-world.html",
+      "domain": "aosabook.org",
+      "is_video": false,
+      "line": 517
+    },
+    {
+      "id": "69ddb3fd3c",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Creating a Linux Desktop application with Ruby",
+      "raw_language": "Ruby",
+      "languages": [
+        "Ruby"
+      ],
+      "url": "https://iridakos.com/tutorials/2018/01/25/creating-a-gtk-todo-application-with-ruby",
+      "domain": "iridakos.com",
+      "is_video": false,
+      "line": 518
+    },
+    {
+      "id": "d6f0725782",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Building a DNS server in Rust",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://github.com/EmilHernvall/dnsguide/blob/master/README.md",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 519
+    },
+    {
+      "id": "cc2f6c4d36",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Writing Scalable Chat Service from Scratch",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://nbaksalyar.github.io/2015/07/10/writing-chat-in-rust.html",
+      "domain": "nbaksalyar.github.io",
+      "is_video": false,
+      "line": 520
+    },
+    {
+      "id": "04469e8f47",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "WebGL + Rust: Basic Water Tutorial",
+      "raw_language": "Rust",
+      "languages": [
+        "Rust"
+      ],
+      "url": "https://www.chinedufn.com/3d-webgl-basic-water-tutorial/",
+      "domain": "chinedufn.com",
+      "is_video": false,
+      "line": 521
+    },
+    {
+      "id": "3b5dfb9986",
+      "category": "Uncategorized",
+      "category_slug": "uncategorized",
+      "title": "Tiny Package Manager: Learn how npm or Yarn works",
+      "raw_language": "TypeScript",
+      "languages": [
+        "TypeScript"
+      ],
+      "url": "https://github.com/g-plane/tiny-package-manager",
+      "domain": "github.com",
+      "is_video": false,
+      "line": 522
+    }
+  ]
+}
